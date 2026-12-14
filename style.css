@@ -67,8 +67,7 @@
 
   --sage: #A3B4A4;
 
-  --sage-soft: #DCE4DC;
-  --sage-pale: #E7ECE5;
+  --blush: #D8B8B0;
 
   --chocolate: #4A3830;
   --chocolate-soft: #665149;
@@ -2261,7 +2260,7 @@ img {
 }
 
 .reviews-grid .review-card:nth-child(3) {
-  background: var(--sage-pale);
+  background: var(--cream);
 }
 
 .reviews-grid .review-stars {
@@ -2334,7 +2333,7 @@ img {
   isolation: isolate;
   overflow: hidden;
   padding-block: clamp(32px, 3vw, 48px);
-  background: #D8B8B0;
+  background: var(--blush);
   color: var(--chocolate);
 }
 
@@ -4511,7 +4510,7 @@ button:focus-visible {
   margin-bottom: 0;
   padding: 14px 16px;
   border-left: 2px solid var(--deep-green);
-  background: var(--sage-pale);
+  background: var(--cream);
   font-size: 12px;
   line-height: 1.75;
   color: var(--chocolate);
@@ -4547,6 +4546,39 @@ button:focus-visible {
   font-size: 21px;
   font-weight: 400;
   line-height: 1;
+}
+
+.bn-treatment-actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 10px 16px;
+  margin-top: auto;
+  padding-top: 18px;
+}
+
+.bn-treatment-actions .bn-book {
+  justify-content: center;
+  gap: 8px;
+  min-height: 44px;
+  margin-top: 0;
+  padding-block: 9px;
+  font-size: 14px;
+}
+
+.bn-treatment-actions .bn-book--primary {
+  padding-inline: 14px;
+  border: 1px solid transparent;
+  border-radius: 8px;
+  background: var(--deep-green);
+  color: var(--ivory);
+}
+
+@media (hover: hover) {
+  .bn-treatment-actions .bn-book--primary:hover {
+    background: var(--chocolate);
+    color: var(--ivory);
+  }
 }
 
 /* GUIDANCE */
@@ -11733,5 +11765,396 @@ a.bn-blog-read:focus-visible>span {
 
   .bn-privacy-layout {
     padding-bottom: 50px;
+  }
+}
+﻿
+/* ==========================================
+   TREATMENT DETAIL PAGES
+========================================== */
+
+.treatment-detail-page {
+  background: var(--ivory);
+  color: var(--chocolate);
+}
+
+.bn-detail-container {
+  width: min(calc(100% - 64px), 1100px);
+  margin-inline: auto;
+}
+
+.bn-detail-hero {
+  padding-block: 30px clamp(44px, 6vw, 84px);
+}
+
+.bn-detail-breadcrumb {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: clamp(22px, 4vw, 44px);
+  font-size: 13px;
+}
+
+.bn-detail-breadcrumb a,
+.bn-detail-back,
+.bn-detail-suitability a,
+.bn-detail-faq .bn-home-faq-answer a {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+.bn-detail-hero-grid,
+.bn-detail-overview-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: clamp(28px, 5vw, 72px);
+}
+
+.bn-detail-hero-grid {
+  align-items: center;
+}
+
+.bn-detail-intro h1,
+.treatment-detail-page main h2 {
+  font-family: var(--font-serif);
+  font-weight: 400;
+  line-height: 1.12;
+  letter-spacing: -.035em;
+}
+
+.bn-detail-intro h1 {
+  font-size: clamp(34px, 4.6vw, 64px);
+  text-wrap: balance;
+}
+
+.bn-detail-intro h1 em {
+  display: block;
+}
+
+.bn-detail-intro em,
+.treatment-detail-page main h2 em {
+  color: var(--deep-green);
+}
+
+.bn-detail-intro > p,
+.bn-detail-overview p {
+  max-width: 54ch;
+  margin-top: 16px;
+  font-size: 16px;
+  line-height: 1.7;
+}
+
+.bn-detail-facts {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 10px 20px;
+  margin-block: 24px 20px;
+}
+
+.bn-detail-duration {
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.bn-detail-facts .bn-price-amount {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 7px 12px;
+  font-size: 28px;
+  white-space: normal;
+}
+
+.bn-detail-facts .bn-price-original {
+  font-size: 16px;
+  color: var(--chocolate-soft);
+}
+
+.bn-detail-facts .bn-price-current {
+  font: inherit;
+}
+
+.bn-detail-facts .bn-price-prefix,
+.bn-detail-facts .bn-seasonal-saving,
+.bn-detail-facts .bn-price-on-request {
+  font-family: var(--font-sans);
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.bn-detail-book {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+  min-height: 48px;
+  padding: 12px 20px;
+  border-radius: 8px;
+  background: var(--deep-green);
+  color: var(--ivory);
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.bn-detail-book:hover {
+  background: var(--chocolate);
+}
+
+.treatment-detail-page main a:focus-visible {
+  outline: 2px solid var(--deep-green);
+  outline-offset: 4px;
+}
+
+.bn-detail-image {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 3 / 2;
+  border-radius: 10px;
+  object-fit: cover;
+}
+
+.bn-detail-overview,
+.bn-detail-process,
+.bn-detail-benefits,
+.bn-detail-faq,
+.bn-detail-related {
+  padding-block: clamp(42px, 6vw, 78px);
+}
+
+.treatment-detail-page main h2 {
+  margin: 0;
+  font-size: clamp(30px, 3.6vw, 48px);
+}
+
+.bn-detail-overview {
+  background: var(--sage);
+  color: var(--charcoal);
+}
+
+.bn-detail-overview .bn-detail-overview-grid p:first-child {
+  margin-top: 0;
+}
+
+.bn-detail-suitability {
+  margin-top: clamp(32px, 4vw, 56px);
+  padding-top: clamp(28px, 3vw, 42px);
+  border-top: 1px solid rgba(52, 71, 61, .35);
+}
+
+.bn-detail-concerns,
+.bn-detail-benefits ul {
+  display: grid;
+  margin-top: clamp(24px, 3vw, 36px);
+  list-style: none;
+}
+
+.bn-detail-concerns {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.bn-detail-concerns li {
+  padding: clamp(18px, 2vw, 26px);
+  border-radius: 8px;
+  background: var(--ivory);
+  color: var(--chocolate);
+}
+
+.bn-detail-concerns h3,
+.bn-detail-steps h3,
+.bn-detail-benefits h3 {
+  color: var(--deep-green);
+  font: 400 clamp(23px, 2vw, 27px)/1.2 var(--font-serif);
+  letter-spacing: -.025em;
+  text-wrap: balance;
+}
+
+.bn-detail-concerns h3 {
+  font-size: 22px;
+}
+
+.bn-detail-suitability > p {
+  max-width: none;
+  margin-top: 24px;
+}
+
+.bn-detail-concerns p,
+.bn-detail-steps p,
+.bn-detail-benefits p,
+.bn-detail-related li p {
+  margin-top: 10px;
+  font-size: 16px;
+  line-height: 1.65;
+}
+
+.bn-detail-process .bn-detail-overview-grid {
+  grid-template-columns: minmax(0, 2fr) minmax(0, 3fr);
+}
+
+.bn-detail-process h2 em {
+  display: block;
+}
+
+.bn-detail-process h2 + p {
+  margin-top: 18px;
+  max-width: 38ch;
+  font-size: 16px;
+  line-height: 1.7;
+}
+
+.bn-detail-steps {
+  list-style: none;
+  counter-reset: step;
+}
+
+.bn-detail-steps li {
+  counter-increment: step;
+  position: relative;
+  padding-left: 64px;
+}
+
+.bn-detail-steps li::before {
+  content: counter(step, decimal-leading-zero);
+  position: absolute;
+  top: 0;
+  left: 0;
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  color: var(--ivory);
+  background: var(--deep-green);
+  font: 400 20px/1 var(--font-serif);
+}
+
+.bn-detail-steps li:not(:last-child) {
+  padding-bottom: 30px;
+}
+
+.bn-detail-steps li:not(:last-child)::after {
+  content: "";
+  position: absolute;
+  left: 22px;
+  top: 44px;
+  bottom: 0;
+  border-left: 1px solid var(--sage);
+}
+
+.bn-detail-benefits {
+  --benefit-divider: rgba(74, 56, 48, .3);
+  background: var(--blush);
+  color: var(--chocolate);
+  text-align: center;
+}
+
+.treatment-detail-page .bn-detail-benefits h2 em,
+.bn-detail-benefits h3 {
+  color: inherit;
+}
+
+.bn-detail-benefits ul {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.bn-detail-benefits li {
+  padding-inline: clamp(16px, 2.5vw, 38px);
+}
+
+.bn-detail-benefits li + li {
+  border-left: 1px solid var(--benefit-divider);
+}
+
+.bn-detail-benefits svg {
+  width: 44px;
+  height: 44px;
+  margin-bottom: 14px;
+  color: inherit;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: 1.6;
+  fill: none;
+}
+
+@media (max-width: 1050px) {
+  .bn-detail-concerns {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 720px) {
+  .bn-detail-process .bn-detail-overview-grid,
+  .bn-detail-benefits ul {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .bn-detail-process h2 + p {
+    max-width: none;
+  }
+
+  .bn-detail-steps li {
+    padding-left: 54px;
+  }
+
+  .bn-detail-benefits li {
+    max-width: 42ch;
+    margin-inline: auto;
+  }
+
+  .bn-detail-benefits li + li {
+    margin-top: 24px;
+    padding-top: 24px;
+    border-left: 0;
+    border-top: 1px solid var(--benefit-divider);
+  }
+}
+
+@media (max-width: 540px) {
+  .bn-detail-concerns {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 12px;
+  }
+}
+
+.bn-detail-faq .bn-detail-overview-grid {
+  grid-template-columns: minmax(0, 2fr) minmax(0, 3fr);
+}
+
+.bn-detail-related {
+  background: var(--cream);
+}
+
+.bn-detail-related ul {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px 30px;
+  margin-bottom: 24px;
+  list-style: none;
+}
+
+.bn-detail-related .bn-book {
+  text-transform: none;
+  font-size: 16px;
+  letter-spacing: normal;
+}
+
+.bn-detail-back {
+  font-size: 14px;
+  font-weight: 600;
+}
+
+@media (max-width: 720px) {
+  .bn-detail-container {
+    width: calc(100% - 36px);
+  }
+
+  .bn-detail-hero-grid,
+  .bn-detail-overview-grid,
+  .bn-detail-faq .bn-detail-overview-grid,
+  .bn-detail-related ul {
+    grid-template-columns: minmax(0, 1fr);
   }
 }
