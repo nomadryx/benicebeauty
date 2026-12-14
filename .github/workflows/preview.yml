@@ -49,6 +49,8 @@ jobs:
           pages = {
               "index.html": "",
               "treatments.html": "treatments",
+              "deep-cleansing-with-manual-extraction.html":
+                  "treatments/deep-cleansing-with-manual-extraction",
               "prices.html": "prices",
               "about.html": "about-us",
               "contact.html": "contact",
@@ -69,6 +71,11 @@ jobs:
               "the-benefit-facial-treatments.html":
                   "the-benefit-facial-treatments",
           }
+
+          pages.update({
+              path.relative_to(source).as_posix(): path.parent.relative_to(source).as_posix()
+              for path in source.glob("treatments/*/index.html")
+          })
 
           assets = [
               "style.css",
@@ -136,12 +143,12 @@ jobs:
               )
 
               # Retain direct HTML URLs for convenient previews.
-              (output / filename).write_text(
-                  html, encoding="utf-8"
-              )
+              destination = output / filename
+              destination.parent.mkdir(parents=True, exist_ok=True)
+              destination.write_text(html, encoding="utf-8")
 
-              # Create clean URLs without requiring .htaccess.
-              if route:
+              # Create clean URLs for pages stored at the project root.
+              if route and destination != output / route / "index.html":
                   folder = output / route
                   folder.mkdir(parents=True, exist_ok=True)
                   (folder / "index.html").write_text(
