@@ -3,11 +3,16 @@
 
 <head>
     <meta charset="UTF-8">
+    <meta property="og:site_name" content="Be Nice Beauty">
+    <meta property="og:locale" content="en_GB">
+    <meta name="twitter:card" content="summary_large_image">
     <link rel="icon" type="image/svg+xml" href="/images/favicon.svg">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="robots" content="noindex, follow">
+    <meta name="robots" content="noindex">
     <link rel="canonical" href="https://benicebeauty.co.uk/treatments/hydro-intense-treatment/">
-    <title>Hydro Intense Treatment | Be Nice Beauty</title>
+    <title>Hydro Intense Facial in Fitzrovia, London | Be Nice Beauty</title>
+    <meta name="description"
+        content="Book a 45-minute Hydro Intense Treatment with Edith in Fitzrovia, London. A hydrating facial for skin that feels dry, tight or depleted.">
 
     <!-- Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -22,9 +27,22 @@
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
 
     <link rel="stylesheet" href="/style.css">
+    <!-- Link sharing preview -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Hydro Intense Facial in Fitzrovia, London | Be Nice Beauty">
+    <meta property="og:description"
+        content="Book a 45-minute Hydro Intense Treatment with Edith in Fitzrovia, London. A hydrating facial for skin that feels dry, tight or depleted.">
+    <meta property="og:url" content="https://benicebeauty.co.uk/treatments/hydro-intense-treatment/">
+    <meta property="og:image" content="https://benicebeauty.co.uk/images/hydro-intense-treatment.webp">
+    <meta property="og:image:alt" content="Illustration of a hydrating facial">
 </head>
 
-<body class="treatment-detail-page">
+<body class="treatment-detail-page bn-full-facial-page hydro-intense-page">
+
+    <!-- =========================================
+       HEADER
+  ========================================== -->
+
     <header class="site-header" id="siteHeader">
 
         <!-- TOP BAR -->
@@ -123,19 +141,329 @@
     </header>
 
     <main id="main-content">
-        <section class="bn-detail-hero" aria-labelledby="treatment-title">
-            <div class="bn-detail-container">
+        <section class="bn-deep-cleansing-hero" aria-labelledby="treatment-title">
+            <img src="/images/hydro-intense-treatment.webp" width="1440" height="960"
+                alt="Illustration of a facialist working gently around a client’s cheeks" fetchpriority="high">
+            <div class="bn-detail-container bn-deep-cleansing-hero-copy">
                 <nav class="bn-detail-breadcrumb" aria-label="Breadcrumb">
+                    <a href="/index.html">Home</a>
+                    <span aria-hidden="true">/</span>
                     <a href="/treatments.html#facial">Facial treatments</a>
                 </nav>
-                <div class="bn-detail-intro">
-                    <h1 id="treatment-title">Hydro Intense Treatment</h1>
+                <h1 id="treatment-title">Hydro Intense <em>Treatment</em></h1>
+                <p>A 45-minute hydrating facial with Edith in Fitzrovia for skin that feels dry, tight or depleted.</p>
+                <a class="bn-detail-book" href="https://www.fresha.com/en-GB/a/be-nice-beauty-london-152-new-cavendish-street-cf2kha14/booking?offerItems=sv%3A24038372"
+                target="_blank" rel="noopener noreferrer"
+                aria-label="Book this facial on Fresha (opens in a new tab)">
+                Book on Fresha <span aria-hidden="true">&#x2197;&#xFE0E;</span>
+                </a>
+            </div>
+        </section>
+
+        <div class="bn-deep-cleansing-facts">
+            <div class="bn-detail-container">
+                <dl>
+                    <div>
+                        <dt>Duration</dt>
+                        <dd>45 minutes</dd>
+                    </div>
+                    <div>
+                        <dt>Price</dt>
+                        <dd data-treatment-price="hydro-intense">£89</dd>
+                    </div>
+                    <div>
+                        <dt>Where</dt>
+                        <dd>Fitzrovia, London</dd>
+                    </div>
+                </dl>
+            </div>
+        </div>
+
+        <script>
+            (() => {
+                const facts = document.querySelector(".bn-deep-cleansing-facts dl");
+                const motion = window.matchMedia("(prefers-reduced-motion: no-preference)");
+                if (!facts || !motion.matches || !("IntersectionObserver" in window)) return;
+
+                const observer = new IntersectionObserver(([entry]) => {
+                    if (entry.intersectionRatio < 0.25) return;
+
+                    facts.classList.replace("is-awaiting-entrance", "is-entering");
+                    observer.disconnect();
+                }, { threshold: 0.25 });
+
+                observer.observe(facts);
+                facts.classList.add("is-awaiting-entrance");
+            })();
+        </script>
+
+        <nav class="bn-deep-cleansing-jump" aria-label="On this page">
+            <ul class="bn-detail-container">
+                <li><a href="#about-the-facial">About the facial</a></li>
+                <li><a href="#benefits">Benefits</a></li>
+                <li><a href="#treatment-steps">How it works</a></li>
+                <li><a href="#aftercare">Results &amp; aftercare</a></li>
+                <li><a href="#price">Price</a></li>
+                <li><a href="#faqs">FAQs</a></li>
+            </ul>
+        </nav>
+
+        <section id="about-the-facial" class="bn-deep-cleansing-section" aria-labelledby="treatment-overview">
+            <div class="bn-detail-container bn-deep-cleansing-introduction">
+                <div class="bn-deep-cleansing-about">
+                    <h2 id="treatment-overview">About <em>the treatment.</em></h2>
+                    <figure>
+                        <div class="bn-deep-cleansing-photo">
+                            <img src="/images/hydro-intense-skincare.webp" width="1200" height="800" loading="lazy" decoding="async"
+                                alt="Unlabelled skincare products and a folded cream towel in warm daylight">
+                        </div>
+                        <figcaption>Illustration of hydrating skincare.</figcaption>
+                    </figure>
+                    <div class="bn-deep-cleansing-about-copy">
+                        <p>Your skin can feel fine when you put on moisturiser in the morning. By the time you’ve been outside in the cold or spent a few hours in a heated room, your cheeks start to feel tight again. Make-up catches on dry patches, and the fine lines you rarely notice look more pronounced.</p>
+                        <p>Hydro Intense is a facial for when moisture and comfort are your priorities. Edith starts by asking where your skin feels tight or sensitive, when you notice it and which products you use at home.</p>
+                        <p>She selects skincare for the way your skin feels on the day, with the aim of replenishing moisture and helping dry areas feel softer and more supple. If tightness is most noticeable around your cheeks or mouth, tell Edith so she can give those areas more attention.</p>
+                        <p>If you’re deciding between the two facials, think about what is bothering you most. Hydro Intense focuses on hydration and comfort. HydroFacial combines hydration with liquid-assisted exfoliation and suction for surface build-up and congestion.</p>
+                    </div>
                 </div>
-                <a class="bn-detail-back" href="/treatments.html#hydro-intense-treatment">Back to treatments</a>
+
+                <section class="bn-deep-cleansing-suitability" aria-labelledby="treatment-suitability">
+                    <h3 id="treatment-suitability">Is this facial for you?</h3>
+                    <ul class="bn-deep-cleansing-concerns" role="list">
+                        <li>Skin that feels dry, rough or tight</li>
+                        <li>A dull-looking complexion when skin is dehydrated</li>
+                        <li>Fine lines that stand out when skin is dry</li>
+                        <li>Skin that feels easily unsettled by new products</li>
+                    </ul>
+                    <p>If your skin is currently sore, visibly irritated or recovering from a recent treatment, <a class="bn-deep-cleansing-inline-link" href="/contact.html">ask Edith before booking</a> so she can check what would suit you.</p>
+                </section>
+            </div>
+        </section>
+
+        <section id="benefits" class="bn-deep-cleansing-section bn-deep-cleansing-benefits" aria-labelledby="treatment-benefits">
+            <div class="bn-detail-container">
+                <h2 id="treatment-benefits">How your skin <em>can benefit.</em></h2>
+                <div class="bn-hydro-benefit-groups">
+                    <section class="bn-hydro-benefit-group">
+                        <h3>Moisture and suppleness</h3>
+                        <div class="bn-hydro-benefit">
+                            <svg viewBox="0 0 48 48" aria-hidden="true" focusable="false">
+                                <path d="M5 30h38M5 37h38M14 24v-4m10 4v-9m10 9v-4M21 18l3-3 3 3"/>
+                            </svg>
+                            <h4>Replenishes moisture</h4>
+                            <p>Hydrating skincare helps skin that feels dry or depleted feel softer and less tight.</p>
+                        </div>
+                        <div class="bn-hydro-benefit">
+                            <svg viewBox="0 0 48 48" aria-hidden="true" focusable="false">
+                                <path d="M22 7c0 10 4 14 14 14-10 0-14 4-14 14 0-10-4-14-14-14 10 0 14-4 14-14ZM37 28v12m-6-6h12M9 29v10m-5-5h10"/>
+                            </svg>
+                            <h4>A plumper-looking finish</h4>
+                            <p>Skin may look a little fuller and more supple after hydration.</p>
+                        </div>
+                    </section>
+                    <section class="bn-hydro-benefit-group">
+                        <h3>Smoother-looking skin</h3>
+                        <div class="bn-hydro-benefit">
+                            <svg viewBox="0 0 48 48" aria-hidden="true" focusable="false">
+                                <path d="M5 19h9c4 0 4 4 4 8 0 8 2 12 6 12s6-4 6-12c0-4 0-8 4-8h9M24 26V6m-6 6 6-6 6 6"/>
+                            </svg>
+                            <h4>Softer-looking fine dryness lines</h4>
+                            <p>Fine lines that stand out when skin is dry may look less noticeable once the skin feels moisturised.</p>
+                        </div>
+                        <div class="bn-hydro-benefit">
+                            <svg viewBox="0 0 48 48" aria-hidden="true" focusable="false">
+                                <path d="M24 7v8m0 18v8M7 24h8m18 0h8M24 12a12 12 0 1 0 0 24 12 12 0 1 0 0-24ZM24 21a3 3 0 1 0 0 6 3 3 0 1 0 0-6Z"/>
+                            </svg>
+                            <h4>A smoother feel</h4>
+                            <p>Rough-feeling dry patches may feel softer to the touch afterwards.</p>
+                        </div>
+                    </section>
+                    <section class="bn-hydro-benefit-group">
+                        <h3>More comfortable skin</h3>
+                        <div class="bn-hydro-benefit">
+                            <svg viewBox="0 0 48 48" aria-hidden="true" focusable="false">
+                                <path d="M24 5C20 13 12 20 12 28a12 12 0 0 0 24 0C36 20 28 13 24 5ZM17 28a7 7 0 0 0 7 7"/>
+                            </svg>
+                            <h4>Care for tight-feeling areas</h4>
+                            <p>Edith adapts her approach to areas that feel uncomfortable or particularly sensitive.</p>
+                        </div>
+                        <div class="bn-hydro-benefit">
+                            <svg viewBox="0 0 48 48" aria-hidden="true" focusable="false">
+                                <path d="M9 39c9-8 18-15 26-24M13 34C6 18 18 11 38 8c0 21-8 33-25 26Zm9-8 1-9m5 4 8-1"/>
+                            </svg>
+                            <h4>Support for the skin barrier</h4>
+                            <p>A layer of moisturising skincare helps hold moisture in the skin and keep it comfortable.</p>
+                        </div>
+                    </section>
+                </div>
+            </div>
+        </section>
+
+        <section id="treatment-steps" class="bn-deep-cleansing-section bn-deep-cleansing-process" aria-labelledby="treatment-process">
+            <div class="bn-detail-container">
+                <h2 id="treatment-process">Your facial, <em>step by step.</em></h2>
+                <p class="bn-deep-cleansing-section-intro">Edith starts by looking at your skin and asking about any sensitivity. The steps are adapted to how your skin feels on the day.</p>
+                <ol class="bn-detail-steps" role="list">
+                    <li>
+                        <h3>Talk through your skin</h3>
+                        <p>Edith asks where you notice dryness or tightness, how your skin reacts to products and whether you’ve had other treatments recently.</p>
+                    </li>
+                    <li>
+                        <h3>Prepare the skin</h3>
+                        <p>Edith cleanses the skin and takes particular care around areas that feel dry or sensitive.</p>
+                    </li>
+                    <li>
+                        <h3>Replenish moisture</h3>
+                        <p>Edith selects hydrating skincare to suit your skin that day, paying attention to the areas that feel most depleted.</p>
+                    </li>
+                    <li>
+                        <h3>Finish and discuss aftercare</h3>
+                        <p>Edith applies finishing skincare for comfort and talks through what to use at home.</p>
+                    </li>
+                </ol>
+            </div>
+        </section>
+
+        <section id="aftercare" class="bn-deep-cleansing-section bn-deep-cleansing-care" aria-label="Results and aftercare">
+            <article class="bn-deep-cleansing-care-panel bn-deep-cleansing-care-results" aria-labelledby="treatment-results">
+                <div class="bn-deep-cleansing-care-copy">
+                    <h2 id="treatment-results">What to expect <em>afterwards</em></h2>
+                    <p>Dry areas may feel softer and less tight, and your skin may look smoother and more supple. How long that feeling lasts depends on your skin and the products you use afterwards.</p>
+                    <div class="bn-deep-cleansing-care-timing">
+                        <p>If tightness keeps returning, tell Edith when you notice it and what you’ve tried. She can help you decide whether a change to your routine or another facial would be useful.</p>
+                    </div>
+                </div>
+            </article>
+            <article class="bn-deep-cleansing-care-panel bn-deep-cleansing-care-guidance" aria-labelledby="treatment-aftercare">
+                <div class="bn-deep-cleansing-care-copy">
+                    <h2 id="treatment-aftercare">Looking after <em>your skin</em></h2>
+                    <ul role="list">
+                        <li>Use a gentle cleanser and a moisturiser you already know your skin tolerates.</li>
+                        <li>If your skin feels sensitive, give it time to settle before introducing a new exfoliating product.</li>
+                        <li>Use broad-spectrum sunscreen when you go outdoors.</li>
+                    </ul>
+                </div>
+            </article>
+        </section>
+
+        <section id="price" class="bn-deep-cleansing-section bn-deep-cleansing-price" aria-labelledby="treatment-price">
+            <div class="bn-detail-container">
+                <div>
+                    <h2 id="treatment-price">Book your Hydro Intense Treatment.</h2>
+                    <div class="bn-detail-facts">
+                        <span class="bn-detail-duration">45 minutes</span>
+                        <p class="bn-price-amount" data-treatment-price="hydro-intense">£89</p>
+                    </div>
+                </div>
+                <div class="bn-deep-cleansing-price-actions">
+                    <a class="bn-detail-book" href="https://www.fresha.com/en-GB/a/be-nice-beauty-london-152-new-cavendish-street-cf2kha14/booking?offerItems=sv%3A24038372"
+                        target="_blank" rel="noopener noreferrer"
+                        aria-label="Book this facial on Fresha (opens in a new tab)">
+                        Book on Fresha <span aria-hidden="true">&#x2197;&#xFE0E;</span>
+                    </a>
+                    <address>152 New Cavendish Street<br>London, W1W 6YL</address>
+                    <a class="bn-deep-cleansing-directions bn-deep-cleansing-inline-link" href="https://maps.app.goo.gl/29rsQRJj4QyKzB9P6">Get directions</a>
+                </div>
+            </div>
+        </section>
+
+        <section id="faqs" class="bn-detail-faq bn-deep-cleansing-section" aria-labelledby="treatment-faq-title">
+            <div class="bn-detail-container bn-detail-overview-grid">
+                <div>
+                    <h2 id="treatment-faq-title">Questions before <em>your facial?</em></h2>
+                    <a class="bn-deep-cleansing-review-link bn-deep-cleansing-inline-link" href="/reviews.html">Read client reviews</a>
+                </div>
+                <div class="bn-home-faq-list">
+                    <details class="bn-home-faq-item" name="treatment-faq">
+                        <summary class="bn-home-faq-question">
+                            <span class="bn-home-faq-number" aria-hidden="true">01</span>
+                            <h3>How is Hydro Intense different from HydroFacial?</h3>
+                            <span class="bn-home-faq-toggle" aria-hidden="true"></span>
+                        </summary>
+                        <div class="bn-home-faq-content">
+                            <p class="bn-home-faq-answer">Hydro Intense puts moisture and skin comfort first. If you also want liquid-assisted exfoliation and suction for surface congestion, explore our <a href="/treatments/hydrofacial/">HydroFacial</a>.</p>
+                        </div>
+                    </details>
+
+                    <details class="bn-home-faq-item" name="treatment-faq">
+                        <summary class="bn-home-faq-question">
+                            <span class="bn-home-faq-number" aria-hidden="true">02</span>
+                            <h3>Can I book if my skin is sensitive?</h3>
+                            <span class="bn-home-faq-toggle" aria-hidden="true"></span>
+                        </summary>
+                        <div class="bn-home-faq-content">
+                            <p class="bn-home-faq-answer">Tell Edith what tends to make your skin react and which products you already tolerate. If it’s particularly sore or irritated at the moment, check with her before booking.</p>
+                        </div>
+                    </details>
+
+                    <details class="bn-home-faq-item" name="treatment-faq">
+                        <summary class="bn-home-faq-question">
+                            <span class="bn-home-faq-number" aria-hidden="true">03</span>
+                            <h3>What if my T-zone is oily but my cheeks feel dry?</h3>
+                            <span class="bn-home-faq-toggle" aria-hidden="true"></span>
+                        </summary>
+                        <div class="bn-home-faq-content">
+                            <p class="bn-home-faq-answer">Let Edith know which areas feel oily and which feel tight. She can assess them individually and help you choose the right facial.</p>
+                        </div>
+                    </details>
+
+                    <details class="bn-home-faq-item" name="treatment-faq">
+                        <summary class="bn-home-faq-question">
+                            <span class="bn-home-faq-number" aria-hidden="true">04</span>
+                            <h3>Will it help with fine lines?</h3>
+                            <span class="bn-home-faq-toggle" aria-hidden="true"></span>
+                        </summary>
+                        <div class="bn-home-faq-content">
+                            <p class="bn-home-faq-answer">Lines that are more noticeable when your skin feels dry may look softer after moisturising. Edith can help you decide whether hydration fits what you’d like to improve.</p>
+                        </div>
+                    </details>
+
+                    <details class="bn-home-faq-item" name="treatment-faq">
+                        <summary class="bn-home-faq-question">
+                            <span class="bn-home-faq-number" aria-hidden="true">05</span>
+                            <h3>How should I prepare?</h3>
+                            <span class="bn-home-faq-toggle" aria-hidden="true"></span>
+                        </summary>
+                        <div class="bn-home-faq-content">
+                            <p class="bn-home-faq-answer">Tell Edith about recent skin treatments, product sensitivities and any prescription products you use. If you have questions about changing prescribed skincare, ask your prescriber.</p>
+                        </div>
+                    </details>
+
+                    <details class="bn-home-faq-item" name="treatment-faq">
+                        <summary class="bn-home-faq-question">
+                            <span class="bn-home-faq-number" aria-hidden="true">06</span>
+                            <h3>How often should I book?</h3>
+                            <span class="bn-home-faq-toggle" aria-hidden="true"></span>
+                        </summary>
+                        <div class="bn-home-faq-content">
+                            <p class="bn-home-faq-answer">That depends on how your skin feels afterwards and how quickly dryness or tightness returns. Ask Edith when it might be useful to reassess your skin.</p>
+                        </div>
+                    </details>
+                </div>
+            </div>
+        </section>
+
+        <section class="bn-detail-related" aria-labelledby="treatment-related-title">
+            <div class="bn-detail-container">
+                <h2 id="treatment-related-title">Explore other <em>facials.</em></h2>
+                <ul>
+                    <li>
+                        <a class="bn-book" href="/deep-cleansing-with-manual-extraction.html">Deep Cleansing with Manual Extraction <span aria-hidden="true">→</span></a>
+                        <p>If your main concern is stubborn blackheads in particular areas, explore Edith’s 60-minute facial with targeted manual extraction.</p>
+                    </li>
+                    <li>
+                        <a class="bn-book" href="/treatments/hydrofacial/">HydroFacial <span aria-hidden="true">→</span></a>
+                        <p>If surface congestion is a concern alongside dryness, explore this facial combining exfoliation, suction and hydration.</p>
+                    </li>
+                </ul>
+                <a class="bn-detail-back" href="/treatments.html#facial">View all facial treatments</a>
             </div>
         </section>
     </main>
 
+    <!-- =========================================
+     FOOTER
+========================================== -->
     <footer class="site-footer">
 
         <div class="footer-container">
@@ -236,7 +564,9 @@
 
     </footer>
 
-    <script src="/script.js" defer></script>
+    <script src="/prices-data.js"></script>
+    <script src="/script.js"></script>
+
 </body>
 
 </html>
