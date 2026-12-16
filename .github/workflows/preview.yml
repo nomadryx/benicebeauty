@@ -68,6 +68,10 @@ jobs:
                   "how-does-led-light-therapy-work",
               "chemical-peel-face-treatment.html":
                   "chemical-peel-face-treatment",
+              "what-is-a-manual-extraction-facial.html":
+                  "what-is-a-manual-extraction-facial",
+              "manual-extraction-facial-vs-machine-treatments.html":
+                  "manual-extraction-facial-vs-machine-treatments",
               "the-benefit-facial-treatments.html":
                   "the-benefit-facial-treatments",
           }
