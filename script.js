@@ -266,10 +266,11 @@
        CENTRAL PRICE LIST
     ========================================== */
 
+    const treatmentPrices = document.querySelectorAll("[data-treatment-price]");
+
     if (
-      document.body.classList.contains("prices-page") &&
-      window.BN_PRICES &&
-      window.BN_PRICES.treatments
+      window.BN_PRICES?.treatments &&
+      (document.body.classList.contains("prices-page") || treatmentPrices.length)
     ) {
       const priceData = window.BN_PRICES;
       const currency = priceData.currency || "GBP";
@@ -473,6 +474,26 @@
         );
       }
 
+      function renderTreatmentPrice(amount, treatment, today) {
+        if (!amount) return;
+
+        if (treatment.price === null) {
+          amount.classList.remove("bn-price-amount");
+          amount.classList.add("bn-price-on-request");
+          amount.removeAttribute("aria-label");
+          amount.textContent = "Price on enquiry";
+          return;
+        }
+
+        renderPrice(
+          amount,
+          treatment.price,
+          treatment.offer,
+          today,
+          { from: treatment.from === true }
+        );
+      }
+
       const priceRows = Array.from(
         document.querySelectorAll(
           ".bn-prices-catalog [data-price-id]"
@@ -488,6 +509,11 @@
 
       function updatePrices() {
         const today = todayInLondon();
+
+        treatmentPrices.forEach(amount => {
+          const treatment = priceData.treatments[amount.dataset.treatmentPrice];
+          if (treatment) renderTreatmentPrice(amount, treatment, today);
+        });
 
         priceRows.forEach(({ row, treatment }) => {
           if (row.classList.contains("bn-price-row-laser")) {
@@ -558,23 +584,7 @@
             ".bn-price-action > .bn-price-on-request"
           );
 
-          if (!amount) return;
-
-          if (treatment.price === null) {
-            amount.classList.remove("bn-price-amount");
-            amount.classList.add("bn-price-on-request");
-            amount.removeAttribute("aria-label");
-            amount.textContent = "Price on enquiry";
-            return;
-          }
-
-          renderPrice(
-            amount,
-            treatment.price,
-            treatment.offer,
-            today,
-            { from: treatment.from === true }
-          );
+          renderTreatmentPrice(amount, treatment, today);
         });
       }
 
@@ -1166,6 +1176,7 @@
         document.querySelectorAll(
           ".bn-catalog .bn-category-heading, " +
           ".bn-catalog .bn-treatment, " +
+          ".bn-facial-overview-grid > li, " +
           ".bn-guidance-inner"
         )
       );
@@ -1415,7 +1426,7 @@
 
         function treatmentFromHash() {
           const target = document.getElementById(window.location.hash.slice(1));
-          return target?.matches(".bn-catalog .bn-treatment") ? target : null;
+          return target?.matches(".bn-catalog :is(.bn-treatment, .bn-facial-overview-grid > li)") ? target : null;
         }
 
         function indexFromHash(treatment) {

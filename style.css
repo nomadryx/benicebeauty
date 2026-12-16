@@ -12933,3 +12933,165 @@ a.bn-blog-read:focus-visible>span {
         grid-template-columns: minmax(0, 1fr);
     }
 }
+
+/* Facial treatment overview */
+.bn-facial-overview-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-auto-rows: 1fr;
+    gap: clamp(10px, 2vw, 24px);
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.bn-facial-card {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    overflow: hidden;
+    border-radius: 8px;
+    background: #35463d;
+    color: var(--cream);
+    text-decoration: none;
+}
+
+.bn-facial-card-image {
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 3 / 2;
+    object-fit: cover;
+}
+
+.bn-facial-card-copy {
+    position: relative;
+    background: inherit;
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 12px;
+    padding: clamp(10px, 1.6vw, 20px);
+}
+
+.bn-facial-card-name {
+    font-size: clamp(.9375rem, 1.45vw, 1.125rem);
+    font-weight: 600;
+    line-height: 1.3;
+}
+
+.bn-facial-card-footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    padding-top: 8px;
+    border-top: 1px solid rgb(239 233 222 / .28);
+    font-size: .8125rem;
+    line-height: 1.25;
+}
+
+.bn-facial-card-footer > [aria-hidden="true"] {
+    flex: none;
+    font-size: 1.2rem;
+    line-height: 1;
+}
+
+.bn-facial-card:focus-visible {
+    outline: 2px solid var(--deep-green);
+    outline-offset: 3px;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+    .treatments-page.bn-treatments-motion .bn-facial-overview-grid > .bn-treatment-reveal {
+        transform: translateY(24px);
+        transition: none;
+    }
+
+    .treatments-page.bn-treatments-motion .bn-facial-overview-grid > .bn-treatment-reveal.is-visible {
+        transform: none;
+        animation: bnFacialCardEntrance 1.05s cubic-bezier(.38, 0, .34, 1) both;
+        animation-delay: var(--bn-facial-card-delay, 0ms);
+    }
+
+    .treatments-page.bn-treatments-motion .bn-facial-overview-grid > .bn-treatment-reveal:focus-within {
+        opacity: 1;
+        transform: none;
+        animation: none;
+    }
+
+    @media (max-width: 699px) {
+        .bn-facial-overview-grid > li:nth-child(even) {
+            --bn-facial-card-delay: 115ms;
+        }
+    }
+
+    @media (min-width: 700px) {
+        .bn-facial-overview-grid > li:nth-child(3n + 2) {
+            --bn-facial-card-delay: 115ms;
+        }
+
+        .bn-facial-overview-grid > li:nth-child(3n) {
+            --bn-facial-card-delay: 230ms;
+        }
+    }
+
+    @keyframes bnFacialCardEntrance {
+        from {
+            opacity: 0;
+            transform: translateY(24px);
+        }
+
+        to {
+            opacity: 1;
+            transform: none;
+        }
+    }
+}
+
+@media (hover: hover) and (pointer: fine) {
+    .bn-facial-card:hover {
+        box-shadow: 0 8px 20px rgb(53 70 61 / .18);
+    }
+
+    .bn-facial-card:hover .bn-facial-card-name {
+        text-decoration: underline;
+        text-underline-offset: .18em;
+    }
+}
+
+@media (hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference) {
+    .bn-facial-card {
+        transition: transform .25s ease, box-shadow .25s ease;
+    }
+
+    .bn-facial-card-image,
+    .bn-facial-card-footer > [aria-hidden="true"] {
+        transition: transform .25s ease;
+    }
+
+    .bn-facial-card:hover {
+        transform: translateY(-3px);
+    }
+
+    .bn-facial-card:hover .bn-facial-card-image {
+        transform: scale(1.035);
+    }
+
+    .bn-facial-card:hover .bn-facial-card-footer > [aria-hidden="true"] {
+        transform: translateX(2px);
+    }
+}
+
+.bn-facial-details-heading {
+    margin-block: clamp(36px, 6vw, 64px) 20px;
+    color: var(--chocolate);
+    font: 400 clamp(1.75rem, 3vw, 2.25rem)/1.15 var(--font-serif);
+}
+
+@media (min-width: 700px) {
+    .bn-facial-overview-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+}
