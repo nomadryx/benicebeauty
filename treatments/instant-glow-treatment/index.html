@@ -3,11 +3,16 @@
 
 <head>
     <meta charset="UTF-8">
+    <meta property="og:site_name" content="Be Nice Beauty">
+    <meta property="og:locale" content="en_GB">
+    <meta name="twitter:card" content="summary_large_image">
     <link rel="icon" type="image/svg+xml" href="/images/favicon.svg">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="robots" content="noindex, follow">
+    <meta name="robots" content="noindex">
     <link rel="canonical" href="https://benicebeauty.co.uk/treatments/instant-glow-treatment/">
-    <title>Instant Glow Treatment | Be Nice Beauty</title>
+    <title>Instant Glow Treatment in Fitzrovia | Be Nice Beauty</title>
+    <meta name="description"
+        content="Book a 45-minute Instant Glow Treatment with Edith in Fitzrovia, London. A personalised facial focused on a brighter-looking complexion and smoother texture.">
 
     <!-- Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -21,10 +26,23 @@
     <!-- Font Awesome – social icons -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
 
-    <link rel="stylesheet" href="/style.css">
+    <link rel="stylesheet" href="/style.css?v=facial-benefits">
+    <!-- Link sharing preview -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Instant Glow Treatment in Fitzrovia | Be Nice Beauty">
+    <meta property="og:description"
+        content="Book a 45-minute Instant Glow Treatment with Edith in Fitzrovia, London. A personalised facial focused on a brighter-looking complexion and smoother texture.">
+    <meta property="og:url" content="https://benicebeauty.co.uk/treatments/instant-glow-treatment/">
+    <meta property="og:image" content="https://benicebeauty.co.uk/images/instant-glow-treatment.webp">
+    <meta property="og:image:alt" content="Illustration of facial skincare being applied to a reclining client’s cheek">
 </head>
 
-<body class="treatment-detail-page">
+<body class="treatment-detail-page bn-full-facial-page instant-glow-treatment-page">
+
+    <!-- =========================================
+       HEADER
+  ========================================== -->
+
     <header class="site-header" id="siteHeader">
 
         <!-- TOP BAR -->
@@ -123,19 +141,264 @@
     </header>
 
     <main id="main-content">
-        <section class="bn-detail-hero" aria-labelledby="treatment-title">
-            <div class="bn-detail-container">
+        <section class="bn-deep-cleansing-hero" aria-labelledby="treatment-title">
+            <img src="/images/instant-glow-treatment.webp" width="960" height="640"
+                alt="Illustration of facial skincare being applied to a reclining client’s cheek" fetchpriority="high">
+            <div class="bn-detail-container bn-deep-cleansing-hero-copy">
                 <nav class="bn-detail-breadcrumb" aria-label="Breadcrumb">
+                    <a href="/index.html">Home</a>
+                    <span aria-hidden="true">/</span>
                     <a href="/treatments.html#facial">Facial treatments</a>
                 </nav>
-                <div class="bn-detail-intro">
-                    <h1 id="treatment-title">Instant Glow Treatment</h1>
+                <h1 id="treatment-title">Instant Glow <em>Treatment</em></h1>
+                <p>A radiance-focused facial with Edith in Fitzrovia for skin that looks dull or tired.</p>
+                <a class="bn-detail-book" href="https://www.fresha.com/en-GB/a/be-nice-beauty-london-152-new-cavendish-street-cf2kha14/booking?offerItems=sv%3A24038401"
+                target="_blank" rel="noopener noreferrer"
+                aria-label="Book this facial on Fresha (opens in a new tab)">
+                Book on Fresha <span aria-hidden="true">&#x2197;&#xFE0E;</span>
+                </a>
+            </div>
+        </section>
+
+        <div class="bn-deep-cleansing-facts">
+            <div class="bn-detail-container">
+                <dl>
+                    <div>
+                        <dt>Duration</dt>
+                        <dd>45 minutes</dd>
+                    </div>
+                    <div>
+                        <dt>Price</dt>
+                        <dd data-treatment-price="instant-glow">£89</dd>
+                    </div>
+                    <div>
+                        <dt>Where</dt>
+                        <dd>Fitzrovia, London</dd>
+                    </div>
+                </dl>
+            </div>
+        </div>
+
+        <script>
+            (() => {
+                const facts = document.querySelector(".bn-deep-cleansing-facts dl");
+                const motion = window.matchMedia("(prefers-reduced-motion: no-preference)");
+                if (!facts || !motion.matches || !("IntersectionObserver" in window)) return;
+
+                const observer = new IntersectionObserver(([entry]) => {
+                    if (entry.intersectionRatio < 0.25) return;
+
+                    facts.classList.replace("is-awaiting-entrance", "is-entering");
+                    observer.disconnect();
+                }, { threshold: 0.25 });
+
+                observer.observe(facts);
+                facts.classList.add("is-awaiting-entrance");
+            })();
+        </script>
+
+        <nav class="bn-deep-cleansing-jump" aria-label="On this page">
+            <ul class="bn-detail-container">
+                <li><a href="#about-the-facial">About the facial</a></li>
+                <li><a href="#benefits">Benefits</a></li>
+                <li><a href="#treatment-steps">How it works</a></li>
+                <li><a href="#aftercare">Results &amp; aftercare</a></li>
+                <li><a href="#price">Price</a></li>
+                <li><a href="#faqs">FAQs</a></li>
+            </ul>
+        </nav>
+
+        <section id="about-the-facial" class="bn-deep-cleansing-section" aria-labelledby="treatment-overview">
+            <div class="bn-detail-container bn-deep-cleansing-introduction">
+                <div class="bn-deep-cleansing-about">
+                    <h2 id="treatment-overview">About <em>the treatment.</em></h2>
+                    <figure>
+                        <div class="bn-deep-cleansing-photo">
+                            <img src="/images/instant-glow-skincare.webp" width="1200" height="800" loading="lazy" decoding="async"
+                                alt="A woman applying skincare to her cheek beside a mirror">
+                        </div>
+                        <figcaption>Illustration of a simple skincare routine.</figcaption>
+                    </figure>
+                    <div class="bn-deep-cleansing-about-copy">
+                        <p>You might notice it getting ready for dinner, or halfway through putting on make-up before an event. Your skin feels fine, but it looks a little flat in the mirror and make-up catches on the rougher patches.</p>
+                        <p>Instant Glow is a 45-minute facial for when you want your complexion to look fresher. Edith starts by asking what you’ve noticed, how your skin usually reacts and whether there’s a date you’re getting ready for.</p>
+                        <p>The focus is radiance and the feel of surface texture. The skincare is chosen for the skin you have that day, especially if some areas feel drier or more sensitive than others.</p>
+                        <p>If tightness and dryness are what brought you in, Hydro Intense is worth comparing. If it’s the dull look that bothers you most, Instant Glow is designed around that concern.</p>
+                    </div>
                 </div>
-                <a class="bn-detail-back" href="/treatments.html#instant-glow-treatment">Back to treatments</a>
+
+                <section class="bn-deep-cleansing-suitability" aria-labelledby="treatment-suitability">
+                    <h3 id="treatment-suitability">Is this facial for you?</h3>
+                    <ul class="bn-deep-cleansing-concerns" role="list">
+                        <li>Dull or tired-looking skin</li>
+                        <li>Rough-feeling patches</li>
+                        <li>Skin that looks a little uneven in tone</li>
+                        <li>A refresh before a special occasion</li>
+                    </ul>
+                    <p>If your skin is currently sore, visibly irritated or recovering from a recent treatment, <a class="bn-deep-cleansing-inline-link" href="/contact.html">get in touch before booking</a> to discuss what would suit your skin.</p>
+                </section>
+            </div>
+        </section>
+
+        <section id="benefits" class="bn-deep-cleansing-section bn-new-facial-benefits bn-new-facial-benefits--glow" aria-labelledby="treatment-benefits">
+            <div class="bn-detail-container">
+                <h2 id="treatment-benefits">How your skin <em>can benefit.</em></h2>
+                <div class="bn-glow-benefits-layout">
+                    <div class="bn-new-facial-benefits-lead">
+                        <h3>A brighter, more even-looking glow</h3>
+                        <p>A complexion that looks flat or patchy with dullness may look fresher and more luminous after the facial.</p>
+                    </div>
+                    <div class="bn-new-facial-benefits-lead">
+                        <h3>Smoother-feeling texture</h3>
+                        <p>Dry or rough-feeling patches may feel softer and smoother to the touch.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="treatment-steps" class="bn-deep-cleansing-section bn-deep-cleansing-process" aria-labelledby="treatment-process">
+            <div class="bn-detail-container">
+                <h2 id="treatment-process">Your facial, <em>step by step.</em></h2>
+                <p class="bn-deep-cleansing-section-intro">The appointment starts with a look at the areas that appear dull or feel rough. Mention any event you’re planning around or products your skin reacts to.</p>
+                <ol class="bn-detail-steps" role="list">
+                    <li>
+                        <h3>Discuss what you want to refresh</h3>
+                        <p>Point out where your skin looks dull or feels rough. Mention any products you react to and whether you’re planning around a particular date.</p>
+                    </li>
+                    <li>
+                        <h3>Prepare the skin</h3>
+                        <p>A cleanse prepares the skin. Areas that feel sensitive can be approached more gently.</p>
+                    </li>
+                    <li>
+                        <h3>Focus on radiance</h3>
+                        <p>Skincare is selected to refresh the look of dull areas and improve the feel of rough patches where suitable.</p>
+                    </li>
+                    <li>
+                        <h3>Finish and plan aftercare</h3>
+                        <p>Finishing care is chosen for the way your skin feels. Discuss any changes to your routine if you’re preparing for an event.</p>
+                    </li>
+                </ol>
+            </div>
+        </section>
+
+        <section id="aftercare" class="bn-deep-cleansing-section bn-deep-cleansing-care" aria-label="Results and aftercare">
+            <article class="bn-deep-cleansing-care-panel bn-deep-cleansing-care-results" aria-labelledby="treatment-results">
+                <div class="bn-deep-cleansing-care-copy">
+                    <h2 id="treatment-results">What to expect <em>afterwards</em></h2>
+                    <p>You may notice a fresher look and smoother feel after the facial. The visible change varies with your starting texture, sensitivity and how your skin responds.</p>
+                    <div class="bn-deep-cleansing-care-timing">
+                        <p>If you’re booking for an event and it’s your first visit, give Edith the date in advance. She can help you leave a comfortable gap before the occasion.</p>
+                    </div>
+                </div>
+            </article>
+            <article class="bn-deep-cleansing-care-panel bn-deep-cleansing-care-guidance" aria-labelledby="treatment-aftercare">
+                <div class="bn-deep-cleansing-care-copy">
+                    <h2 id="treatment-aftercare">Looking after <em>your skin</em></h2>
+                    <ul role="list">
+                        <li>Use a gentle cleanser and your usual moisturiser.</li>
+                        <li>Give sensitive areas time to settle before trying a new exfoliant or changing your routine.</li>
+                        <li>Use broad-spectrum sunscreen when you go outdoors.</li>
+                    </ul>
+                </div>
+            </article>
+        </section>
+
+        <section id="price" class="bn-deep-cleansing-section bn-deep-cleansing-price" aria-labelledby="treatment-price">
+            <div class="bn-detail-container">
+                <div>
+                    <h2 id="treatment-price">Book your facial.</h2>
+                    <div class="bn-detail-facts">
+                        <span class="bn-detail-duration">45 minutes</span>
+                        <p class="bn-price-amount" data-treatment-price="instant-glow">£89</p>
+                    </div>
+                </div>
+                <div class="bn-deep-cleansing-price-actions">
+                    <a class="bn-detail-book" href="https://www.fresha.com/en-GB/a/be-nice-beauty-london-152-new-cavendish-street-cf2kha14/booking?offerItems=sv%3A24038401"
+                        target="_blank" rel="noopener noreferrer"
+                        aria-label="Book this facial on Fresha (opens in a new tab)">
+                        Book on Fresha <span aria-hidden="true">&#x2197;&#xFE0E;</span>
+                    </a>
+                    <address>152 New Cavendish Street<br>London, W1W 6YL</address>
+                    <a class="bn-deep-cleansing-directions bn-deep-cleansing-inline-link" href="https://maps.app.goo.gl/29rsQRJj4QyKzB9P6">Get directions</a>
+                </div>
+            </div>
+        </section>
+
+        <section id="faqs" class="bn-detail-faq bn-deep-cleansing-section" aria-labelledby="treatment-faq-title">
+            <div class="bn-detail-container bn-detail-overview-grid">
+                <div>
+                    <h2 id="treatment-faq-title">Questions before <em>your facial?</em></h2>
+                    <a class="bn-deep-cleansing-review-link bn-deep-cleansing-inline-link" href="/reviews.html">Read client reviews</a>
+                </div>
+                <div class="bn-home-faq-list">
+                    <details class="bn-home-faq-item" name="treatment-faq">
+                        <summary class="bn-home-faq-question">
+                            <span class="bn-home-faq-number" aria-hidden="true">01</span>
+                            <h3>When should I book it before an event?</h3>
+                            <span class="bn-home-faq-toggle" aria-hidden="true"></span>
+                        </summary>
+                        <div class="bn-home-faq-content">
+                            <p class="bn-home-faq-answer">Ask Edith about timing and give her the date, especially if it’s your first facial or your skin reacts easily. Leave time for your skin to settle before the occasion.</p>
+                        </div>
+                    </details>
+
+                    <details class="bn-home-faq-item" name="treatment-faq">
+                        <summary class="bn-home-faq-question">
+                            <span class="bn-home-faq-number" aria-hidden="true">02</span>
+                            <h3>What if my skin looks dull and feels dry?</h3>
+                            <span class="bn-home-faq-toggle" aria-hidden="true"></span>
+                        </summary>
+                        <div class="bn-home-faq-content">
+                            <p class="bn-home-faq-answer">Tell Edith which bothers you most. Instant Glow focuses on radiance. Hydro Intense puts moisture and skin comfort first.</p>
+                        </div>
+                    </details>
+
+                    <details class="bn-home-faq-item" name="treatment-faq">
+                        <summary class="bn-home-faq-question">
+                            <span class="bn-home-faq-number" aria-hidden="true">03</span>
+                            <h3>Will one facial even out pigmentation?</h3>
+                            <span class="bn-home-faq-toggle" aria-hidden="true"></span>
+                        </summary>
+                        <div class="bn-home-faq-content">
+                            <p class="bn-home-faq-answer">This facial focuses on dullness. If dark marks or persistent uneven pigmentation are your main concern, get in touch before booking to discuss a more suitable starting point.</p>
+                        </div>
+                    </details>
+
+                    <details class="bn-home-faq-item" name="treatment-faq">
+                        <summary class="bn-home-faq-question">
+                            <span class="bn-home-faq-number" aria-hidden="true">04</span>
+                            <h3>Can I book if my skin reacts easily?</h3>
+                            <span class="bn-home-faq-toggle" aria-hidden="true"></span>
+                        </summary>
+                        <div class="bn-home-faq-content">
+                            <p class="bn-home-faq-answer">Let Edith know about sensitivities, allergies and any recent treatment. If your skin is already sore or irritated, get in touch before booking.</p>
+                        </div>
+                    </details>
+                </div>
+            </div>
+        </section>
+
+        <section class="bn-detail-related" aria-labelledby="treatment-related-title">
+            <div class="bn-detail-container">
+                <h2 id="treatment-related-title">Explore other <em>facials.</em></h2>
+                <ul>
+                    <li>
+                        <a class="bn-book" href="/treatments/hydro-intense-treatment/">Hydro Intense Treatment <span aria-hidden="true">&#x2192;&#xFE0E;</span></a>
+                        <p>For skin that regularly feels dry or tight.</p>
+                    </li>
+                    <li>
+                        <a class="bn-book" href="/treatments/bespoke-korean-glass-facial/">Bespoke Korean Glass Facial <span aria-hidden="true">&#x2192;&#xFE0E;</span></a>
+                        <p>A longer, personalised facial focused on hydration and a dewy finish.</p>
+                    </li>
+                </ul>
+                <a class="bn-detail-back" href="/treatments.html#facial">View all facial treatments</a>
             </div>
         </section>
     </main>
 
+    <!-- =========================================
+     FOOTER
+========================================== -->
     <footer class="site-footer">
 
         <div class="footer-container">
@@ -236,7 +499,9 @@
 
     </footer>
 
-    <script src="/script.js" defer></script>
+    <script src="/prices-data.js"></script>
+    <script src="/script.js"></script>
+
 </body>
 
 </html>
