@@ -12903,10 +12903,6 @@ a.bn-blog-read:focus-visible>span {
     }
 }
 
-.bn-hydro-benefit-group h3 {
-    font-size: clamp(26px, 3vw, 38px);
-}
-
 .bn-hydro-benefit h4 {
     margin: 0;
     font: 600 1rem/1.4 var(--font-sans);
@@ -13093,5 +13089,404 @@ a.bn-blog-read:focus-visible>span {
 @media (min-width: 700px) {
     .bn-facial-overview-grid {
         grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+}
+
+/* Benefit sections for the radiance, age refinement and glass facial pages */
+.bn-new-facial-benefits h2 {
+    margin-bottom: clamp(22px, 4vw, 42px);
+}
+
+.treatment-detail-page .bn-new-facial-benefits h2 em {
+    color: inherit;
+}
+
+.bn-new-facial-benefits p,
+.bn-new-facial-benefits dd {
+    margin: .4em 0 0;
+    line-height: 1.65;
+}
+
+/* Instant Glow */
+.bn-new-facial-benefits--glow {
+    background: var(--blush);
+    color: var(--chocolate);
+}
+
+.bn-glow-benefits-layout {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: clamp(16px, 3vw, 32px);
+    align-items: stretch;
+}
+
+.bn-new-facial-benefits-lead {
+    display: grid;
+    align-content: center;
+    padding: clamp(22px, 3vw, 44px);
+    border: 1px solid rgb(74 56 48 / .28);
+    background: var(--cream);
+}
+
+.bn-new-facial-benefits-lead h3,
+.bn-glass-benefits-heading h3 {
+    font: 400 clamp(1.5rem, 3vw, 2.5rem)/1.18 var(--font-serif);
+}
+
+.bn-refinement-benefits-list {
+    margin: 0;
+}
+
+.bn-new-facial-benefits dt,
+.bn-glass-benefits-list h4 {
+    font-weight: 600;
+}
+
+/* Age Refinement */
+.bn-new-facial-benefits--refinement {
+    background: var(--chocolate);
+    color: var(--cream);
+}
+
+.bn-new-facial-benefits--refinement h2 {
+    color: inherit;
+}
+
+.treatment-detail-page .bn-new-facial-benefits--refinement h2 em {
+    color: var(--blush);
+}
+
+.bn-new-facial-benefits-intro {
+    max-width: 640px;
+}
+
+.bn-refinement-benefits-list {
+    margin-top: 24px;
+    border-top: 1px solid rgb(239 233 222 / .32);
+}
+
+.bn-refinement-benefits-list > div {
+    display: grid;
+    grid-template-columns: minmax(0, .7fr) minmax(0, 1.4fr);
+    gap: 16px 32px;
+    padding: 20px 0;
+    border-bottom: 1px solid rgb(239 233 222 / .32);
+}
+
+.bn-refinement-benefits-list dt {
+    font: 400 clamp(1.25rem, 2.3vw, 1.75rem)/1.25 var(--font-serif);
+}
+
+.bn-refinement-benefits-list dd {
+    margin-top: 0;
+}
+
+/* Korean Glass Facial */
+.bn-new-facial-benefits--glass {
+    background: var(--deep-green);
+    color: var(--cream);
+}
+
+.bn-full-facial-page .bn-new-facial-benefits--glass h2,
+.bn-full-facial-page .bn-new-facial-benefits--glass h3 {
+    color: inherit;
+}
+
+.bn-glass-benefits-heading {
+    max-width: 550px;
+    margin-inline: auto;
+    text-align: center;
+}
+
+.bn-glass-benefits-list {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 18px 42px;
+    max-width: 850px;
+    margin: 30px auto 0;
+    padding: 0;
+    list-style: none;
+}
+
+.bn-glass-benefits-list > li {
+    padding: 14px 0 0 14px;
+    border-top: 1px solid rgb(239 233 222 / .4);
+    border-left: 2px solid var(--blush);
+}
+
+@media (max-width: 650px) {
+    .bn-glow-benefits-layout,
+    .bn-refinement-benefits-list > div,
+    .bn-glass-benefits-list {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .bn-refinement-benefits-list > div {
+        gap: 8px;
+    }
+}
+
+/* Hydro Intense benefits */
+.bn-deep-cleansing-benefits.bn-intense-benefits {
+    background: var(--cream);
+}
+
+.bn-intense-benefits-layout {
+    display: grid;
+    grid-template-columns: minmax(0, .78fr) minmax(0, 1.22fr);
+    gap: clamp(24px, 5vw, 56px);
+    margin-top: clamp(24px, 4vw, 40px);
+}
+
+.bn-intense-benefits-highlight {
+    display: grid;
+    align-content: center;
+    gap: 22px;
+    padding: clamp(22px, 4vw, 44px);
+    background: var(--sage);
+    border-radius: 6px;
+}
+
+.bn-intense-benefits-support {
+    display: grid;
+    align-content: center;
+}
+
+.bn-intense-benefits-extra {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 18px 24px;
+    padding: 20px 0;
+    border-top: 1px solid rgb(74 56 48 / .25);
+}
+
+.bn-intense-benefits-extra:last-child {
+    border-bottom: 1px solid rgb(74 56 48 / .25);
+}
+
+.bn-intense-benefits-extra h3,
+.bn-intense-benefits-extra > .bn-hydro-benefit:only-of-type {
+    grid-column: 1 / -1;
+}
+
+@media (max-width: 780px) {
+    .bn-intense-benefits-layout {
+        grid-template-columns: minmax(0, 1fr);
+    }
+}
+
+@media (max-width: 460px) {
+    .bn-intense-benefits-extra {
+        grid-template-columns: minmax(0, 1fr);
+    }
+}
+
+/* Bespoke Skin Correction: cream rows on a sage section */
+.bn-new-facial-benefits--correction {
+    background: var(--sage);
+    color: var(--chocolate);
+}
+
+.bn-correction-benefits-intro {
+    max-width: 52ch;
+}
+
+.bn-correction-benefits-list {
+    margin: 24px 0 0;
+    background: var(--cream);
+    border-top: 3px solid var(--deep-green);
+}
+
+.bn-correction-benefits-list > div {
+    display: grid;
+    grid-template-columns: minmax(0, .65fr) minmax(0, 1.35fr);
+    gap: 8px 26px;
+    padding: clamp(16px, 3vw, 28px);
+}
+
+.bn-correction-benefits-list > div + div {
+    border-top: 1px solid rgb(74 56 48 / .2);
+}
+
+.bn-correction-benefits-list dt {
+    color: var(--deep-green);
+    font: 400 clamp(21px, 2.1vw, 28px)/1.2 var(--font-serif);
+}
+
+.bn-correction-benefits-list dd {
+    margin: 0;
+}
+
+/* Express Facial: a concise row on chocolate */
+.bn-new-facial-benefits--express {
+    background: var(--chocolate);
+    color: var(--cream);
+}
+
+.treatment-detail-page .bn-new-facial-benefits--express h2 {
+    color: inherit;
+}
+
+.treatment-detail-page .bn-new-facial-benefits--express h2 em {
+    color: var(--sage);
+}
+
+.bn-express-benefits-list,
+.bn-eye-benefits-list {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.bn-express-benefits-list {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    margin-top: 28px;
+    border-block: 1px solid rgb(239 233 222 / .35);
+}
+
+.bn-express-benefits-list > li {
+    padding: 20px clamp(12px, 2.2vw, 28px);
+}
+
+.bn-express-benefits-list > li + li {
+    border-left: 1px solid rgb(239 233 222 / .35);
+}
+
+.bn-express-benefits-list h3,
+.bn-eye-benefits-list h3 {
+    color: inherit;
+    font: 400 clamp(21px, 2.1vw, 28px)/1.2 var(--font-serif);
+}
+
+/* Intense Eye Firming: a photo beside focused benefits */
+.bn-deep-cleansing-about.bn-eye-about {
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-areas: "title" "copy";
+}
+
+.bn-new-facial-benefits--eye {
+    background: var(--blush);
+    color: var(--chocolate);
+}
+
+.bn-eye-benefits-layout {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    gap: clamp(20px, 4vw, 54px);
+    align-items: center;
+}
+
+.bn-eye-benefits-layout figure {
+    margin: 0;
+}
+
+.bn-eye-benefits-layout img {
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 3 / 2;
+    object-fit: cover;
+    border-radius: 6px;
+}
+
+.bn-eye-benefits-layout figcaption {
+    margin-top: 9px;
+    font-size: .8125rem;
+}
+
+.bn-eye-benefits-list > li {
+    padding: 15px 0;
+    border-bottom: 1px solid rgb(74 56 48 / .26);
+}
+
+.bn-eye-benefits-list > li:first-child {
+    padding-top: 0;
+}
+
+.bn-eye-benefits-list h3 {
+    color: var(--deep-green);
+}
+
+@media (min-width: 681px) and (max-width: 920px) {
+    .bn-express-benefits-list {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .bn-express-benefits-list > li:nth-child(odd) {
+        border-left: 0;
+    }
+
+    .bn-express-benefits-list > li:nth-child(n + 3) {
+        border-top: 1px solid rgb(239 233 222 / .35);
+    }
+}
+
+@media (max-width: 680px) {
+    .bn-correction-benefits-list > div,
+    .bn-express-benefits-list,
+    .bn-eye-benefits-layout {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .bn-express-benefits-list > li {
+        padding-inline: 0;
+    }
+
+    .bn-express-benefits-list > li + li {
+        border-left: 0;
+        border-top: 1px solid rgb(239 233 222 / .35);
+    }
+}
+
+/* Facial Massage benefits */
+.bn-massage-benefits {
+    background: var(--deep-green);
+    color: var(--cream);
+}
+
+.bn-massage-benefits-layout {
+    display: grid;
+    grid-template-columns: minmax(0, .9fr) minmax(0, 1.1fr);
+    gap: clamp(24px, 6vw, 72px);
+    align-items: start;
+}
+
+.treatment-detail-page .bn-massage-benefits h2 {
+    margin: 0;
+    color: inherit;
+}
+
+.treatment-detail-page .bn-massage-benefits h2 em {
+    color: var(--blush);
+}
+
+.bn-massage-benefits-list {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    border-top: 1px solid rgb(239 233 222 / .32);
+}
+
+.bn-massage-benefits-list > li {
+    padding-block: clamp(16px, 2.5vw, 26px);
+    border-bottom: 1px solid rgb(239 233 222 / .32);
+}
+
+.bn-massage-benefits-list h3 {
+    margin: 0 0 8px;
+    color: inherit;
+    font: 400 clamp(1.25rem, 2vw, 1.625rem)/1.2 var(--font-serif);
+}
+
+.bn-massage-benefits-list p {
+    margin: 0;
+    max-width: 52ch;
+    color: inherit;
+}
+
+@media (max-width: 720px) {
+    .bn-massage-benefits-layout {
+        grid-template-columns: minmax(0, 1fr);
     }
 }
