@@ -49,13 +49,11 @@ jobs:
           pages = {
               "index.html": "",
               "treatments.html": "treatments",
-              "deep-cleansing-with-manual-extraction.html":
-                  "treatments/deep-cleansing-with-manual-extraction",
               "prices.html": "prices",
               "about.html": "about-us",
               "contact.html": "contact",
               "reviews.html": "reviews",
-                            "blog.html": "blog",
+              "blog.html": "blog",
               "privacy-policy.html": "privacy-policy",
               "terms-and-conditions.html": "terms-and-conditions",
               "rf-microneedling-treatment.html":
@@ -158,6 +156,23 @@ jobs:
                   (folder / "index.html").write_text(
                       html, encoding="utf-8"
                   )
+
+          # Keep the previous preview URL working after moving this page.
+          (output / "deep-cleansing-with-manual-extraction.html").write_text(
+              """<!doctype html>
+          <html lang="en-GB">
+          <meta charset="utf-8">
+          <meta name="robots" content="noindex">
+          <meta http-equiv="refresh" content="0; url=treatments/deep-cleansing-with-manual-extraction/">
+          <title>Deep Cleansing with Manual Extraction</title>
+          <script>
+          window.location.replace("treatments/deep-cleansing-with-manual-extraction/" + window.location.search + window.location.hash);
+          </script>
+          <p><a href="treatments/deep-cleansing-with-manual-extraction/">Open Deep Cleansing with Manual Extraction</a></p>
+          </html>
+          """,
+              encoding="utf-8",
+          )
 
           for filename in assets:
               shutil.copy2(
