@@ -3,11 +3,16 @@
 
 <head>
     <meta charset="UTF-8">
+    <meta property="og:site_name" content="Be Nice Beauty">
+    <meta property="og:locale" content="en_GB">
+    <meta name="twitter:card" content="summary_large_image">
     <link rel="icon" type="image/svg+xml" href="/images/favicon.svg">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="robots" content="noindex, follow">
+    <meta name="robots" content="noindex">
     <link rel="canonical" href="https://benicebeauty.co.uk/treatments/intense-eye-firming-treatment/">
-    <title>Intense Eye Firming Treatment | Be Nice Beauty</title>
+    <title>Intense Eye Firming Treatment in Fitzrovia | Be Nice Beauty</title>
+    <meta name="description"
+        content="Book a 30-minute Intense Eye Firming Treatment in Fitzrovia, London. Focused cosmetic care for tired-looking eyes, fine lines and visible puffiness.">
 
     <!-- Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -21,10 +26,23 @@
     <!-- Font Awesome – social icons -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
 
-    <link rel="stylesheet" href="/style.css">
+    <link rel="stylesheet" href="/style.css?v=facial-correction-express-eye">
+    <!-- Link sharing preview -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Intense Eye Firming Treatment in Fitzrovia | Be Nice Beauty">
+    <meta property="og:description"
+        content="Book a 30-minute Intense Eye Firming Treatment in Fitzrovia, London. Focused cosmetic care for tired-looking eyes, fine lines and visible puffiness.">
+    <meta property="og:url" content="https://benicebeauty.co.uk/treatments/intense-eye-firming-treatment/">
+    <meta property="og:image" content="https://benicebeauty.co.uk/images/intense-eye-firming-treatment.webp">
+    <meta property="og:image:alt" content="Illustration of a gloved hand smoothing skincare beneath a client’s closed eye">
 </head>
 
-<body class="treatment-detail-page">
+<body class="treatment-detail-page bn-full-facial-page intense-eye-firming-treatment-page">
+
+    <!-- =========================================
+       HEADER
+  ========================================== -->
+
     <header class="site-header" id="siteHeader">
 
         <!-- TOP BAR -->
@@ -123,19 +141,270 @@
     </header>
 
     <main id="main-content">
-        <section class="bn-detail-hero" aria-labelledby="treatment-title">
-            <div class="bn-detail-container">
+        <section class="bn-deep-cleansing-hero" aria-labelledby="treatment-title">
+            <img src="/images/intense-eye-firming-treatment.webp" width="960" height="640"
+                alt="Illustration of a gloved hand smoothing skincare beneath a client’s closed eye" fetchpriority="high">
+            <div class="bn-detail-container bn-deep-cleansing-hero-copy">
                 <nav class="bn-detail-breadcrumb" aria-label="Breadcrumb">
+                    <a href="/index.html">Home</a>
+                    <span aria-hidden="true">/</span>
                     <a href="/treatments.html#facial">Facial treatments</a>
                 </nav>
-                <div class="bn-detail-intro">
-                    <h1 id="treatment-title">Intense Eye Firming Treatment</h1>
+                <h1 id="treatment-title">Intense Eye <em>Firming Treatment</em></h1>
+                <p>A 30-minute treatment with Edith in Fitzrovia, focused on the appearance of puffiness and fine lines around the eyes.</p>
+                <a class="bn-detail-book" href="https://www.fresha.com/en-GB/a/be-nice-beauty-london-152-new-cavendish-street-cf2kha14/booking?offerItems=sv%3A24038281"
+                target="_blank" rel="noopener noreferrer"
+                aria-label="Book this facial on Fresha (opens in a new tab)">
+                Book on Fresha <span aria-hidden="true">&#x2197;&#xFE0E;</span>
+                </a>
+            </div>
+        </section>
+
+        <div class="bn-deep-cleansing-facts">
+            <div class="bn-detail-container">
+                <dl>
+                    <div>
+                        <dt>Duration</dt>
+                        <dd>30 minutes</dd>
+                    </div>
+                    <div>
+                        <dt>Price</dt>
+                        <dd data-treatment-price="eye-firming">£59</dd>
+                    </div>
+                    <div>
+                        <dt>Where</dt>
+                        <dd>Fitzrovia, London</dd>
+                    </div>
+                </dl>
+            </div>
+        </div>
+
+        <script>
+            (() => {
+                const facts = document.querySelector(".bn-deep-cleansing-facts dl");
+                const motion = window.matchMedia("(prefers-reduced-motion: no-preference)");
+                if (!facts || !motion.matches || !("IntersectionObserver" in window)) return;
+
+                const observer = new IntersectionObserver(([entry]) => {
+                    if (entry.intersectionRatio < 0.25) return;
+
+                    facts.classList.replace("is-awaiting-entrance", "is-entering");
+                    observer.disconnect();
+                }, { threshold: 0.25 });
+
+                observer.observe(facts);
+                facts.classList.add("is-awaiting-entrance");
+            })();
+        </script>
+
+        <nav class="bn-deep-cleansing-jump" aria-label="On this page">
+            <ul class="bn-detail-container">
+                <li><a href="#about-the-facial">About the facial</a></li>
+                <li><a href="#benefits">Benefits</a></li>
+                <li><a href="#treatment-steps">How it works</a></li>
+                <li><a href="#aftercare">Results &amp; aftercare</a></li>
+                <li><a href="#price">Price</a></li>
+                <li><a href="#faqs">FAQs</a></li>
+            </ul>
+        </nav>
+
+        <section id="about-the-facial" class="bn-deep-cleansing-section" aria-labelledby="treatment-overview">
+            <div class="bn-detail-container bn-deep-cleansing-introduction">
+                <div class="bn-deep-cleansing-about bn-eye-about">
+                    <h2 id="treatment-overview">About <em>the treatment.</em></h2>
+                    <div class="bn-deep-cleansing-about-copy">
+                        <p>You may notice fine lines around your eyes when you smile, or that the area looks a little puffy in the morning. Sometimes the rest of your skin feels comfortable but the eye area still looks tired.</p>
+                        <p>Intense Eye Firming is a 30-minute facial treatment focused on the skin around the eyes. Edith asks what you notice most, which products you already use there and whether the area reacts easily.</p>
+                        <p>The treatment aims to leave the area feeling more comfortable and looking refreshed. Skincare is chosen for the delicate skin around the eyes and how easily it reacts.</p>
+                        <p>If your concerns are spread across the whole face, a general facial such as Age Refinement may give you more room to cover them.</p>
+                    </div>
                 </div>
-                <a class="bn-detail-back" href="/treatments.html#intense-eye-firming-treatment">Back to treatments</a>
+
+                <section class="bn-deep-cleansing-suitability" aria-labelledby="treatment-suitability">
+                    <h3 id="treatment-suitability">Is this facial for you?</h3>
+                    <ul class="bn-deep-cleansing-concerns" role="list">
+                        <li>Fine lines around the eyes</li>
+                        <li>Tired-looking skin around the eyes</li>
+                        <li>The appearance of mild puffiness</li>
+                        <li>An eye area that looks dry or less supple</li>
+                    </ul>
+                    <p>If your skin is currently sore, visibly irritated or recovering from a recent treatment, <a class="bn-deep-cleansing-inline-link" href="/contact.html">get in touch before booking</a> to discuss what would suit your skin.</p>
+                </section>
+            </div>
+        </section>
+
+        <section id="benefits" class="bn-deep-cleansing-section bn-new-facial-benefits bn-new-facial-benefits--eye" aria-labelledby="treatment-benefits">
+            <div class="bn-detail-container">
+                <h2 id="treatment-benefits">How your skin <em>can benefit.</em></h2>
+                <div class="bn-eye-benefits-layout">
+                <figure>
+                    <div class="bn-deep-cleansing-photo">
+                        <img src="/images/eye-firming-skincare.webp" width="1200" height="800" loading="lazy" decoding="async"
+                            alt="A woman applying a little moisturiser to her cheek by a window">
+                    </div>
+                    <figcaption>Illustration of gentle skincare near the eye area.</figcaption>
+                </figure>
+                    <ul class="bn-eye-benefits-list" role="list">
+                        <li>
+                            <h3>Temporarily less noticeable puffiness</h3>
+                            <p>Mild puffiness may look less noticeable for a short time. How much it changes depends on what is causing it.</p>
+                        </li>
+                        <li>
+                            <h3>Softer-looking fine dryness lines</h3>
+                            <p>Moisturising the eye area can soften the look of fine lines that stand out when the skin is dry.</p>
+                        </li>
+                        <li>
+                            <h3>More comfortable skin around the eyes</h3>
+                            <p>Focused hydration can ease the tight feeling that comes with dryness around the eyes.</p>
+                        </li>
+                        <li>
+                            <h3>A more rested look</h3>
+                            <p>The eye area may look fresher when the surrounding skin has a smoother, more hydrated appearance.</p>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <section id="treatment-steps" class="bn-deep-cleansing-section bn-deep-cleansing-process" aria-labelledby="treatment-process">
+            <div class="bn-detail-container">
+                <h2 id="treatment-process">Your facial, <em>step by step.</em></h2>
+                <p class="bn-deep-cleansing-section-intro">The appointment focuses on the skin around the eyes. The skincare is chosen around your main concern and how easily the area reacts.</p>
+                <ol class="bn-detail-steps" role="list">
+                    <li>
+                        <h3>Discuss the eye area</h3>
+                        <p>Mention puffiness, fine lines or dryness, along with product sensitivities and any recent treatment around the eyes.</p>
+                    </li>
+                    <li>
+                        <h3>Prepare the surrounding skin</h3>
+                        <p>The skin around the eyes is gently cleansed so its condition can be checked before selecting skincare.</p>
+                    </li>
+                    <li>
+                        <h3>Apply focused care</h3>
+                        <p>Skincare is selected for the eye area and your priorities. The appointment ends with advice on what to use at home if needed.</p>
+                    </li>
+                </ol>
+            </div>
+        </section>
+
+        <section id="aftercare" class="bn-deep-cleansing-section bn-deep-cleansing-care" aria-label="Results and aftercare">
+            <article class="bn-deep-cleansing-care-panel bn-deep-cleansing-care-results" aria-labelledby="treatment-results">
+                <div class="bn-deep-cleansing-care-copy">
+                    <h2 id="treatment-results">What to expect <em>afterwards</em></h2>
+                    <p>The skin around your eyes may feel softer and look a little fresher. How visible the change is depends on your skin and the specific concern you came in with.</p>
+                    <div class="bn-deep-cleansing-care-timing">
+                        <p>If you want to judge how the treatment looks before an important event, arrange the first appointment in advance and tell Edith the date.</p>
+                    </div>
+                </div>
+            </article>
+            <article class="bn-deep-cleansing-care-panel bn-deep-cleansing-care-guidance" aria-labelledby="treatment-aftercare">
+                <div class="bn-deep-cleansing-care-copy">
+                    <h2 id="treatment-aftercare">Looking after <em>your skin</em></h2>
+                    <ul role="list">
+                        <li>Avoid rubbing the area if it feels sensitive.</li>
+                        <li>Use eye-area skincare you already know you tolerate, and follow the aftercare Edith gives you.</li>
+                        <li>If you have an eye condition or recently had an eye procedure, seek advice from your treating professional before booking.</li>
+                    </ul>
+                </div>
+            </article>
+        </section>
+
+        <section id="price" class="bn-deep-cleansing-section bn-deep-cleansing-price" aria-labelledby="treatment-price">
+            <div class="bn-detail-container">
+                <div>
+                    <h2 id="treatment-price">Book your facial.</h2>
+                    <div class="bn-detail-facts">
+                        <span class="bn-detail-duration">30 minutes</span>
+                        <p class="bn-price-amount" data-treatment-price="eye-firming">£59</p>
+                    </div>
+                </div>
+                <div class="bn-deep-cleansing-price-actions">
+                    <a class="bn-detail-book" href="https://www.fresha.com/en-GB/a/be-nice-beauty-london-152-new-cavendish-street-cf2kha14/booking?offerItems=sv%3A24038281"
+                        target="_blank" rel="noopener noreferrer"
+                        aria-label="Book this facial on Fresha (opens in a new tab)">
+                        Book on Fresha <span aria-hidden="true">&#x2197;&#xFE0E;</span>
+                    </a>
+                    <address>152 New Cavendish Street<br>London, W1W 6YL</address>
+                    <a class="bn-deep-cleansing-directions bn-deep-cleansing-inline-link" href="https://maps.app.goo.gl/29rsQRJj4QyKzB9P6">Get directions</a>
+                </div>
+            </div>
+        </section>
+
+        <section id="faqs" class="bn-detail-faq bn-deep-cleansing-section" aria-labelledby="treatment-faq-title">
+            <div class="bn-detail-container bn-detail-overview-grid">
+                <div>
+                    <h2 id="treatment-faq-title">Questions before <em>your facial?</em></h2>
+                    <a class="bn-deep-cleansing-review-link bn-deep-cleansing-inline-link" href="/reviews.html">Read client reviews</a>
+                </div>
+                <div class="bn-home-faq-list">
+                    <details class="bn-home-faq-item" name="treatment-faq">
+                        <summary class="bn-home-faq-question">
+                            <span class="bn-home-faq-number" aria-hidden="true">01</span>
+                            <h3>Is this a full facial?</h3>
+                            <span class="bn-home-faq-toggle" aria-hidden="true"></span>
+                        </summary>
+                        <div class="bn-home-faq-content">
+                            <p class="bn-home-faq-answer">It’s a focused 30-minute appointment for the skin around the eyes. If you want to address your whole face, ask Edith about Age Refinement or another facial.</p>
+                        </div>
+                    </details>
+
+                    <details class="bn-home-faq-item" name="treatment-faq">
+                        <summary class="bn-home-faq-question">
+                            <span class="bn-home-faq-number" aria-hidden="true">02</span>
+                            <h3>Will it get rid of eye bags or dark circles?</h3>
+                            <span class="bn-home-faq-toggle" aria-hidden="true"></span>
+                        </summary>
+                        <div class="bn-home-faq-content">
+                            <p class="bn-home-faq-answer">The aim is a fresher-looking eye area. Puffiness and dark circles can have several causes, so any visible change varies. The facial focuses on the skin around the eyes, with hydration and appearance as the main goals.</p>
+                        </div>
+                    </details>
+
+                    <details class="bn-home-faq-item" name="treatment-faq">
+                        <summary class="bn-home-faq-question">
+                            <span class="bn-home-faq-number" aria-hidden="true">03</span>
+                            <h3>Should I arrive without eye make-up?</h3>
+                            <span class="bn-home-faq-toggle" aria-hidden="true"></span>
+                        </summary>
+                        <div class="bn-home-faq-content">
+                            <p class="bn-home-faq-answer">If practical, arrive with the eye area free from make-up. Tell Edith in advance if you use products or have sensitivities around the eyes.</p>
+                        </div>
+                    </details>
+
+                    <details class="bn-home-faq-item" name="treatment-faq">
+                        <summary class="bn-home-faq-question">
+                            <span class="bn-home-faq-number" aria-hidden="true">04</span>
+                            <h3>What if my eyelid is swollen or my eye hurts?</h3>
+                            <span class="bn-home-faq-toggle" aria-hidden="true"></span>
+                        </summary>
+                        <div class="bn-home-faq-content">
+                            <p class="bn-home-faq-answer">If eyelid swelling persists or worries you, speak to a pharmacist, optician or GP before booking. A painful, red or hot swollen eyelid, pain in the eye itself, or changes to your vision need urgent advice from an optician, GP or NHS 111.</p>
+                        </div>
+                    </details>
+                </div>
+            </div>
+        </section>
+
+        <section class="bn-detail-related" aria-labelledby="treatment-related-title">
+            <div class="bn-detail-container">
+                <h2 id="treatment-related-title">Explore other <em>facials.</em></h2>
+                <ul>
+                    <li>
+                        <a class="bn-book" href="/treatments/age-refinement-treatment/">Age Refinement Treatment <span aria-hidden="true">&#x2192;&#xFE0E;</span></a>
+                        <p>Whole-face care with more focus on fine lines and texture.</p>
+                    </li>
+                    <li>
+                        <a class="bn-book" href="/treatments/express-facial/">Express Facial <span aria-hidden="true">&#x2192;&#xFE0E;</span></a>
+                        <p>A short appointment focused on cleansing and hydration across the face.</p>
+                    </li>
+                </ul>
+                <a class="bn-detail-back" href="/treatments.html#facial">View all facial treatments</a>
             </div>
         </section>
     </main>
 
+    <!-- =========================================
+     FOOTER
+========================================== -->
     <footer class="site-footer">
 
         <div class="footer-container">
@@ -236,7 +505,9 @@
 
     </footer>
 
-    <script src="/script.js" defer></script>
+    <script src="/prices-data.js"></script>
+    <script src="/script.js"></script>
+
 </body>
 
 </html>
