@@ -3,11 +3,16 @@
 
 <head>
     <meta charset="UTF-8">
+    <meta property="og:site_name" content="Be Nice Beauty">
+    <meta property="og:locale" content="en_GB">
+    <meta name="twitter:card" content="summary_large_image">
     <link rel="icon" type="image/svg+xml" href="/images/favicon.svg">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="robots" content="noindex, follow">
+    <meta name="robots" content="noindex">
     <link rel="canonical" href="https://benicebeauty.co.uk/treatments/bespoke-korean-glass-facial/">
-    <title>Bespoke Korean Glass Facial | Be Nice Beauty</title>
+    <title>Bespoke Korean Glass Facial in Fitzrovia | Be Nice Beauty</title>
+    <meta name="description"
+        content="Book the 60-minute Bespoke Korean Glass Facial in Fitzrovia, London. A personalised facial with Edith for a hydrated, luminous, dewy finish.">
 
     <!-- Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -21,10 +26,23 @@
     <!-- Font Awesome – social icons -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
 
-    <link rel="stylesheet" href="/style.css">
+    <link rel="stylesheet" href="/style.css?v=facial-benefits">
+    <!-- Link sharing preview -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Bespoke Korean Glass Facial in Fitzrovia | Be Nice Beauty">
+    <meta property="og:description"
+        content="Book the 60-minute Bespoke Korean Glass Facial in Fitzrovia, London. A personalised facial with Edith for a hydrated, luminous, dewy finish.">
+    <meta property="og:url" content="https://benicebeauty.co.uk/treatments/bespoke-korean-glass-facial/">
+    <meta property="og:image" content="https://benicebeauty.co.uk/images/bespoke-korean-glass-facial.webp">
+    <meta property="og:image:alt" content="Illustration of a client receiving facial skincare while reclining">
 </head>
 
-<body class="treatment-detail-page">
+<body class="treatment-detail-page bn-full-facial-page bespoke-korean-glass-facial-page">
+
+    <!-- =========================================
+       HEADER
+  ========================================== -->
+
     <header class="site-header" id="siteHeader">
 
         <!-- TOP BAR -->
@@ -123,19 +141,276 @@
     </header>
 
     <main id="main-content">
-        <section class="bn-detail-hero" aria-labelledby="treatment-title">
-            <div class="bn-detail-container">
+        <section class="bn-deep-cleansing-hero" aria-labelledby="treatment-title">
+            <img src="/images/bespoke-korean-glass-facial.webp" width="960" height="640"
+                alt="Illustration of a client receiving facial skincare while reclining" fetchpriority="high">
+            <div class="bn-detail-container bn-deep-cleansing-hero-copy">
                 <nav class="bn-detail-breadcrumb" aria-label="Breadcrumb">
+                    <a href="/index.html">Home</a>
+                    <span aria-hidden="true">/</span>
                     <a href="/treatments.html#facial">Facial treatments</a>
                 </nav>
-                <div class="bn-detail-intro">
-                    <h1 id="treatment-title">Bespoke Korean Glass Facial</h1>
+                <h1 id="treatment-title">Bespoke Korean <em>Glass Facial</em></h1>
+                <p>A Korean skincare-inspired facial with Edith in Fitzrovia, tailored for soft, hydrated skin and a dewy finish.</p>
+                <a class="bn-detail-book" href="https://www.fresha.com/en-GB/a/be-nice-beauty-london-152-new-cavendish-street-cf2kha14/booking?offerItems=sv%3A25329938"
+                target="_blank" rel="noopener noreferrer"
+                aria-label="Book this facial on Fresha (opens in a new tab)">
+                Book on Fresha <span aria-hidden="true">&#x2197;&#xFE0E;</span>
+                </a>
+            </div>
+        </section>
+
+        <div class="bn-deep-cleansing-facts">
+            <div class="bn-detail-container">
+                <dl>
+                    <div>
+                        <dt>Duration</dt>
+                        <dd>1 hour</dd>
+                    </div>
+                    <div>
+                        <dt>Price</dt>
+                        <dd data-treatment-price="korean-glass-facial">£99</dd>
+                    </div>
+                    <div>
+                        <dt>Where</dt>
+                        <dd>Fitzrovia, London</dd>
+                    </div>
+                </dl>
+            </div>
+        </div>
+
+        <script>
+            (() => {
+                const facts = document.querySelector(".bn-deep-cleansing-facts dl");
+                const motion = window.matchMedia("(prefers-reduced-motion: no-preference)");
+                if (!facts || !motion.matches || !("IntersectionObserver" in window)) return;
+
+                const observer = new IntersectionObserver(([entry]) => {
+                    if (entry.intersectionRatio < 0.25) return;
+
+                    facts.classList.replace("is-awaiting-entrance", "is-entering");
+                    observer.disconnect();
+                }, { threshold: 0.25 });
+
+                observer.observe(facts);
+                facts.classList.add("is-awaiting-entrance");
+            })();
+        </script>
+
+        <nav class="bn-deep-cleansing-jump" aria-label="On this page">
+            <ul class="bn-detail-container">
+                <li><a href="#about-the-facial">About the facial</a></li>
+                <li><a href="#benefits">Benefits</a></li>
+                <li><a href="#treatment-steps">How it works</a></li>
+                <li><a href="#aftercare">Results &amp; aftercare</a></li>
+                <li><a href="#price">Price</a></li>
+                <li><a href="#faqs">FAQs</a></li>
+            </ul>
+        </nav>
+
+        <section id="about-the-facial" class="bn-deep-cleansing-section" aria-labelledby="treatment-overview">
+            <div class="bn-detail-container bn-deep-cleansing-introduction">
+                <div class="bn-deep-cleansing-about">
+                    <h2 id="treatment-overview">About <em>the treatment.</em></h2>
+                    <figure>
+                        <div class="bn-deep-cleansing-photo">
+                            <img src="/images/korean-glass-facial-care.webp" width="1200" height="800" loading="lazy" decoding="async"
+                                alt="A client resting with a facialist’s gloved hands at her jawline">
+                        </div>
+                        <figcaption>Illustration of personalised facial care.</figcaption>
+                    </figure>
+                    <div class="bn-deep-cleansing-about-copy">
+                        <p>Sometimes your skin feels clean and comfortable but still looks a little flat. You might want the fresh, dewy look often called glass skin, while still seeing the natural texture that makes your skin yours.</p>
+                        <p>The Bespoke Korean Glass Facial is a 60-minute treatment inspired by Korean skincare. It focuses on building hydration and choosing finishing skincare that suits your skin and the kind of finish you prefer.</p>
+                        <p>Edith starts by looking at where your skin feels dry, where it gets shiny and what tends to make it react. That gives her a basis for adapting the facial, especially if your cheeks and T-zone need different care.</p>
+                        <p>If dryness and tightness are your main concerns, Hydro Intense offers a more focused hydrating facial. This longer appointment is designed for clients who also want a soft, luminous finish.</p>
+                    </div>
                 </div>
-                <a class="bn-detail-back" href="/treatments.html#bespoke-korean-glass-facial">Back to treatments</a>
+
+                <section class="bn-deep-cleansing-suitability" aria-labelledby="treatment-suitability">
+                    <h3 id="treatment-suitability">Is this facial for you?</h3>
+                    <ul class="bn-deep-cleansing-concerns" role="list">
+                        <li>A complexion that looks dull or flat</li>
+                        <li>Dry or dehydrated-feeling areas</li>
+                        <li>Skin that feels rough in places</li>
+                        <li>Anyone looking for a fresh, dewy finish</li>
+                    </ul>
+                    <p>If your skin is currently sore, visibly irritated or recovering from a recent treatment, <a class="bn-deep-cleansing-inline-link" href="/contact.html">get in touch before booking</a> to discuss what would suit your skin.</p>
+                </section>
+            </div>
+        </section>
+
+        <section id="benefits" class="bn-deep-cleansing-section bn-new-facial-benefits bn-new-facial-benefits--glass" aria-labelledby="treatment-benefits">
+            <div class="bn-detail-container">
+                <h2 id="treatment-benefits">How your skin <em>can benefit.</em></h2>
+                <div class="bn-glass-benefits-heading">
+                    <h3>Soft, hydrated, luminous skin</h3>
+                    <p>The facial focuses on hydration and a luminous finish, adapted to your skin.</p>
+                </div>
+                <ul class="bn-glass-benefits-list" role="list">
+                    <li>
+                        <h4>Less tightness in dry areas</h4>
+                        <p>Hydrating skincare can leave dry or tight areas feeling more comfortable.</p>
+                    </li>
+                    <li>
+                        <h4>A dewy finish</h4>
+                        <p>The skin can look fresh and luminous, with natural texture still visible.</p>
+                    </li>
+                    <li>
+                        <h4>Softer-feeling skin</h4>
+                        <p>Rough patches can feel softer and smoother to the touch afterwards.</p>
+                    </li>
+                    <li>
+                        <h4>A plumper-looking finish</h4>
+                        <p>Hydration can make dry areas look a little fuller, complementing the dewy finish.</p>
+                    </li>
+                </ul>
+            </div>
+        </section>
+
+        <section id="treatment-steps" class="bn-deep-cleansing-section bn-deep-cleansing-process" aria-labelledby="treatment-process">
+            <div class="bn-detail-container">
+                <h2 id="treatment-process">Your facial, <em>step by step.</em></h2>
+                <p class="bn-deep-cleansing-section-intro">The appointment starts with a look at how different parts of your face feel and the finish you’d like, from a soft sheen to a more dewy look.</p>
+                <ol class="bn-detail-steps" role="list">
+                    <li>
+                        <h3>Discuss the finish you want</h3>
+                        <p>Mention where you notice shine or dryness and how dewy you’d like the finish to look.</p>
+                    </li>
+                    <li>
+                        <h3>Prepare the skin</h3>
+                        <p>Cleansing prepares the skin and helps identify where a gentler approach may be needed.</p>
+                    </li>
+                    <li>
+                        <h3>Build hydration</h3>
+                        <p>Hydrating skincare is chosen around how your skin feels, with extra attention where it feels dry.</p>
+                    </li>
+                    <li>
+                        <h3>Finish for a dewy look</h3>
+                        <p>Finishing skincare is selected for a soft, luminous look and how your skin feels afterwards.</p>
+                    </li>
+                </ol>
+            </div>
+        </section>
+
+        <section id="aftercare" class="bn-deep-cleansing-section bn-deep-cleansing-care" aria-label="Results and aftercare">
+            <article class="bn-deep-cleansing-care-panel bn-deep-cleansing-care-results" aria-labelledby="treatment-results">
+                <div class="bn-deep-cleansing-care-copy">
+                    <h2 id="treatment-results">What to expect <em>afterwards</em></h2>
+                    <p>Your skin may feel softer and look more dewy after the facial. How noticeable the finish is and how long it lasts varies with your skin and your routine.</p>
+                    <div class="bn-deep-cleansing-care-timing">
+                        <p>Tell Edith if you have a wedding, photos or a special occasion coming up so she can help you plan the timing.</p>
+                    </div>
+                </div>
+            </article>
+            <article class="bn-deep-cleansing-care-panel bn-deep-cleansing-care-guidance" aria-labelledby="treatment-aftercare">
+                <div class="bn-deep-cleansing-care-copy">
+                    <h2 id="treatment-aftercare">Looking after <em>your skin</em></h2>
+                    <ul role="list">
+                        <li>Use a gentle cleanser and a moisturiser you already know your skin tolerates.</li>
+                        <li>If your skin feels sensitive afterwards, let it settle before adding a new product.</li>
+                        <li>Use broad-spectrum sunscreen when you go outdoors.</li>
+                    </ul>
+                </div>
+            </article>
+        </section>
+
+        <section id="price" class="bn-deep-cleansing-section bn-deep-cleansing-price" aria-labelledby="treatment-price">
+            <div class="bn-detail-container">
+                <div>
+                    <h2 id="treatment-price">Book your facial.</h2>
+                    <div class="bn-detail-facts">
+                        <span class="bn-detail-duration">1 hour</span>
+                        <p class="bn-price-amount" data-treatment-price="korean-glass-facial">£99</p>
+                    </div>
+                </div>
+                <div class="bn-deep-cleansing-price-actions">
+                    <a class="bn-detail-book" href="https://www.fresha.com/en-GB/a/be-nice-beauty-london-152-new-cavendish-street-cf2kha14/booking?offerItems=sv%3A25329938"
+                        target="_blank" rel="noopener noreferrer"
+                        aria-label="Book this facial on Fresha (opens in a new tab)">
+                        Book on Fresha <span aria-hidden="true">&#x2197;&#xFE0E;</span>
+                    </a>
+                    <address>152 New Cavendish Street<br>London, W1W 6YL</address>
+                    <a class="bn-deep-cleansing-directions bn-deep-cleansing-inline-link" href="https://maps.app.goo.gl/29rsQRJj4QyKzB9P6">Get directions</a>
+                </div>
+            </div>
+        </section>
+
+        <section id="faqs" class="bn-detail-faq bn-deep-cleansing-section" aria-labelledby="treatment-faq-title">
+            <div class="bn-detail-container bn-detail-overview-grid">
+                <div>
+                    <h2 id="treatment-faq-title">Questions before <em>your facial?</em></h2>
+                    <a class="bn-deep-cleansing-review-link bn-deep-cleansing-inline-link" href="/reviews.html">Read client reviews</a>
+                </div>
+                <div class="bn-home-faq-list">
+                    <details class="bn-home-faq-item" name="treatment-faq">
+                        <summary class="bn-home-faq-question">
+                            <span class="bn-home-faq-number" aria-hidden="true">01</span>
+                            <h3>What does “glass skin” look like in real life?</h3>
+                            <span class="bn-home-faq-toggle" aria-hidden="true"></span>
+                        </summary>
+                        <div class="bn-home-faq-content">
+                            <p class="bn-home-faq-answer">It describes a hydrated, light-reflecting finish. Pores, fine lines and natural texture are still part of how your skin looks.</p>
+                        </div>
+                    </details>
+
+                    <details class="bn-home-faq-item" name="treatment-faq">
+                        <summary class="bn-home-faq-question">
+                            <span class="bn-home-faq-number" aria-hidden="true">02</span>
+                            <h3>Can I book if my T-zone gets oily?</h3>
+                            <span class="bn-home-faq-toggle" aria-hidden="true"></span>
+                        </summary>
+                        <div class="bn-home-faq-content">
+                            <p class="bn-home-faq-answer">Tell Edith which areas get shiny and which feel dry. She can adapt how she works on each area and advise whether the facial suits you.</p>
+                        </div>
+                    </details>
+
+                    <details class="bn-home-faq-item" name="treatment-faq">
+                        <summary class="bn-home-faq-question">
+                            <span class="bn-home-faq-number" aria-hidden="true">03</span>
+                            <h3>Is this similar to Hydro Intense?</h3>
+                            <span class="bn-home-faq-toggle" aria-hidden="true"></span>
+                        </summary>
+                        <div class="bn-home-faq-content">
+                            <p class="bn-home-faq-answer">Both focus on hydration. Hydro Intense prioritises comfort when your skin feels dry or tight. The Korean Glass Facial is a longer appointment with more emphasis on a dewy finish.</p>
+                        </div>
+                    </details>
+
+                    <details class="bn-home-faq-item" name="treatment-faq">
+                        <summary class="bn-home-faq-question">
+                            <span class="bn-home-faq-number" aria-hidden="true">04</span>
+                            <h3>What if I have sensitive skin?</h3>
+                            <span class="bn-home-faq-toggle" aria-hidden="true"></span>
+                        </summary>
+                        <div class="bn-home-faq-content">
+                            <p class="bn-home-faq-answer">Tell Edith about products you react to, any allergies and any recent treatments. If your skin is sore or irritated, check with her before booking.</p>
+                        </div>
+                    </details>
+                </div>
+            </div>
+        </section>
+
+        <section class="bn-detail-related" aria-labelledby="treatment-related-title">
+            <div class="bn-detail-container">
+                <h2 id="treatment-related-title">Explore other <em>facials.</em></h2>
+                <ul>
+                    <li>
+                        <a class="bn-book" href="/treatments/hydro-intense-treatment/">Hydro Intense Treatment <span aria-hidden="true">&#x2192;&#xFE0E;</span></a>
+                        <p>For a facial focused on dry, tight-feeling skin.</p>
+                    </li>
+                    <li>
+                        <a class="bn-book" href="/treatments/instant-glow-treatment/">Instant Glow Treatment <span aria-hidden="true">&#x2192;&#xFE0E;</span></a>
+                        <p>A shorter appointment focused on refreshing dull-looking skin.</p>
+                    </li>
+                </ul>
+                <a class="bn-detail-back" href="/treatments.html#facial">View all facial treatments</a>
             </div>
         </section>
     </main>
 
+    <!-- =========================================
+     FOOTER
+========================================== -->
     <footer class="site-footer">
 
         <div class="footer-container">
@@ -236,7 +511,9 @@
 
     </footer>
 
-    <script src="/script.js" defer></script>
+    <script src="/prices-data.js"></script>
+    <script src="/script.js"></script>
+
 </body>
 
 </html>
