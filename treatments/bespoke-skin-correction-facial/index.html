@@ -3,11 +3,16 @@
 
 <head>
     <meta charset="UTF-8">
+    <meta property="og:site_name" content="Be Nice Beauty">
+    <meta property="og:locale" content="en_GB">
+    <meta name="twitter:card" content="summary_large_image">
     <link rel="icon" type="image/svg+xml" href="/images/favicon.svg">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="robots" content="noindex, follow">
+    <meta name="robots" content="noindex">
     <link rel="canonical" href="https://benicebeauty.co.uk/treatments/bespoke-skin-correction-facial/">
-    <title>Bespoke Skin Correction Facial | Be Nice Beauty</title>
+    <title>Bespoke Skin Correction Facial in Fitzrovia | Be Nice Beauty</title>
+    <meta name="description"
+        content="Book a 60-minute Bespoke Skin Correction Facial in Fitzrovia, London. Edith tailors the facial to your concerns, from congestion to uneven-looking tone.">
 
     <!-- Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -21,10 +26,23 @@
     <!-- Font Awesome – social icons -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
 
-    <link rel="stylesheet" href="/style.css">
+    <link rel="stylesheet" href="/style.css?v=facial-correction-express-eye">
+    <!-- Link sharing preview -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Bespoke Skin Correction Facial in Fitzrovia | Be Nice Beauty">
+    <meta property="og:description"
+        content="Book a 60-minute Bespoke Skin Correction Facial in Fitzrovia, London. Edith tailors the facial to your concerns, from congestion to uneven-looking tone.">
+    <meta property="og:url" content="https://benicebeauty.co.uk/treatments/bespoke-skin-correction-facial/">
+    <meta property="og:image" content="https://benicebeauty.co.uk/images/bespoke-skin-correction-facial.webp">
+    <meta property="og:image:alt" content="Illustration of a gloved hand applying facial skincare with a brush">
 </head>
 
-<body class="treatment-detail-page">
+<body class="treatment-detail-page bn-full-facial-page bespoke-skin-correction-facial-page">
+
+    <!-- =========================================
+       HEADER
+  ========================================== -->
+
     <header class="site-header" id="siteHeader">
 
         <!-- TOP BAR -->
@@ -123,19 +141,273 @@
     </header>
 
     <main id="main-content">
-        <section class="bn-detail-hero" aria-labelledby="treatment-title">
-            <div class="bn-detail-container">
+        <section class="bn-deep-cleansing-hero" aria-labelledby="treatment-title">
+            <img src="/images/bespoke-skin-correction-facial.webp" width="960" height="640"
+                alt="Illustration of a gloved hand applying facial skincare with a brush" fetchpriority="high">
+            <div class="bn-detail-container bn-deep-cleansing-hero-copy">
                 <nav class="bn-detail-breadcrumb" aria-label="Breadcrumb">
+                    <a href="/index.html">Home</a>
+                    <span aria-hidden="true">/</span>
                     <a href="/treatments.html#facial">Facial treatments</a>
                 </nav>
-                <div class="bn-detail-intro">
-                    <h1 id="treatment-title">Bespoke Skin Correction Facial</h1>
+                <h1 id="treatment-title">Bespoke Skin <em>Correction Facial</em></h1>
+                <p>An individually tailored facial with Edith in Fitzrovia for skin with more than one concern.</p>
+                <a class="bn-detail-book" href="https://www.fresha.com/en-GB/a/be-nice-beauty-london-152-new-cavendish-street-cf2kha14/booking?offerItems=sv%3A24132505"
+                target="_blank" rel="noopener noreferrer"
+                aria-label="Book this facial on Fresha (opens in a new tab)">
+                Book on Fresha <span aria-hidden="true">&#x2197;&#xFE0E;</span>
+                </a>
+            </div>
+        </section>
+
+        <div class="bn-deep-cleansing-facts">
+            <div class="bn-detail-container">
+                <dl>
+                    <div>
+                        <dt>Duration</dt>
+                        <dd>1 hour</dd>
+                    </div>
+                    <div>
+                        <dt>Price</dt>
+                        <dd data-treatment-price="skin-correction-facial">£99</dd>
+                    </div>
+                    <div>
+                        <dt>Where</dt>
+                        <dd>Fitzrovia, London</dd>
+                    </div>
+                </dl>
+            </div>
+        </div>
+
+        <script>
+            (() => {
+                const facts = document.querySelector(".bn-deep-cleansing-facts dl");
+                const motion = window.matchMedia("(prefers-reduced-motion: no-preference)");
+                if (!facts || !motion.matches || !("IntersectionObserver" in window)) return;
+
+                const observer = new IntersectionObserver(([entry]) => {
+                    if (entry.intersectionRatio < 0.25) return;
+
+                    facts.classList.replace("is-awaiting-entrance", "is-entering");
+                    observer.disconnect();
+                }, { threshold: 0.25 });
+
+                observer.observe(facts);
+                facts.classList.add("is-awaiting-entrance");
+            })();
+        </script>
+
+        <nav class="bn-deep-cleansing-jump" aria-label="On this page">
+            <ul class="bn-detail-container">
+                <li><a href="#about-the-facial">About the facial</a></li>
+                <li><a href="#benefits">Benefits</a></li>
+                <li><a href="#treatment-steps">How it works</a></li>
+                <li><a href="#aftercare">Results &amp; aftercare</a></li>
+                <li><a href="#price">Price</a></li>
+                <li><a href="#faqs">FAQs</a></li>
+            </ul>
+        </nav>
+
+        <section id="about-the-facial" class="bn-deep-cleansing-section" aria-labelledby="treatment-overview">
+            <div class="bn-detail-container bn-deep-cleansing-introduction">
+                <div class="bn-deep-cleansing-about">
+                    <h2 id="treatment-overview">About <em>the treatment.</em></h2>
+                    <figure>
+                        <div class="bn-deep-cleansing-photo">
+                            <img src="/images/bespoke-skin-correction-care.webp" width="1200" height="800" loading="lazy" decoding="async"
+                                alt="Gloved hands applying facial skincare to a client’s cheek">
+                        </div>
+                        <figcaption>Illustration of targeted facial skincare.</figcaption>
+                    </figure>
+                    <div class="bn-deep-cleansing-about-copy">
+                        <p>Your cheeks can feel sensitive while your nose and chin still get congested. Or you might notice patches of uneven tone as well as dryness. When different parts of your face need different care, choosing one facial from a menu can feel like guesswork.</p>
+                        <p>Bespoke Skin Correction starts with your priorities. Edith asks what you notice most, how long it has been happening and how your skin feels with the products you use now.</p>
+                        <p>The session is planned around what is suitable on the day. For example, the nose and chin may need attention for surface build-up while the cheeks need a simpler, gentler approach.</p>
+                        <p>If you already know your main concern is stubborn individual blackheads, the Deep Cleansing facial may be a more direct starting point. If several concerns overlap, this appointment gives you time to talk through them.</p>
+                    </div>
                 </div>
-                <a class="bn-detail-back" href="/treatments.html#bespoke-skin-correction-facial">Back to treatments</a>
+
+                <section class="bn-deep-cleansing-suitability" aria-labelledby="treatment-suitability">
+                    <h3 id="treatment-suitability">Is this facial for you?</h3>
+                    <ul class="bn-deep-cleansing-concerns" role="list">
+                        <li>Different concerns across the same face</li>
+                        <li>Areas that feel congested alongside dry or sensitive areas</li>
+                        <li>Uneven-looking tone or rough-feeling texture</li>
+                        <li>Skin that needs a more individual approach</li>
+                    </ul>
+                    <p>If your skin is currently sore, visibly irritated or recovering from a recent treatment, <a class="bn-deep-cleansing-inline-link" href="/contact.html">get in touch before booking</a> to discuss what would suit your skin.</p>
+                </section>
+            </div>
+        </section>
+
+        <section id="benefits" class="bn-deep-cleansing-section bn-new-facial-benefits bn-new-facial-benefits--correction" aria-labelledby="treatment-benefits">
+            <div class="bn-detail-container">
+                <h2 id="treatment-benefits">How your skin <em>can benefit.</em></h2>
+                <p class="bn-correction-benefits-intro">What you notice afterwards depends on the areas treated and how your skin responds.</p>
+                <dl class="bn-correction-benefits-list">
+                    <div>
+                        <dt>Less noticeable surface congestion</dt>
+                        <dd>Where targeted cleansing is suitable, areas prone to build-up, such as the nose or chin, can look clearer and feel cleaner.</dd>
+                    </div>
+                    <div>
+                        <dt>Smoother-feeling texture</dt>
+                        <dd>Care chosen for rough-feeling areas can leave them softer and more even to the touch.</dd>
+                    </div>
+                    <div>
+                        <dt>A brighter look where skin appears dull</dt>
+                        <dd>If dullness is the priority, tailored care may leave those areas looking fresher and make the complexion look more even.</dd>
+                    </div>
+                    <div>
+                        <dt>More comfortable dry areas</dt>
+                        <dd>Where the facial focuses on hydration, tight-feeling areas can feel softer and more comfortable.</dd>
+                    </div>
+                </dl>
+            </div>
+        </section>
+
+        <section id="treatment-steps" class="bn-deep-cleansing-section bn-deep-cleansing-process" aria-labelledby="treatment-process">
+            <div class="bn-detail-container">
+                <h2 id="treatment-process">Your facial, <em>step by step.</em></h2>
+                <p class="bn-deep-cleansing-section-intro">The appointment starts by working out which concern to prioritise and which areas need a gentler approach.</p>
+                <ol class="bn-detail-steps" role="list">
+                    <li>
+                        <h3>Talk through your priorities</h3>
+                        <p>Mention which concern matters most to you, what you currently use and any recent treatments or product reactions.</p>
+                    </li>
+                    <li>
+                        <h3>Assess different areas</h3>
+                        <p>Dryness, surface congestion and sensitivity can vary across the face. The assessment helps decide where to focus and where to be gentler.</p>
+                    </li>
+                    <li>
+                        <h3>Tailor the facial</h3>
+                        <p>The session is adapted to the priorities and sensitivities identified during the assessment.</p>
+                    </li>
+                    <li>
+                        <h3>Agree on aftercare</h3>
+                        <p>Discuss what you can reasonably expect from the session and how to care for the areas treated afterwards.</p>
+                    </li>
+                </ol>
+            </div>
+        </section>
+
+        <section id="aftercare" class="bn-deep-cleansing-section bn-deep-cleansing-care" aria-label="Results and aftercare">
+            <article class="bn-deep-cleansing-care-panel bn-deep-cleansing-care-results" aria-labelledby="treatment-results">
+                <div class="bn-deep-cleansing-care-copy">
+                    <h2 id="treatment-results">What to expect <em>afterwards</em></h2>
+                    <p>What you notice afterwards will depend on the goals you discussed with Edith and the skincare she chose. Dry areas may feel more comfortable, while other areas may look fresher or feel smoother.</p>
+                    <div class="bn-deep-cleansing-care-timing">
+                        <p>If you want to work on a concern over time, discuss when to review how your skin responded before deciding what to book next.</p>
+                    </div>
+                </div>
+            </article>
+            <article class="bn-deep-cleansing-care-panel bn-deep-cleansing-care-guidance" aria-labelledby="treatment-aftercare">
+                <div class="bn-deep-cleansing-care-copy">
+                    <h2 id="treatment-aftercare">Looking after <em>your skin</em></h2>
+                    <ul role="list">
+                        <li>Use a gentle cleanser and a moisturiser your skin tolerates.</li>
+                        <li>Ask Edith when to resume exfoliating products. Speak to your prescriber before changing prescribed skincare.</li>
+                        <li>Use broad-spectrum sunscreen when you go outdoors.</li>
+                    </ul>
+                </div>
+            </article>
+        </section>
+
+        <section id="price" class="bn-deep-cleansing-section bn-deep-cleansing-price" aria-labelledby="treatment-price">
+            <div class="bn-detail-container">
+                <div>
+                    <h2 id="treatment-price">Book your facial.</h2>
+                    <div class="bn-detail-facts">
+                        <span class="bn-detail-duration">1 hour</span>
+                        <p class="bn-price-amount" data-treatment-price="skin-correction-facial">£99</p>
+                    </div>
+                </div>
+                <div class="bn-deep-cleansing-price-actions">
+                    <a class="bn-detail-book" href="https://www.fresha.com/en-GB/a/be-nice-beauty-london-152-new-cavendish-street-cf2kha14/booking?offerItems=sv%3A24132505"
+                        target="_blank" rel="noopener noreferrer"
+                        aria-label="Book this facial on Fresha (opens in a new tab)">
+                        Book on Fresha <span aria-hidden="true">&#x2197;&#xFE0E;</span>
+                    </a>
+                    <address>152 New Cavendish Street<br>London, W1W 6YL</address>
+                    <a class="bn-deep-cleansing-directions bn-deep-cleansing-inline-link" href="https://maps.app.goo.gl/29rsQRJj4QyKzB9P6">Get directions</a>
+                </div>
+            </div>
+        </section>
+
+        <section id="faqs" class="bn-detail-faq bn-deep-cleansing-section" aria-labelledby="treatment-faq-title">
+            <div class="bn-detail-container bn-detail-overview-grid">
+                <div>
+                    <h2 id="treatment-faq-title">Questions before <em>your facial?</em></h2>
+                    <a class="bn-deep-cleansing-review-link bn-deep-cleansing-inline-link" href="/reviews.html">Read client reviews</a>
+                </div>
+                <div class="bn-home-faq-list">
+                    <details class="bn-home-faq-item" name="treatment-faq">
+                        <summary class="bn-home-faq-question">
+                            <span class="bn-home-faq-number" aria-hidden="true">01</span>
+                            <h3>Do I need to know what my skin needs before I book?</h3>
+                            <span class="bn-home-faq-toggle" aria-hidden="true"></span>
+                        </summary>
+                        <div class="bn-home-faq-content">
+                            <p class="bn-home-faq-answer">You can start by describing what you see or feel. Edith will ask about your routine, assess your skin and talk through suitable options.</p>
+                        </div>
+                    </details>
+
+                    <details class="bn-home-faq-item" name="treatment-faq">
+                        <summary class="bn-home-faq-question">
+                            <span class="bn-home-faq-number" aria-hidden="true">02</span>
+                            <h3>Can the facial address more than one concern?</h3>
+                            <span class="bn-home-faq-toggle" aria-hidden="true"></span>
+                        </summary>
+                        <div class="bn-home-faq-content">
+                            <p class="bn-home-faq-answer">Yes. Edith can adapt the facial across different areas. She’ll help you choose a practical priority if your skin would benefit from a more gradual approach.</p>
+                        </div>
+                    </details>
+
+                    <details class="bn-home-faq-item" name="treatment-faq">
+                        <summary class="bn-home-faq-question">
+                            <span class="bn-home-faq-number" aria-hidden="true">03</span>
+                            <h3>Can I book if my skin is irritated?</h3>
+                            <span class="bn-home-faq-toggle" aria-hidden="true"></span>
+                        </summary>
+                        <div class="bn-home-faq-content">
+                            <p class="bn-home-faq-answer">If you have a flare-up, sore skin or a recent procedure, contact Edith before booking. She can advise whether to wait or consider another option.</p>
+                        </div>
+                    </details>
+
+                    <details class="bn-home-faq-item" name="treatment-faq">
+                        <summary class="bn-home-faq-question">
+                            <span class="bn-home-faq-number" aria-hidden="true">04</span>
+                            <h3>What if I am concerned about dark patches?</h3>
+                            <span class="bn-home-faq-toggle" aria-hidden="true"></span>
+                        </summary>
+                        <div class="bn-home-faq-content">
+                            <p class="bn-home-faq-answer">Mention where the patches are and what you’ve already tried. For new, changing or persistent patches, seek advice from a GP or dermatologist before choosing a cosmetic treatment.</p>
+                        </div>
+                    </details>
+                </div>
+            </div>
+        </section>
+
+        <section class="bn-detail-related" aria-labelledby="treatment-related-title">
+            <div class="bn-detail-container">
+                <h2 id="treatment-related-title">Explore other <em>facials.</em></h2>
+                <ul>
+                    <li>
+                        <a class="bn-book" href="/treatments/hydro-intense-treatment/">Hydro Intense Treatment <span aria-hidden="true">&#x2192;&#xFE0E;</span></a>
+                        <p>For skin that regularly feels dry or tight.</p>
+                    </li>
+                    <li>
+                        <a class="bn-book" href="/treatments/hydrofacial/">HydroFacial <span aria-hidden="true">&#x2192;&#xFE0E;</span></a>
+                        <p>For a facial combining surface exfoliation, suction and hydration.</p>
+                    </li>
+                </ul>
+                <a class="bn-detail-back" href="/treatments.html#facial">View all facial treatments</a>
             </div>
         </section>
     </main>
 
+    <!-- =========================================
+     FOOTER
+========================================== -->
     <footer class="site-footer">
 
         <div class="footer-container">
@@ -236,7 +508,9 @@
 
     </footer>
 
-    <script src="/script.js" defer></script>
+    <script src="/prices-data.js"></script>
+    <script src="/script.js"></script>
+
 </body>
 
 </html>
