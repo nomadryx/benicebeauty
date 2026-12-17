@@ -3,11 +3,16 @@
 
 <head>
     <meta charset="UTF-8">
+    <meta property="og:site_name" content="Be Nice Beauty">
+    <meta property="og:locale" content="en_GB">
+    <meta name="twitter:card" content="summary_large_image">
     <link rel="icon" type="image/svg+xml" href="/images/favicon.svg">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="robots" content="noindex, follow">
+    <meta name="robots" content="noindex">
     <link rel="canonical" href="https://benicebeauty.co.uk/treatments/facial-massage/">
-    <title>Facial Massage | Be Nice Beauty</title>
+    <title>Facial Massage in Fitzrovia | Be Nice Beauty</title>
+    <meta name="description"
+        content="A relaxing 30-minute facial massage in Fitzrovia, London. See what to expect, who it suits and how to book with Be Nice Beauty.">
 
     <!-- Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -21,10 +26,23 @@
     <!-- Font Awesome – social icons -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
 
-    <link rel="stylesheet" href="/style.css">
+    <link rel="stylesheet" href="/style.css?v=facial-massage">
+    <!-- Link sharing preview -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Facial Massage in Fitzrovia | Be Nice Beauty">
+    <meta property="og:description"
+        content="A relaxing 30-minute facial massage in Fitzrovia, London. See what to expect, who it suits and how to book with Be Nice Beauty.">
+    <meta property="og:url" content="https://benicebeauty.co.uk/treatments/facial-massage/">
+    <meta property="og:image" content="https://benicebeauty.co.uk/images/facial-treatment-benefits.webp">
+    <meta property="og:image:alt" content="Illustration of facial massage with hands resting along a client’s jawline">
 </head>
 
-<body class="treatment-detail-page">
+<body class="treatment-detail-page bn-full-facial-page facial-massage-page">
+
+    <!-- =========================================
+       HEADER
+  ========================================== -->
+
     <header class="site-header" id="siteHeader">
 
         <!-- TOP BAR -->
@@ -123,19 +141,273 @@
     </header>
 
     <main id="main-content">
-        <section class="bn-detail-hero" aria-labelledby="treatment-title">
-            <div class="bn-detail-container">
+        <section class="bn-deep-cleansing-hero" aria-labelledby="treatment-title">
+            <img src="/images/facial-treatment-benefits.webp" width="1536" height="1024"
+                alt="Illustration of facial massage with hands resting along a client’s jawline" fetchpriority="high">
+            <div class="bn-detail-container bn-deep-cleansing-hero-copy">
                 <nav class="bn-detail-breadcrumb" aria-label="Breadcrumb">
+                    <a href="/index.html">Home</a>
+                    <span aria-hidden="true">/</span>
                     <a href="/treatments.html#facial">Facial treatments</a>
                 </nav>
-                <div class="bn-detail-intro">
-                    <h1 id="treatment-title">Facial Massage</h1>
+                <h1 id="treatment-title">Facial <em>Massage</em></h1>
+                <p>A relaxing, hands-on facial massage in Fitzrovia for when your face feels tense or you’d like a quiet half-hour.</p>
+                <a class="bn-detail-book" href="https://www.fresha.com/en-GB/a/be-nice-beauty-london-152-new-cavendish-street-cf2kha14"
+                target="_blank" rel="noopener noreferrer"
+                aria-label="See facial massage appointments on Fresha (opens in a new tab)">
+                Check availability on Fresha <span aria-hidden="true">&#x2197;&#xFE0E;</span>
+                </a>
+            </div>
+        </section>
+
+        <div class="bn-deep-cleansing-facts">
+            <div class="bn-detail-container">
+                <dl>
+                    <div>
+                        <dt>Duration</dt>
+                        <dd>30 minutes</dd>
+                    </div>
+                    <div>
+                        <dt>Price</dt>
+                        <dd data-treatment-price="facial-massage">£59</dd>
+                    </div>
+                    <div>
+                        <dt>Where</dt>
+                        <dd>Fitzrovia, London</dd>
+                    </div>
+                </dl>
+            </div>
+        </div>
+
+        <script>
+            (() => {
+                const facts = document.querySelector(".bn-deep-cleansing-facts dl");
+                const motion = window.matchMedia("(prefers-reduced-motion: no-preference)");
+                if (!facts || !motion.matches || !("IntersectionObserver" in window)) return;
+
+                const observer = new IntersectionObserver(([entry]) => {
+                    if (entry.intersectionRatio < 0.25) return;
+
+                    facts.classList.replace("is-awaiting-entrance", "is-entering");
+                    observer.disconnect();
+                }, { threshold: 0.25 });
+
+                observer.observe(facts);
+                facts.classList.add("is-awaiting-entrance");
+            })();
+        </script>
+
+        <nav class="bn-deep-cleansing-jump" aria-label="On this page">
+            <ul class="bn-detail-container">
+                <li><a href="#about-the-facial">About the facial</a></li>
+                <li><a href="#benefits">Benefits</a></li>
+                <li><a href="#treatment-steps">How it works</a></li>
+                <li><a href="#aftercare">Results &amp; aftercare</a></li>
+                <li><a href="#price">Price</a></li>
+                <li><a href="#faqs">FAQs</a></li>
+            </ul>
+        </nav>
+
+        <section id="about-the-facial" class="bn-deep-cleansing-section" aria-labelledby="treatment-overview">
+            <div class="bn-detail-container bn-deep-cleansing-introduction">
+                <div class="bn-deep-cleansing-about">
+                    <h2 id="treatment-overview">About <em>the treatment.</em></h2>
+                    <figure>
+                        <div class="bn-deep-cleansing-photo">
+                            <img src="/images/salon-room-interior.webp" width="1631" height="964" loading="lazy" decoding="async"
+                                alt="The Be Nice Beauty treatment room in Fitzrovia with sage-green towels and warm lighting">
+                        </div>
+                        <figcaption>The Be Nice Beauty treatment room in Fitzrovia.</figcaption>
+                    </figure>
+                    <div class="bn-deep-cleansing-about-copy">
+                        <p>You might notice it after a long day at a screen. Your jaw is still clenched, your brow feels tight and you haven’t had much time to slow down. Facial Massage gives you half an hour to settle in and let those areas relax.</p>
+                        <p>The appointment centres on hands-on massage. Let Edith know if you’d prefer a light touch or if there’s an area, such as your jawline or temples, that you’d like treated more gently.</p>
+                        <p>If you mainly want cleansing and hydration, an <a class="bn-deep-cleansing-inline-link" href="/treatments/express-facial/">Express Facial</a> is the closer fit. Choose Facial Massage when the massage itself is what you’re looking forward to.</p>
+                    </div>
                 </div>
-                <a class="bn-detail-back" href="/treatments.html#facial-massage">Back to treatments</a>
+
+                <section class="bn-deep-cleansing-suitability" aria-labelledby="treatment-suitability">
+                    <h3 id="treatment-suitability">Is this massage for you?</h3>
+                    <ul class="bn-deep-cleansing-concerns" role="list">
+                        <li>A tense-feeling jaw or brow</li>
+                        <li>A gentle, hands-on appointment</li>
+                        <li>A quiet break in a busy day</li>
+                    </ul>
+                    <p>If your skin is sore or irritated, or you’ve recently had a treatment on your face, <a class="bn-deep-cleansing-inline-link" href="/contact.html">get in touch before booking</a> to check whether now is a good time for a facial massage.</p>
+                </section>
+            </div>
+        </section>
+
+        <section id="benefits" class="bn-deep-cleansing-section bn-massage-benefits" aria-labelledby="treatment-benefits">
+            <div class="bn-detail-container bn-massage-benefits-layout">
+                <h2 id="treatment-benefits">What facial massage <em>can offer.</em></h2>
+                <ul class="bn-massage-benefits-list" role="list">
+                    <li>
+                        <h3>Less facial tension</h3>
+                        <p>Slow, gentle movements can help areas that hold everyday tension, such as the jaw or brow, feel more relaxed.</p>
+                    </li>
+                    <li>
+                        <h3>A moment to unwind</h3>
+                        <p>The steady pace gives you time to slow down and settle into the appointment.</p>
+                    </li>
+                    <li>
+                        <h3>A fresher-looking complexion</h3>
+                        <p>Your face may look a little more refreshed straight afterwards. How visible the change is varies from person to person.</p>
+                    </li>
+                </ul>
+            </div>
+        </section>
+
+        <section id="treatment-steps" class="bn-deep-cleansing-section bn-deep-cleansing-process" aria-labelledby="treatment-process">
+            <div class="bn-detail-container">
+                <h2 id="treatment-process">Your massage, <em>step by step.</em></h2>
+                <p class="bn-deep-cleansing-section-intro">The 30-minute appointment focuses on the face, with pressure guided by what feels comfortable to you.</p>
+                <ol class="bn-detail-steps" role="list">
+                    <li>
+                        <h3>Talk through your preferences</h3>
+                        <p>Mention any product sensitivities, areas that feel tender and whether you prefer a light touch.</p>
+                    </li>
+                    <li>
+                        <h3>Settle into the massage</h3>
+                        <p>The massage uses gentle, controlled movements over the face. You can ask for lighter pressure or for an area to be skipped at any point.</p>
+                    </li>
+                    <li>
+                        <h3>See how your skin feels</h3>
+                        <p>At the end, take a moment to see how your skin feels and ask about any products used if your skin tends to react.</p>
+                    </li>
+                </ol>
+            </div>
+        </section>
+
+        <section id="aftercare" class="bn-deep-cleansing-section bn-deep-cleansing-care" aria-label="Results and aftercare">
+            <article class="bn-deep-cleansing-care-panel bn-deep-cleansing-care-results" aria-labelledby="treatment-results">
+                <div class="bn-deep-cleansing-care-copy">
+                    <h2 id="treatment-results">What to expect <em>afterwards</em></h2>
+                    <p>Your face may feel more relaxed afterwards. A change in how rested or refreshed your skin looks can be subtle and temporary.</p>
+                    <div class="bn-deep-cleansing-care-timing">
+                        <p>If you’re choosing a treatment for a specific concern, such as stubborn blackheads or dry skin, ask which facial is best suited to it.</p>
+                    </div>
+                </div>
+            </article>
+            <article class="bn-deep-cleansing-care-panel bn-deep-cleansing-care-guidance" aria-labelledby="treatment-aftercare">
+                <div class="bn-deep-cleansing-care-copy">
+                    <h2 id="treatment-aftercare">Looking after <em>your skin</em></h2>
+                    <ul role="list">
+                        <li>Keep your routine simple with a gentle cleanser and moisturiser.</li>
+                        <li>If your skin feels sensitive, stick with products you already know it tolerates.</li>
+                        <li>Use broad-spectrum sunscreen when you go outdoors.</li>
+                    </ul>
+                </div>
+            </article>
+        </section>
+
+        <section id="price" class="bn-deep-cleansing-section bn-deep-cleansing-price" aria-labelledby="treatment-price">
+            <div class="bn-detail-container">
+                <div>
+                    <h2 id="treatment-price">Book your facial massage.</h2>
+                    <div class="bn-detail-facts">
+                        <span class="bn-detail-duration">30 minutes</span>
+                        <p class="bn-price-amount" data-treatment-price="facial-massage">£59</p>
+                    </div>
+                </div>
+                <div class="bn-deep-cleansing-price-actions">
+                    <a class="bn-detail-book" href="https://www.fresha.com/en-GB/a/be-nice-beauty-london-152-new-cavendish-street-cf2kha14"
+                        target="_blank" rel="noopener noreferrer"
+                        aria-label="See facial massage appointments on Fresha (opens in a new tab)">
+                        Check availability on Fresha <span aria-hidden="true">&#x2197;&#xFE0E;</span>
+                    </a>
+                    <address>152 New Cavendish Street<br>London, W1W 6YL</address>
+                    <a class="bn-deep-cleansing-directions bn-deep-cleansing-inline-link" href="https://maps.app.goo.gl/29rsQRJj4QyKzB9P6">Get directions</a>
+                </div>
+            </div>
+        </section>
+
+        <section id="faqs" class="bn-detail-faq bn-deep-cleansing-section" aria-labelledby="treatment-faq-title">
+            <div class="bn-detail-container bn-detail-overview-grid">
+                <div>
+                    <h2 id="treatment-faq-title">Questions before <em>your massage?</em></h2>
+                    <a class="bn-deep-cleansing-review-link bn-deep-cleansing-inline-link" href="/reviews.html">Read client reviews</a>
+                </div>
+                <div class="bn-home-faq-list">
+                    <details class="bn-home-faq-item" name="treatment-faq">
+                        <summary class="bn-home-faq-question">
+                            <span class="bn-home-faq-number" aria-hidden="true">01</span>
+                            <h3>How is Facial Massage different from an Express Facial?</h3>
+                            <span class="bn-home-faq-toggle" aria-hidden="true"></span>
+                        </summary>
+                        <div class="bn-home-faq-content">
+                            <p class="bn-home-faq-answer">Facial Massage is centred on hands-on relaxation. The Express Facial is the better fit when your priority is cleansing and hydration.</p>
+                        </div>
+                    </details>
+
+                    <details class="bn-home-faq-item" name="treatment-faq">
+                        <summary class="bn-home-faq-question">
+                            <span class="bn-home-faq-number" aria-hidden="true">02</span>
+                            <h3>What should the pressure feel like?</h3>
+                            <span class="bn-home-faq-toggle" aria-hidden="true"></span>
+                        </summary>
+                        <div class="bn-home-faq-content">
+                            <p class="bn-home-faq-answer">It should feel comfortable. Say if you prefer a lighter touch, if an area feels tender or if you’d like it skipped.</p>
+                        </div>
+                    </details>
+
+                    <details class="bn-home-faq-item" name="treatment-faq">
+                        <summary class="bn-home-faq-question">
+                            <span class="bn-home-faq-number" aria-hidden="true">03</span>
+                            <h3>Should I arrive without make-up?</h3>
+                            <span class="bn-home-faq-toggle" aria-hidden="true"></span>
+                        </summary>
+                        <div class="bn-home-faq-content">
+                            <p class="bn-home-faq-answer">If it’s convenient, arrive with a clean face. If you’re coming straight from work or have products you know your skin reacts to, let us know before the appointment.</p>
+                        </div>
+                    </details>
+
+                    <details class="bn-home-faq-item" name="treatment-faq">
+                        <summary class="bn-home-faq-question">
+                            <span class="bn-home-faq-number" aria-hidden="true">04</span>
+                            <h3>Can I book after fillers, anti-wrinkle injections or a peel?</h3>
+                            <span class="bn-home-faq-toggle" aria-hidden="true"></span>
+                        </summary>
+                        <div class="bn-home-faq-content">
+                            <p class="bn-home-faq-answer">Ask the practitioner who carried out your treatment when it’s appropriate to have facial massage, and tell us about the procedure before booking.</p>
+                        </div>
+                    </details>
+
+                    <details class="bn-home-faq-item" name="treatment-faq">
+                        <summary class="bn-home-faq-question">
+                            <span class="bn-home-faq-number" aria-hidden="true">05</span>
+                            <h3>What if I can’t see the 30-minute facial massage on Fresha?</h3>
+                            <span class="bn-home-faq-toggle" aria-hidden="true"></span>
+                        </summary>
+                        <div class="bn-home-faq-content">
+                            <p class="bn-home-faq-answer"><a class="bn-deep-cleansing-inline-link" href="/contact.html">Get in touch</a> and ask about booking the standalone 30-minute Facial Massage.</p>
+                        </div>
+                    </details>
+                </div>
+            </div>
+        </section>
+
+        <section class="bn-detail-related" aria-labelledby="treatment-related-title">
+            <div class="bn-detail-container">
+                <h2 id="treatment-related-title">Explore other <em>facials.</em></h2>
+                <ul>
+                    <li>
+                        <a class="bn-book" href="/treatments/express-facial/">Express Facial <span aria-hidden="true">&#x2192;&#xFE0E;</span></a>
+                        <p>For a short appointment focused on cleansing and hydration.</p>
+                    </li>
+                    <li>
+                        <a class="bn-book" href="/treatments/hydro-intense-treatment/">Hydro Intense Treatment <span aria-hidden="true">&#x2192;&#xFE0E;</span></a>
+                        <p>For dry or tight-feeling skin that needs a facial focused on moisture.</p>
+                    </li>
+                </ul>
+                <a class="bn-detail-back" href="/treatments.html#facial">View all facial treatments</a>
             </div>
         </section>
     </main>
 
+    <!-- =========================================
+     FOOTER
+========================================== -->
     <footer class="site-footer">
 
         <div class="footer-container">
@@ -236,7 +508,9 @@
 
     </footer>
 
-    <script src="/script.js" defer></script>
+    <script src="/prices-data.js"></script>
+    <script src="/script.js"></script>
+
 </body>
 
 </html>
