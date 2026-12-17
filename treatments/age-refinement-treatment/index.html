@@ -3,11 +3,16 @@
 
 <head>
     <meta charset="UTF-8">
+    <meta property="og:site_name" content="Be Nice Beauty">
+    <meta property="og:locale" content="en_GB">
+    <meta name="twitter:card" content="summary_large_image">
     <link rel="icon" type="image/svg+xml" href="/images/favicon.svg">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="robots" content="noindex, follow">
+    <meta name="robots" content="noindex">
     <link rel="canonical" href="https://benicebeauty.co.uk/treatments/age-refinement-treatment/">
-    <title>Age Refinement Treatment | Be Nice Beauty</title>
+    <title>Age Refinement Treatment in Fitzrovia | Be Nice Beauty</title>
+    <meta name="description"
+        content="Book a 45-minute Age Refinement Treatment in Fitzrovia, London. Edith tailors this facial to fine lines, dullness and smoother, firmer-looking skin.">
 
     <!-- Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -21,10 +26,23 @@
     <!-- Font Awesome – social icons -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
 
-    <link rel="stylesheet" href="/style.css">
+    <link rel="stylesheet" href="/style.css?v=refinement-benefits">
+    <!-- Link sharing preview -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Age Refinement Treatment in Fitzrovia | Be Nice Beauty">
+    <meta property="og:description"
+        content="Book a 45-minute Age Refinement Treatment in Fitzrovia, London. Edith tailors this facial to fine lines, dullness and smoother, firmer-looking skin.">
+    <meta property="og:url" content="https://benicebeauty.co.uk/treatments/age-refinement-treatment/">
+    <meta property="og:image" content="https://benicebeauty.co.uk/images/age-refinement-treatment.webp">
+    <meta property="og:image:alt" content="Illustration of a facialist’s gloved hands working around a client’s cheeks">
 </head>
 
-<body class="treatment-detail-page">
+<body class="treatment-detail-page bn-full-facial-page age-refinement-treatment-page">
+
+    <!-- =========================================
+       HEADER
+  ========================================== -->
+
     <header class="site-header" id="siteHeader">
 
         <!-- TOP BAR -->
@@ -123,19 +141,269 @@
     </header>
 
     <main id="main-content">
-        <section class="bn-detail-hero" aria-labelledby="treatment-title">
-            <div class="bn-detail-container">
+        <section class="bn-deep-cleansing-hero" aria-labelledby="treatment-title">
+            <img src="/images/age-refinement-treatment.webp" width="960" height="640"
+                alt="Illustration of a facialist’s gloved hands working around a client’s cheeks" fetchpriority="high">
+            <div class="bn-detail-container bn-deep-cleansing-hero-copy">
                 <nav class="bn-detail-breadcrumb" aria-label="Breadcrumb">
+                    <a href="/index.html">Home</a>
+                    <span aria-hidden="true">/</span>
                     <a href="/treatments.html#facial">Facial treatments</a>
                 </nav>
-                <div class="bn-detail-intro">
-                    <h1 id="treatment-title">Age Refinement Treatment</h1>
+                <h1 id="treatment-title">Age Refinement <em>Treatment</em></h1>
+                <p>A personalised facial with Edith in Fitzrovia for fine lines, uneven texture and skin that looks less supple.</p>
+                <a class="bn-detail-book" href="https://www.fresha.com/en-GB/a/be-nice-beauty-london-152-new-cavendish-street-cf2kha14/booking?offerItems=sv%3A8182619"
+                target="_blank" rel="noopener noreferrer"
+                aria-label="Book this facial on Fresha (opens in a new tab)">
+                Book on Fresha <span aria-hidden="true">&#x2197;&#xFE0E;</span>
+                </a>
+            </div>
+        </section>
+
+        <div class="bn-deep-cleansing-facts">
+            <div class="bn-detail-container">
+                <dl>
+                    <div>
+                        <dt>Duration</dt>
+                        <dd>45 minutes</dd>
+                    </div>
+                    <div>
+                        <dt>Price</dt>
+                        <dd data-treatment-price="age-refinement">£89</dd>
+                    </div>
+                    <div>
+                        <dt>Where</dt>
+                        <dd>Fitzrovia, London</dd>
+                    </div>
+                </dl>
+            </div>
+        </div>
+
+        <script>
+            (() => {
+                const facts = document.querySelector(".bn-deep-cleansing-facts dl");
+                const motion = window.matchMedia("(prefers-reduced-motion: no-preference)");
+                if (!facts || !motion.matches || !("IntersectionObserver" in window)) return;
+
+                const observer = new IntersectionObserver(([entry]) => {
+                    if (entry.intersectionRatio < 0.25) return;
+
+                    facts.classList.replace("is-awaiting-entrance", "is-entering");
+                    observer.disconnect();
+                }, { threshold: 0.25 });
+
+                observer.observe(facts);
+                facts.classList.add("is-awaiting-entrance");
+            })();
+        </script>
+
+        <nav class="bn-deep-cleansing-jump" aria-label="On this page">
+            <ul class="bn-detail-container">
+                <li><a href="#about-the-facial">About the facial</a></li>
+                <li><a href="#benefits">Benefits</a></li>
+                <li><a href="#treatment-steps">How it works</a></li>
+                <li><a href="#aftercare">Results &amp; aftercare</a></li>
+                <li><a href="#price">Price</a></li>
+                <li><a href="#faqs">FAQs</a></li>
+            </ul>
+        </nav>
+
+        <section id="about-the-facial" class="bn-deep-cleansing-section" aria-labelledby="treatment-overview">
+            <div class="bn-detail-container bn-deep-cleansing-introduction">
+                <div class="bn-deep-cleansing-about">
+                    <h2 id="treatment-overview">About <em>the treatment.</em></h2>
+                    <figure>
+                        <div class="bn-deep-cleansing-photo">
+                            <img src="/images/age-refinement-skincare.webp" width="1200" height="800" loading="lazy" decoding="async"
+                                alt="A woman with silver hair applying face cream in front of a mirror">
+                        </div>
+                        <figcaption>Illustration of applying moisturiser at home.</figcaption>
+                    </figure>
+                    <div class="bn-deep-cleansing-about-copy">
+                        <p>Fine lines can be more noticeable in daylight, and areas that used to feel smooth may feel dry or a little rough. You may notice different changes across your face, with fine lines in one area and a loss of radiance in another.</p>
+                        <p>Age Refinement is a 45-minute facial for these changes. Edith asks what you’re seeing, which areas you want to focus on and how your skin tolerates your current routine.</p>
+                        <p>The aim is a smoother, fresher-looking complexion. The skincare can be adapted to fine dryness lines, rough patches and areas that feel tight or easily irritated.</p>
+                        <p>If you mainly want a refresh for a specific occasion, Instant Glow may suit that goal. Age Refinement gives you time to discuss how the look and feel of your skin have changed.</p>
+                    </div>
                 </div>
-                <a class="bn-detail-back" href="/treatments.html#age-refinement-treatment">Back to treatments</a>
+
+                <section class="bn-deep-cleansing-suitability" aria-labelledby="treatment-suitability">
+                    <h3 id="treatment-suitability">Is this facial for you?</h3>
+                    <ul class="bn-deep-cleansing-concerns" role="list">
+                        <li>Fine lines you’re noticing more often</li>
+                        <li>Rough or uneven-feeling texture</li>
+                        <li>Skin that looks less supple</li>
+                        <li>A dull-looking complexion</li>
+                    </ul>
+                    <p>If your skin is currently sore, visibly irritated or recovering from a recent treatment, <a class="bn-deep-cleansing-inline-link" href="/contact.html">get in touch before booking</a> to discuss what would suit your skin.</p>
+                </section>
+            </div>
+        </section>
+
+        <section id="benefits" class="bn-deep-cleansing-section bn-new-facial-benefits bn-new-facial-benefits--refinement" aria-labelledby="treatment-benefits">
+            <div class="bn-detail-container">
+                <h2 id="treatment-benefits">How your skin <em>can benefit.</em></h2>
+                <p class="bn-new-facial-benefits-intro">The effects you may notice first are in the look and feel of the skin at the surface.</p>
+                <dl class="bn-refinement-benefits-list">
+                    <div>
+                        <dt>Softer-looking fine dryness lines</dt>
+                        <dd>Moisturising skincare can soften the look of fine lines that stand out when the skin is dry.</dd>
+                    </div>
+                    <div>
+                        <dt>Smoother, more supple skin</dt>
+                        <dd>Rough patches can feel softer and dry areas can feel more supple after tailored skincare.</dd>
+                    </div>
+                    <div>
+                        <dt>A fresher-looking complexion</dt>
+                        <dd>Skin that looks dull or tired may look brighter and more rested after the facial.</dd>
+                    </div>
+                </dl>
+            </div>
+        </section>
+
+        <section id="treatment-steps" class="bn-deep-cleansing-section bn-deep-cleansing-process" aria-labelledby="treatment-process">
+            <div class="bn-detail-container">
+                <h2 id="treatment-process">Your facial, <em>step by step.</em></h2>
+                <p class="bn-deep-cleansing-section-intro">The appointment starts with a conversation about the fine lines, texture or changes in firmness you’ve noticed and what you’d most like to address.</p>
+                <ol class="bn-detail-steps" role="list">
+                    <li>
+                        <h3>Discuss changes in your skin</h3>
+                        <p>Discuss where you’ve noticed fine lines, roughness or changes in firmness, along with the products you use at home.</p>
+                    </li>
+                    <li>
+                        <h3>Cleanse and assess</h3>
+                        <p>A cleanse prepares the skin and helps identify areas that need a gentler approach.</p>
+                    </li>
+                    <li>
+                        <h3>Tailor the facial</h3>
+                        <p>Skincare is selected for the changes you’d like to focus on. That may mean giving more attention to fine dryness lines or areas that feel rough.</p>
+                    </li>
+                    <li>
+                        <h3>Finish and plan your routine</h3>
+                        <p>You’ll get aftercare advice based on how your skin responds and the routine you already follow.</p>
+                    </li>
+                </ol>
+            </div>
+        </section>
+
+        <section id="aftercare" class="bn-deep-cleansing-section bn-deep-cleansing-care" aria-label="Results and aftercare">
+            <article class="bn-deep-cleansing-care-panel bn-deep-cleansing-care-results" aria-labelledby="treatment-results">
+                <div class="bn-deep-cleansing-care-copy">
+                    <h2 id="treatment-results">What to expect <em>afterwards</em></h2>
+                    <p>Your skin may feel softer or look smoother and more refreshed afterwards. The degree of change depends on your skin and the areas you want to address.</p>
+                    <div class="bn-deep-cleansing-care-timing">
+                        <p>If you’re considering repeat appointments, talk through your goals with Edith and see how your skin responds before deciding when to book again.</p>
+                    </div>
+                </div>
+            </article>
+            <article class="bn-deep-cleansing-care-panel bn-deep-cleansing-care-guidance" aria-labelledby="treatment-aftercare">
+                <div class="bn-deep-cleansing-care-copy">
+                    <h2 id="treatment-aftercare">Looking after <em>your skin</em></h2>
+                    <ul role="list">
+                        <li>Keep your routine simple with a gentle cleanser and a moisturiser your skin tolerates.</li>
+                        <li>Ask Edith when to resume any exfoliating products. Speak to your prescriber before changing prescribed skincare.</li>
+                        <li>Use broad-spectrum sunscreen when you go outdoors.</li>
+                    </ul>
+                </div>
+            </article>
+        </section>
+
+        <section id="price" class="bn-deep-cleansing-section bn-deep-cleansing-price" aria-labelledby="treatment-price">
+            <div class="bn-detail-container">
+                <div>
+                    <h2 id="treatment-price">Book your facial.</h2>
+                    <div class="bn-detail-facts">
+                        <span class="bn-detail-duration">45 minutes</span>
+                        <p class="bn-price-amount" data-treatment-price="age-refinement">£89</p>
+                    </div>
+                </div>
+                <div class="bn-deep-cleansing-price-actions">
+                    <a class="bn-detail-book" href="https://www.fresha.com/en-GB/a/be-nice-beauty-london-152-new-cavendish-street-cf2kha14/booking?offerItems=sv%3A8182619"
+                        target="_blank" rel="noopener noreferrer"
+                        aria-label="Book this facial on Fresha (opens in a new tab)">
+                        Book on Fresha <span aria-hidden="true">&#x2197;&#xFE0E;</span>
+                    </a>
+                    <address>152 New Cavendish Street<br>London, W1W 6YL</address>
+                    <a class="bn-deep-cleansing-directions bn-deep-cleansing-inline-link" href="https://maps.app.goo.gl/29rsQRJj4QyKzB9P6">Get directions</a>
+                </div>
+            </div>
+        </section>
+
+        <section id="faqs" class="bn-detail-faq bn-deep-cleansing-section" aria-labelledby="treatment-faq-title">
+            <div class="bn-detail-container bn-detail-overview-grid">
+                <div>
+                    <h2 id="treatment-faq-title">Questions before <em>your facial?</em></h2>
+                    <a class="bn-deep-cleansing-review-link bn-deep-cleansing-inline-link" href="/reviews.html">Read client reviews</a>
+                </div>
+                <div class="bn-home-faq-list">
+                    <details class="bn-home-faq-item" name="treatment-faq">
+                        <summary class="bn-home-faq-question">
+                            <span class="bn-home-faq-number" aria-hidden="true">01</span>
+                            <h3>What about deeper lines or loose skin?</h3>
+                            <span class="bn-home-faq-toggle" aria-hidden="true"></span>
+                        </summary>
+                        <div class="bn-home-faq-content">
+                            <p class="bn-home-faq-answer">Fine dryness lines may look softer after moisturising. If deeper lines or loose skin are your main concern, ask what a cosmetic facial can realistically achieve before booking.</p>
+                        </div>
+                    </details>
+
+                    <details class="bn-home-faq-item" name="treatment-faq">
+                        <summary class="bn-home-faq-question">
+                            <span class="bn-home-faq-number" aria-hidden="true">02</span>
+                            <h3>Do I need to book a course?</h3>
+                            <span class="bn-home-faq-toggle" aria-hidden="true"></span>
+                        </summary>
+                        <div class="bn-home-faq-content">
+                            <p class="bn-home-faq-answer">You can start with one appointment. Once you’ve seen how your skin responds, Edith can help you decide whether repeating it would suit your goals.</p>
+                        </div>
+                    </details>
+
+                    <details class="bn-home-faq-item" name="treatment-faq">
+                        <summary class="bn-home-faq-question">
+                            <span class="bn-home-faq-number" aria-hidden="true">03</span>
+                            <h3>What if I use retinol?</h3>
+                            <span class="bn-home-faq-toggle" aria-hidden="true"></span>
+                        </summary>
+                        <div class="bn-home-faq-content">
+                            <p class="bn-home-faq-answer">Tell Edith what you use before your appointment. For prescribed products, check with your prescriber before changing your routine.</p>
+                        </div>
+                    </details>
+
+                    <details class="bn-home-faq-item" name="treatment-faq">
+                        <summary class="bn-home-faq-question">
+                            <span class="bn-home-faq-number" aria-hidden="true">04</span>
+                            <h3>How do I choose between Age Refinement and Instant Glow?</h3>
+                            <span class="bn-home-faq-toggle" aria-hidden="true"></span>
+                        </summary>
+                        <div class="bn-home-faq-content">
+                            <p class="bn-home-faq-answer">Consider Age Refinement when fine lines, texture or loss of suppleness are your main concerns. For a shorter-term refresh focused on dullness, consider Instant Glow.</p>
+                        </div>
+                    </details>
+                </div>
+            </div>
+        </section>
+
+        <section class="bn-detail-related" aria-labelledby="treatment-related-title">
+            <div class="bn-detail-container">
+                <h2 id="treatment-related-title">Explore other <em>facials.</em></h2>
+                <ul>
+                    <li>
+                        <a class="bn-book" href="/treatments/instant-glow-treatment/">Instant Glow Treatment <span aria-hidden="true">&#x2192;&#xFE0E;</span></a>
+                        <p>For an occasion or when you mainly want to refresh dull-looking skin.</p>
+                    </li>
+                    <li>
+                        <a class="bn-book" href="/treatments/hydro-intense-treatment/">Hydro Intense Treatment <span aria-hidden="true">&#x2192;&#xFE0E;</span></a>
+                        <p>For a facial focused on moisture and comfort.</p>
+                    </li>
+                </ul>
+                <a class="bn-detail-back" href="/treatments.html#facial">View all facial treatments</a>
             </div>
         </section>
     </main>
 
+    <!-- =========================================
+     FOOTER
+========================================== -->
     <footer class="site-footer">
 
         <div class="footer-container">
@@ -236,7 +504,9 @@
 
     </footer>
 
-    <script src="/script.js" defer></script>
+    <script src="/prices-data.js"></script>
+    <script src="/script.js"></script>
+
 </body>
 
 </html>
