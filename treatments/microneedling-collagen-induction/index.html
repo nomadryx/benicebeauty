@@ -3,11 +3,16 @@
 
 <head>
     <meta charset="UTF-8">
+    <meta property="og:site_name" content="Be Nice Beauty">
+    <meta property="og:locale" content="en_GB">
+    <meta name="twitter:card" content="summary_large_image">
     <link rel="icon" type="image/svg+xml" href="/images/favicon.svg">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="robots" content="noindex, follow">
     <link rel="canonical" href="https://benicebeauty.co.uk/treatments/microneedling-collagen-induction/">
-    <title>Microneedling Collagen Induction | Be Nice Beauty</title>
+    <title>Microneedling Collagen Induction in Fitzrovia | Be Nice Beauty</title>
+    <meta name="description"
+        content="Professional microneedling for selected acne scars, uneven skin texture and fine lines.">
 
     <!-- Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -21,10 +26,23 @@
     <!-- Font Awesome – social icons -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
 
-    <link rel="stylesheet" href="/style.css">
+    <link rel="stylesheet" href="/style.css?v=aesthetic-photos">
+    <!-- Link sharing preview -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Microneedling Collagen Induction in Fitzrovia | Be Nice Beauty">
+    <meta property="og:description"
+        content="Professional microneedling for selected acne scars, uneven skin texture and fine lines.">
+    <meta property="og:url" content="https://benicebeauty.co.uk/treatments/microneedling-collagen-induction/">
+    <meta property="og:image" content="https://benicebeauty.co.uk/images/microneedling-treatment.webp">
+    <meta property="og:image:alt" content="Illustration of a microneedling handpiece against a client’s cheek">
 </head>
 
-<body class="treatment-detail-page">
+<body class="treatment-detail-page bn-full-facial-page aesthetic-detail-page">
+
+    <!-- =========================================
+       HEADER
+  ========================================== -->
+
     <header class="site-header" id="siteHeader">
 
         <!-- TOP BAR -->
@@ -123,19 +141,296 @@
     </header>
 
     <main id="main-content">
-        <section class="bn-detail-hero" aria-labelledby="treatment-title">
-            <div class="bn-detail-container">
+        <section class="bn-deep-cleansing-hero" aria-labelledby="treatment-title">
+            <img src="/images/microneedling-treatment.webp" width="1200" height="800"
+                alt="Illustration of a microneedling handpiece against a client’s cheek" fetchpriority="high">
+            <div class="bn-detail-container bn-deep-cleansing-hero-copy">
                 <nav class="bn-detail-breadcrumb" aria-label="Breadcrumb">
+                    <a href="/index.html">Home</a>
+                    <span aria-hidden="true">/</span>
                     <a href="/treatments.html#aesthetic">Aesthetic treatments</a>
                 </nav>
-                <div class="bn-detail-intro">
-                    <h1 id="treatment-title">Microneedling Collagen Induction</h1>
+                <h1 id="treatment-title">Microneedling <em>Collagen Induction</em></h1>
+                <p>Professional microneedling for selected acne scars, uneven skin texture and fine lines.</p>
+                <p class="bn-aesthetic-consult">Your first treatment requires a consultation at least 48 hours beforehand.</p>
+                <a class="bn-detail-book" href="/contact.html">Ask about a consultation <span aria-hidden="true">&#x2197;&#xFE0E;</span></a>
+            </div>
+        </section>
+
+        <div class="bn-deep-cleansing-facts">
+            <div class="bn-detail-container">
+                <dl>
+                    <div>
+                        <dt>Duration</dt>
+                        <dd>1 hour</dd>
+                    </div>
+                    <div>
+                        <dt>Price</dt>
+                        <dd data-treatment-price="microneedling">£139</dd>
+                    </div>
+                    <div>
+                        <dt>Where</dt>
+                        <dd>Fitzrovia, London</dd>
+                    </div>
+                </dl>
+            </div>
+        </div>
+
+        <script>
+            (() => {
+                const facts = document.querySelector(".bn-deep-cleansing-facts dl");
+                const motion = window.matchMedia("(prefers-reduced-motion: no-preference)");
+                if (!facts || !motion.matches || !("IntersectionObserver" in window)) return;
+
+                const observer = new IntersectionObserver(([entry]) => {
+                    if (entry.intersectionRatio < 0.25) return;
+
+                    facts.classList.replace("is-awaiting-entrance", "is-entering");
+                    observer.disconnect();
+                }, { threshold: 0.25 });
+
+                observer.observe(facts);
+                facts.classList.add("is-awaiting-entrance");
+            })();
+        </script>
+
+        <nav class="bn-deep-cleansing-jump" aria-label="On this page">
+            <ul class="bn-detail-container">
+                <li><a href="#about-the-treatment">About the treatment</a></li>
+                <li><a href="#benefits">Benefits</a></li>
+                <li><a href="#before-booking">Before booking</a></li>
+                <li><a href="#treatment-steps">What to expect</a></li>
+                <li><a href="#aftercare">Aftercare</a></li>
+                <li><a href="#price">Price</a></li>
+                <li><a href="#faqs">FAQs</a></li>
+            </ul>
+        </nav>
+
+        <section id="about-the-treatment" class="bn-deep-cleansing-section" aria-labelledby="treatment-overview">
+            <div class="bn-detail-container">
+                <div class="bn-aesthetic-about">
+                    <div>
+                        <h2 id="treatment-overview">About <em>the treatment.</em></h2>
+                        <p>A breakout can settle long before the marks or changes in texture it leaves behind. Professional microneedling creates tiny punctures in the skin to trigger a repair response, which may improve the appearance of some scars as the skin remodels.</p>
+                        <p>The consultation helps distinguish indentations from dark marks and active breakouts. The right option depends on the type of scar and how your skin typically heals.</p>
+                    </div>
+                    <section class="bn-aesthetic-suitability" aria-labelledby="treatment-suitability">
+                        <h3 id="treatment-suitability">Is this treatment for you?</h3>
+                        <ul role="list">
+                        <li>Selected indented acne scars</li>
+                        <li>Uneven surface texture</li>
+                        <li>Fine facial lines</li>
+                        </ul>
+                        <p>Tell us about active breakouts, infections or cold sores, a tendency to form raised scars, any medicines and any recent cosmetic procedure. An assessment is needed before treating sensitive or inflamed areas.</p>
+                    </section>
                 </div>
-                <a class="bn-detail-back" href="/treatments.html#microneedling">Back to treatments</a>
+                <aside class="bn-aesthetic-editor-note" lang="hu" aria-label="Szerkesztői megjegyzés">
+                    <p><strong>Szerkesztői megjegyzés · Készülék és kezelt területek</strong></p>
+                    <ul>
+                        <li>A Fresha Dermapent említ. Pontosan melyik márkát és modellt használjátok az egyórás kezeléshez?</li>
+                        <li>A foglalható kezelés arcra vonatkozik, vagy más területekre is? Mi fér bele az egyórás alapkezelésbe?</li>
+                    </ul>
+                </aside>
+            </div>
+        </section>
+
+        <section id="benefits" class="bn-deep-cleansing-section bn-aesthetic-benefits bn-aesthetic-benefits--needling" aria-labelledby="treatment-benefits">
+            <div class="bn-detail-container bn-aesthetic-benefits-inner">
+                <h2 id="treatment-benefits">What the treatment <em>can offer.</em></h2>
+                <ul class="bn-aesthetic-benefits-list" role="list">
+                    <li>
+                        <h3>Less noticeable indented scars</h3>
+                        <p>Some shallow acne scars can look less pronounced as the skin remodels. Suitability and results vary by scar type.</p>
+                    </li>
+                    <li>
+                        <h3>Softer-looking fine lines</h3>
+                        <p>Selected fine facial lines may look less noticeable over time.</p>
+                    </li>
+                    <li>
+                        <h3>More even-looking texture</h3>
+                        <p>Some areas with an uneven surface may look smoother after healing.</p>
+                    </li>
+                </ul>
+
+            </div>
+        </section>
+
+        <section id="before-booking" class="bn-deep-cleansing-section bn-aesthetic-before" aria-labelledby="treatment-before">
+            <div class="bn-detail-container">
+                <h2 id="treatment-before">Acne scars, dark marks or an active breakout?</h2>
+                <p>Indented scars change the surface of the skin. Flat red or brown marks are a different concern, and inflamed spots need a separate assessment before cosmetic treatment.</p>
+                <p>Bring up recurring breakouts or marks that get darker after irritation during the consultation. That helps decide whether to proceed or discuss a different option.</p>
+                <aside class="bn-aesthetic-editor-note" lang="hu" aria-label="Szerkesztői megjegyzés">
+                    <p><strong>Szerkesztői megjegyzés · Alkalmasság és eredmények</strong></p>
+                    <ul>
+                        <li>A Fresha az aknés hegek és finom vonalak mellett pórusokat, pigmentációt és striákat is említ. Ezek közül melyekre végzitek ténylegesen ezt a szolgáltatást?</li>
+                        <li>Mely hegtípusok és bőrproblémák esetén javasolt, illetve mikor halasztjátok vagy irányítjátok tovább a vendéget?</li>
+                        <li>Mi a szokásos kezelési terv? Körülbelül mikor érdemes értékelni az eredményt, és mikor javasolt több alkalom?</li>
+                    </ul>
+                </aside>
+            </div>
+        </section>
+
+        <section id="treatment-steps" class="bn-deep-cleansing-section bn-deep-cleansing-process" aria-labelledby="treatment-process">
+            <div class="bn-detail-container">
+                <h2 id="treatment-process">What to <em>expect on the day.</em></h2>
+                <ol class="bn-detail-steps" role="list">
+                    <li>
+                        <h3>Consult before the first treatment</h3>
+                        <p>Allow at least 48 hours between your initial consultation and first session.</p>
+                    </li>
+                    <li>
+                        <h3>Prepare and assess the treatment area</h3>
+                        <p>Discuss any sensitivities and what to expect before the treatment begins.</p>
+                    </li>
+                    <li>
+                        <h3>Treat selected areas</h3>
+                        <p>The practitioner uses the microneedling device over suitable areas and talks you through how to care for the skin afterwards.</p>
+                    </li>
+                </ol>
+                <figure class="bn-aesthetic-photo bn-aesthetic-photo--process">
+                    <img src="/images/microneedling-handpiece.webp" width="1440" height="960" alt="Close-up of gloved hands holding a microneedling handpiece beside a client’s cheek"
+                        loading="lazy" decoding="async">
+                    <figcaption>Illustrative close-up of a conventional microneedling handpiece.</figcaption>
+                </figure>
+            </div>
+        </section>
+
+        <section id="aftercare" class="bn-deep-cleansing-section" aria-labelledby="treatment-aftercare">
+            <div class="bn-detail-container">
+                <div class="bn-aesthetic-about">
+                    <div>
+                        <h2 id="treatment-aftercare">Recovery <em>and aftercare.</em></h2>
+                        <p>Redness, tightness, swelling or sensitivity can occur while the skin settles. Visible changes to texture usually develop gradually.</p>
+                    </div>
+                    <div class="bn-aesthetic-suitability">
+                        <h3>Looking after the treated area</h3>
+                        <ul role="list">
+                            <li>Follow your individual aftercare and ask when to restart make-up or active skincare.</li>
+                            <li>Protect the area from sun exposure as advised.</li>
+                            <li>Seek prompt advice if pain, redness, swelling or warmth worsens, or if you notice discharge or feel unwell.</li>
+                        </ul>
+                    </div>
+                </div>
+                <aside class="bn-aesthetic-editor-note" lang="hu" aria-label="Szerkesztői megjegyzés">
+                    <p><strong>Szerkesztői megjegyzés · Felépülés és utóápolás</strong></p>
+                    <ul>
+                        <li>A Freshán az szerepel, hogy a pirosság és a feszülés másnapra elmúlik. A ti protokollotoknál mennyi a reális tartomány, és milyen egyéb reakcióra számíthat a vendég?</li>
+                        <li>Mikor használható újra smink, aktív bőrápoló és fényvédő? Milyen szabály van edzésre és szaunára? Elküldhető az utóápolási lap?</li>
+                        <li>Milyen tünetnél és melyik számon keressen titeket a vendég?</li>
+                    </ul>
+                </aside>
+            </div>
+        </section>
+
+        <section id="price" class="bn-deep-cleansing-section bn-deep-cleansing-price" aria-labelledby="treatment-price">
+            <div class="bn-detail-container">
+                <div>
+                    <h2 id="treatment-price">Booking and prices.</h2>
+                    <div class="bn-detail-facts">
+                        <span class="bn-detail-duration">1 hour</span>
+                        <p class="bn-price-amount" data-treatment-price="microneedling">£139</p>
+                    </div>
+                    <p>Your first treatment requires a consultation at least 48 hours beforehand.</p>
+                    <aside class="bn-aesthetic-editor-note" lang="hu" aria-label="Egyeztetendő">
+                        <p><strong>Egyeztetendő · Konzultáció és kedvezmény</strong></p>
+                        <ul>
+                            <li>Az első kezelés előtt legalább 48 órával kell konzultáció. Mindhárom érintett kezeléshez a Fresha ingyenes Consultation with Skin Analysis menüpontját foglalja a vendég, vagy kezelésenként másik időpontot?</li>
+                            <li>A £139 az alapár. A Fresha £132.05-től mutatott kedvezményes árat. Mikor érvényes, és szerepeljen-e a weboldalon?</li>
+                        </ul>
+                    </aside>
+                </div>
+                <div class="bn-deep-cleansing-price-actions">
+                    <a class="bn-deep-cleansing-inline-link" href="/contact.html">Contact us about your consultation</a>
+                    <a class="bn-detail-book" href="https://www.fresha.com/en-GB/a/be-nice-beauty-london-152-new-cavendish-street-cf2kha14/booking?offerItems=sv%3A13161951" target="_blank" rel="noopener noreferrer">Treatment booking on Fresha <span aria-hidden="true">&#x2197;&#xFE0E;</span></a>
+                    <address>152 New Cavendish Street<br>London, W1W 6YL</address>
+                    <a class="bn-deep-cleansing-directions bn-deep-cleansing-inline-link" href="https://maps.app.goo.gl/29rsQRJj4QyKzB9P6">Get directions</a>
+                </div>
+            </div>
+        </section>
+
+        <section id="faqs" class="bn-detail-faq bn-deep-cleansing-section" aria-labelledby="treatment-faq-title">
+            <div class="bn-detail-container bn-detail-overview-grid">
+                <div>
+                    <h2 id="treatment-faq-title">Questions before <em>your treatment?</em></h2>
+                    <a class="bn-deep-cleansing-review-link bn-deep-cleansing-inline-link" href="/contact.html">Ask us a question</a>
+                </div>
+                <div class="bn-home-faq-list">
+                    <details class="bn-home-faq-item" name="treatment-faq">
+                        <summary class="bn-home-faq-question">
+                            <span class="bn-home-faq-number" aria-hidden="true">01</span>
+                            <h3>Can I book if I have active acne?</h3>
+                            <span class="bn-home-faq-toggle" aria-hidden="true"></span>
+                        </summary>
+                        <div class="bn-home-faq-content">
+                            <p class="bn-home-faq-answer">Tell us during the consultation. Inflamed or infected skin needs assessment before microneedling is considered.</p>
+                        </div>
+                    </details>
+                    <details class="bn-home-faq-item" name="treatment-faq">
+                        <summary class="bn-home-faq-question">
+                            <span class="bn-home-faq-number" aria-hidden="true">02</span>
+                            <h3>Does it hurt?</h3>
+                            <span class="bn-home-faq-toggle" aria-hidden="true"></span>
+                        </summary>
+                        <div class="bn-home-faq-content">
+                            <p class="bn-home-faq-answer">You may feel pricking or discomfort. The sensation depends on the area and approach, and you can discuss comfort before starting.</p>
+                        </div>
+                    </details>
+                    <details class="bn-home-faq-item" name="treatment-faq">
+                        <summary class="bn-home-faq-question">
+                            <span class="bn-home-faq-number" aria-hidden="true">03</span>
+                            <h3>When will I see a change?</h3>
+                            <span class="bn-home-faq-toggle" aria-hidden="true"></span>
+                        </summary>
+                        <div class="bn-home-faq-content">
+                            <p class="bn-home-faq-answer">Changes tend to develop as the skin heals and remodels. The timing depends on the concern and how your skin responds.</p>
+                        </div>
+                    </details>
+                    <details class="bn-home-faq-item" name="treatment-faq">
+                        <summary class="bn-home-faq-question">
+                            <span class="bn-home-faq-number" aria-hidden="true">04</span>
+                            <h3>How is it different from RF microneedling?</h3>
+                            <span class="bn-home-faq-toggle" aria-hidden="true"></span>
+                        </summary>
+                        <div class="bn-home-faq-content">
+                            <p class="bn-home-faq-answer">Conventional microneedling uses needles. RF microneedling also delivers radiofrequency energy and has a different risk profile.</p>
+                        </div>
+                    </details>
+                    <details class="bn-home-faq-item" name="treatment-faq">
+                        <summary class="bn-home-faq-question">
+                            <span class="bn-home-faq-number" aria-hidden="true">05</span>
+                            <h3>When can I wear make-up again?</h3>
+                            <span class="bn-home-faq-toggle" aria-hidden="true"></span>
+                        </summary>
+                        <div class="bn-home-faq-content">
+                            <p class="bn-home-faq-answer">Follow the guidance given for your session. Ask in advance if you need to wear make-up soon afterwards.</p>
+                        </div>
+                    </details>
+                </div>
+            </div>
+        </section>
+
+        <section class="bn-detail-related" aria-labelledby="treatment-related-title">
+            <div class="bn-detail-container">
+                <h2 id="treatment-related-title">Explore <em>related options.</em></h2>
+                <ul>
+                    <li>
+                        <a class="bn-book" href="/treatments/rf-microneedling-skin-tightening/">RF Microneedling Skin Tightening <span aria-hidden="true">&#x2192;&#xFE0E;</span></a>
+                        <p>Compare how radiofrequency changes the treatment and its risks.</p>
+                    </li>
+                    <li>
+                        <a class="bn-book" href="/treatments/chemical-peel/">Chemical Peel <span aria-hidden="true">&#x2192;&#xFE0E;</span></a>
+                        <p>Learn about a different approach to surface texture and tone.</p>
+                    </li>
+                </ul>
+                <a class="bn-detail-back" href="/treatments.html#aesthetic">View all aesthetic treatments</a>
             </div>
         </section>
     </main>
 
+    <!-- =========================================
+     FOOTER
+========================================== -->
     <footer class="site-footer">
 
         <div class="footer-container">
@@ -236,7 +531,9 @@
 
     </footer>
 
-    <script src="/script.js" defer></script>
+    <script src="/prices-data.js"></script>
+    <script src="/script.js"></script>
+
 </body>
 
 </html>
