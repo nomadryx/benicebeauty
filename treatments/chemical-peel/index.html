@@ -3,11 +3,16 @@
 
 <head>
     <meta charset="UTF-8">
+    <meta property="og:site_name" content="Be Nice Beauty">
+    <meta property="og:locale" content="en_GB">
+    <meta name="twitter:card" content="summary_large_image">
     <link rel="icon" type="image/svg+xml" href="/images/favicon.svg">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="robots" content="noindex, follow">
     <link rel="canonical" href="https://benicebeauty.co.uk/treatments/chemical-peel/">
-    <title>Chemical Peel | Be Nice Beauty</title>
+    <title>Chemical Peel in Fitzrovia | Be Nice Beauty</title>
+    <meta name="description"
+        content="A professional exfoliating treatment for uneven-looking tone, dullness and rough surface texture.">
 
     <!-- Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -21,10 +26,23 @@
     <!-- Font Awesome – social icons -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
 
-    <link rel="stylesheet" href="/style.css">
+    <link rel="stylesheet" href="/style.css?v=aesthetic-photos">
+    <!-- Link sharing preview -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Chemical Peel in Fitzrovia | Be Nice Beauty">
+    <meta property="og:description"
+        content="A professional exfoliating treatment for uneven-looking tone, dullness and rough surface texture.">
+    <meta property="og:url" content="https://benicebeauty.co.uk/treatments/chemical-peel/">
+    <meta property="og:image" content="https://benicebeauty.co.uk/images/chemical-peel-treatment.webp">
+    <meta property="og:image:alt" content="Illustration of a gloved hand applying a facial peel with a fan brush">
 </head>
 
-<body class="treatment-detail-page">
+<body class="treatment-detail-page bn-full-facial-page aesthetic-detail-page">
+
+    <!-- =========================================
+       HEADER
+  ========================================== -->
+
     <header class="site-header" id="siteHeader">
 
         <!-- TOP BAR -->
@@ -123,19 +141,292 @@
     </header>
 
     <main id="main-content">
-        <section class="bn-detail-hero" aria-labelledby="treatment-title">
-            <div class="bn-detail-container">
+        <section class="bn-deep-cleansing-hero" aria-labelledby="treatment-title">
+            <img src="/images/chemical-peel-treatment.webp" width="1536" height="1024"
+                alt="Illustration of a gloved hand applying a facial peel with a fan brush" fetchpriority="high">
+            <div class="bn-detail-container bn-deep-cleansing-hero-copy">
                 <nav class="bn-detail-breadcrumb" aria-label="Breadcrumb">
+                    <a href="/index.html">Home</a>
+                    <span aria-hidden="true">/</span>
                     <a href="/treatments.html#aesthetic">Aesthetic treatments</a>
                 </nav>
-                <div class="bn-detail-intro">
-                    <h1 id="treatment-title">Chemical Peel</h1>
+                <h1 id="treatment-title">Chemical <em>Peel</em></h1>
+                <p>A professional exfoliating treatment for uneven-looking tone, dullness and rough surface texture.</p>
+                <a class="bn-detail-book" href="#price">View booking information <span aria-hidden="true">&#x2197;&#xFE0E;</span></a>
+            </div>
+        </section>
+
+        <div class="bn-deep-cleansing-facts">
+            <div class="bn-detail-container">
+                <dl>
+                    <div>
+                        <dt>Duration</dt>
+                        <dd>30 minutes</dd>
+                    </div>
+                    <div>
+                        <dt>Price</dt>
+                        <dd data-treatment-price="chemical-peel">£79</dd>
+                    </div>
+                    <div>
+                        <dt>Where</dt>
+                        <dd>Fitzrovia, London</dd>
+                    </div>
+                </dl>
+            </div>
+        </div>
+
+        <script>
+            (() => {
+                const facts = document.querySelector(".bn-deep-cleansing-facts dl");
+                const motion = window.matchMedia("(prefers-reduced-motion: no-preference)");
+                if (!facts || !motion.matches || !("IntersectionObserver" in window)) return;
+
+                const observer = new IntersectionObserver(([entry]) => {
+                    if (entry.intersectionRatio < 0.25) return;
+
+                    facts.classList.replace("is-awaiting-entrance", "is-entering");
+                    observer.disconnect();
+                }, { threshold: 0.25 });
+
+                observer.observe(facts);
+                facts.classList.add("is-awaiting-entrance");
+            })();
+        </script>
+
+        <nav class="bn-deep-cleansing-jump" aria-label="On this page">
+            <ul class="bn-detail-container">
+                <li><a href="#about-the-treatment">About the treatment</a></li>
+                <li><a href="#benefits">Benefits</a></li>
+                <li><a href="#before-booking">Before booking</a></li>
+                <li><a href="#treatment-steps">What to expect</a></li>
+                <li><a href="#aftercare">Aftercare</a></li>
+                <li><a href="#price">Price</a></li>
+                <li><a href="#faqs">FAQs</a></li>
+            </ul>
+        </nav>
+
+        <section id="about-the-treatment" class="bn-deep-cleansing-section" aria-labelledby="treatment-overview">
+            <div class="bn-detail-container">
+                <div class="bn-aesthetic-about bn-aesthetic-about--with-photo">
+                    <div>
+                        <h2 id="treatment-overview">About <em>the treatment.</em></h2>
+                        <p>Skin can look flat even when your usual routine feels right. A chemical peel uses an exfoliating solution chosen for your skin and the concern you want to address.</p>
+                        <p>The depth and formulation affect what the peel can do, how the appointment feels and how much recovery to plan for. Your skin history, previous reactions and tendency to develop dark marks all matter when choosing a peel.</p>
+                    </div>
+                    <figure class="bn-aesthetic-photo">
+                        <img src="/images/chemical-peel-application.webp" width="1440" height="960" alt="Gloved hands applying a clear facial treatment with a spatula"
+                            loading="lazy" decoding="async">
+                        <figcaption>Illustration of topical peel application.</figcaption>
+                    </figure>
+                    <section class="bn-aesthetic-suitability" aria-labelledby="treatment-suitability">
+                        <h3 id="treatment-suitability">Is this treatment for you?</h3>
+                        <ul role="list">
+                        <li>Dull-looking skin</li>
+                        <li>Rough surface texture</li>
+                        <li>Uneven-looking tone</li>
+                        <li>Selected superficial dark marks</li>
+                        </ul>
+                        <p>Tell us if you develop dark marks after irritation, use prescription skin products, have cold sores or have recently had another facial procedure. If a patch of pigmentation is new or changing, have it assessed before a cosmetic treatment.</p>
+                    </section>
                 </div>
-                <a class="bn-detail-back" href="/treatments.html#chemical-peel">Back to treatments</a>
+                <aside class="bn-aesthetic-editor-note" lang="hu" aria-label="Szerkesztői megjegyzés">
+                    <p><strong>Szerkesztői megjegyzés · Hámlasztó típusa</strong></p>
+                    <ul>
+                        <li>Pontosan melyik készítményt vagy készítményeket használjátok a Freshán foglalható 30 perces Chemical Peelhez? Mi a terméknév, a sav vagy savkombináció és a hámlasztás mélysége?</li>
+                        <li>A Freshán említett különböző savak és koncentrációk mind ebbe a szolgáltatásba tartoznak? Hogyan választotok közöttük?</li>
+                    </ul>
+                </aside>
+            </div>
+        </section>
+
+        <section id="benefits" class="bn-deep-cleansing-section bn-aesthetic-benefits bn-aesthetic-benefits--peel" aria-labelledby="treatment-benefits">
+            <div class="bn-detail-container bn-aesthetic-benefits-inner">
+                <h2 id="treatment-benefits">What the treatment <em>can offer.</em></h2>
+                <ul class="bn-aesthetic-benefits-list" role="list">
+                    <li>
+                        <h3>Smoother surface texture</h3>
+                        <p>A suitable peel can loosen dead surface cells so rough areas feel smoother.</p>
+                    </li>
+                    <li>
+                        <h3>A brighter-looking complexion</h3>
+                        <p>Exfoliation can make a dull complexion look fresher.</p>
+                    </li>
+                    <li>
+                        <h3>More even-looking tone</h3>
+                        <p>Selected superficial dark marks may become less noticeable over time with a peel suited to that concern.</p>
+                    </li>
+                    <li>
+                        <h3>Less visible surface congestion</h3>
+                        <p>Depending on the formulation, a peel may help with some types of surface build-up.</p>
+                    </li>
+                </ul>
+                <aside class="bn-aesthetic-editor-note" lang="hu" aria-label="Szerkesztői megjegyzés">
+                    <p><strong>Szerkesztői megjegyzés · Várható előnyök</strong></p>
+                    <ul>
+                        <li>Mely problémákra ajánljátok a nálatok végzett kezelést? A Fresha egyenetlen tónust, finom ráncokat, aknét és aknés hegeket is említ. Ezek közül melyekre szoktátok ténylegesen használni?</li>
+                        <li>Milyen változást várhat reálisan a vendég egy alkalom után, és mikor javasolt több alkalom? Van hozzá gyártói anyag vagy a kezelésre vonatkozó dokumentáció?</li>
+                    </ul>
+                </aside>
+            </div>
+        </section>
+
+        <section id="before-booking" class="bn-deep-cleansing-section bn-aesthetic-before" aria-labelledby="treatment-before">
+            <div class="bn-detail-container">
+                <h2 id="treatment-before">What changes with peel depth?</h2>
+                <p>How much redness or flaking to expect depends on the peel. An assessment helps you plan around an event and understand the chance of changes in pigmentation or, less commonly, scarring and infection.</p>
+                <p>Tell us if you have a history of pigmentation changes or unusual scarring. Ask what to use for sun protection and when to restart your usual products.</p>
+                <aside class="bn-aesthetic-editor-note" lang="hu" aria-label="Szerkesztői megjegyzés">
+                    <p><strong>Szerkesztői megjegyzés · Foglalás és alkalmasság</strong></p>
+                    <ul>
+                        <li>Kell előzetes konzultáció vagy patch test? Ha igen, mikor és melyik Fresha-időpontot kell foglalni?</li>
+                        <li>Milyen állapotok, gyógyszerek vagy friss kezelések esetén kell halasztani? Mit kértek a vendégtől az időpont előtti napokban?</li>
+                    </ul>
+                </aside>
+            </div>
+        </section>
+
+        <section id="treatment-steps" class="bn-deep-cleansing-section bn-deep-cleansing-process" aria-labelledby="treatment-process">
+            <div class="bn-detail-container">
+                <h2 id="treatment-process">What to <em>expect on the day.</em></h2>
+                <ol class="bn-detail-steps" role="list">
+                    <li>
+                        <h3>Assess your skin</h3>
+                        <p>Discuss the main concern, products and recent procedures before selecting a peel.</p>
+                    </li>
+                    <li>
+                        <h3>Prepare and apply the peel</h3>
+                        <p>The skin is prepared and the selected peel is applied. Sensation varies with the formulation and your skin.</p>
+                    </li>
+                    <li>
+                        <h3>Review recovery and aftercare</h3>
+                        <p>You’ll have a chance to ask how your skin may react and how to care for it while it settles.</p>
+                    </li>
+                </ol>
+            </div>
+        </section>
+
+        <section id="aftercare" class="bn-deep-cleansing-section" aria-labelledby="treatment-aftercare">
+            <div class="bn-detail-container">
+                <div class="bn-aesthetic-about">
+                    <div>
+                        <h2 id="treatment-aftercare">Recovery <em>and aftercare.</em></h2>
+                        <p>Some redness, tightness or flaking can occur. The timing and degree depend on the peel and how your skin responds.</p>
+                    </div>
+                    <div class="bn-aesthetic-suitability">
+                        <h3>Looking after the treated area</h3>
+                        <ul role="list">
+                            <li>Follow the aftercare for the specific peel you had.</li>
+                            <li>Avoid picking or pulling at peeling skin and follow your sun protection instructions.</li>
+                            <li>Get prompt medical advice for severe or worsening pain, blistering or signs of infection.</li>
+                        </ul>
+                    </div>
+                </div>
+                <aside class="bn-aesthetic-editor-note" lang="hu" aria-label="Szerkesztői megjegyzés">
+                    <p><strong>Szerkesztői megjegyzés · Felépülés és utóápolás</strong></p>
+                    <ul>
+                        <li>Meddig szokott tartani a pirosság, feszülés vagy látható hámlás az általatok használt peelingnél?</li>
+                        <li>Mit javasoltok fényvédelemre, és mikor lehet újra sminkelni vagy aktív bőrápolót használni? Elküldhető az aktuális utóápolási lap?</li>
+                        <li>Milyen tünetnél és milyen telefonszámon keressen titeket a vendég kezelés után?</li>
+                    </ul>
+                </aside>
+            </div>
+        </section>
+
+        <section id="price" class="bn-deep-cleansing-section bn-deep-cleansing-price" aria-labelledby="treatment-price">
+            <div class="bn-detail-container">
+                <div>
+                    <h2 id="treatment-price">Booking and prices.</h2>
+                    <div class="bn-detail-facts">
+                        <span class="bn-detail-duration">30 minutes</span>
+                        <p class="bn-price-amount" data-treatment-price="chemical-peel">£79</p>
+                    </div>
+                    <aside class="bn-aesthetic-editor-note" lang="hu" aria-label="Egyeztetendő">
+                        <p><strong>Egyeztetendő · Ár és kedvezmény</strong></p>
+                        <ul>
+                            <li>A £79 az alapár. A Fresha £75.05-től mutatott kedvezményes árat. Mely feltételekkel érvényes a kedvezmény, és megjelenjen-e a weboldalon?</li>
+                        </ul>
+                    </aside>
+                </div>
+                <div class="bn-deep-cleansing-price-actions">
+                    <a class="bn-detail-book" href="https://www.fresha.com/en-GB/a/be-nice-beauty-london-152-new-cavendish-street-cf2kha14/booking?offerItems=sv%3A9585384" target="_blank" rel="noopener noreferrer">Book on Fresha <span aria-hidden="true">&#x2197;&#xFE0E;</span></a>
+                    <address>152 New Cavendish Street<br>London, W1W 6YL</address>
+                    <a class="bn-deep-cleansing-directions bn-deep-cleansing-inline-link" href="https://maps.app.goo.gl/29rsQRJj4QyKzB9P6">Get directions</a>
+                </div>
+            </div>
+        </section>
+
+        <section id="faqs" class="bn-detail-faq bn-deep-cleansing-section" aria-labelledby="treatment-faq-title">
+            <div class="bn-detail-container bn-detail-overview-grid">
+                <div>
+                    <h2 id="treatment-faq-title">Questions before <em>your treatment?</em></h2>
+                    <a class="bn-deep-cleansing-review-link bn-deep-cleansing-inline-link" href="/contact.html">Ask us a question</a>
+                </div>
+                <div class="bn-home-faq-list">
+                    <details class="bn-home-faq-item" name="treatment-faq">
+                        <summary class="bn-home-faq-question">
+                            <span class="bn-home-faq-number" aria-hidden="true">01</span>
+                            <h3>Will my skin visibly peel?</h3>
+                            <span class="bn-home-faq-toggle" aria-hidden="true"></span>
+                        </summary>
+                        <div class="bn-home-faq-content">
+                            <p class="bn-home-faq-answer">Visible flaking varies with the depth and formulation. Ask what to expect from the peel selected for you.</p>
+                        </div>
+                    </details>
+                    <details class="bn-home-faq-item" name="treatment-faq">
+                        <summary class="bn-home-faq-question">
+                            <span class="bn-home-faq-number" aria-hidden="true">02</span>
+                            <h3>Can I book before an event?</h3>
+                            <span class="bn-home-faq-toggle" aria-hidden="true"></span>
+                        </summary>
+                        <div class="bn-home-faq-content">
+                            <p class="bn-home-faq-answer">Share your event date before booking so you can allow time for possible redness or flaking to settle.</p>
+                        </div>
+                    </details>
+                    <details class="bn-home-faq-item" name="treatment-faq">
+                        <summary class="bn-home-faq-question">
+                            <span class="bn-home-faq-number" aria-hidden="true">03</span>
+                            <h3>Can a peel improve dark marks?</h3>
+                            <span class="bn-home-faq-toggle" aria-hidden="true"></span>
+                        </summary>
+                        <div class="bn-home-faq-content">
+                            <p class="bn-home-faq-answer">Some peels can help the look of selected superficial marks, but irritation can also cause pigmentation changes. Suitability depends on the cause of the marks and your skin’s response.</p>
+                        </div>
+                    </details>
+                    <details class="bn-home-faq-item" name="treatment-faq">
+                        <summary class="bn-home-faq-question">
+                            <span class="bn-home-faq-number" aria-hidden="true">04</span>
+                            <h3>Do I need a patch test?</h3>
+                            <span class="bn-home-faq-toggle" aria-hidden="true"></span>
+                        </summary>
+                        <div class="bn-home-faq-content">
+                            <p class="bn-home-faq-answer">Ask before booking. The assessment and any patch test depend on the peel and your skin history.</p>
+                        </div>
+                    </details>
+                </div>
+            </div>
+        </section>
+
+        <section class="bn-detail-related" aria-labelledby="treatment-related-title">
+            <div class="bn-detail-container">
+                <h2 id="treatment-related-title">Explore <em>related options.</em></h2>
+                <ul>
+                    <li>
+                        <a class="bn-book" href="/chemical-peel-face-treatment.html">Chemical Peel Face Treatment <span aria-hidden="true">&#x2192;&#xFE0E;</span></a>
+                        <p>Read more about different peel depths.</p>
+                    </li>
+                    <li>
+                        <a class="bn-book" href="/treatments/microneedling-collagen-induction/">Microneedling Collagen Induction <span aria-hidden="true">&#x2192;&#xFE0E;</span></a>
+                        <p>Explore another option for concerns about skin texture.</p>
+                    </li>
+                </ul>
+                <a class="bn-detail-back" href="/treatments.html#aesthetic">View all aesthetic treatments</a>
             </div>
         </section>
     </main>
 
+    <!-- =========================================
+     FOOTER
+========================================== -->
     <footer class="site-footer">
 
         <div class="footer-container">
@@ -236,7 +527,9 @@
 
     </footer>
 
-    <script src="/script.js" defer></script>
+    <script src="/prices-data.js"></script>
+    <script src="/script.js"></script>
+
 </body>
 
 </html>
