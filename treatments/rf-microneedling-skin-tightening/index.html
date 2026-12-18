@@ -3,11 +3,16 @@
 
 <head>
     <meta charset="UTF-8">
+    <meta property="og:site_name" content="Be Nice Beauty">
+    <meta property="og:locale" content="en_GB">
+    <meta name="twitter:card" content="summary_large_image">
     <link rel="icon" type="image/svg+xml" href="/images/favicon.svg">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="robots" content="noindex, follow">
     <link rel="canonical" href="https://benicebeauty.co.uk/treatments/rf-microneedling-skin-tightening/">
-    <title>RF Microneedling Skin Tightening | Be Nice Beauty</title>
+    <title>RF Microneedling Skin Tightening in Fitzrovia | Be Nice Beauty</title>
+    <meta name="description"
+        content="Microneedling combined with radiofrequency energy for selected concerns about skin firmness, lines and texture.">
 
     <!-- Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -21,10 +26,23 @@
     <!-- Font Awesome – social icons -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
 
-    <link rel="stylesheet" href="/style.css">
+    <link rel="stylesheet" href="/style.css?v=aesthetic-photos">
+    <!-- Link sharing preview -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="RF Microneedling Skin Tightening in Fitzrovia | Be Nice Beauty">
+    <meta property="og:description"
+        content="Microneedling combined with radiofrequency energy for selected concerns about skin firmness, lines and texture.">
+    <meta property="og:url" content="https://benicebeauty.co.uk/treatments/rf-microneedling-skin-tightening/">
+    <meta property="og:image" content="https://benicebeauty.co.uk/images/rf-microneedling-treatment.webp">
+    <meta property="og:image:alt" content="Illustration of an RF microneedling handpiece held near a client’s cheek">
 </head>
 
-<body class="treatment-detail-page">
+<body class="treatment-detail-page bn-full-facial-page aesthetic-detail-page">
+
+    <!-- =========================================
+       HEADER
+  ========================================== -->
+
     <header class="site-header" id="siteHeader">
 
         <!-- TOP BAR -->
@@ -123,19 +141,285 @@
     </header>
 
     <main id="main-content">
-        <section class="bn-detail-hero" aria-labelledby="treatment-title">
-            <div class="bn-detail-container">
+        <section class="bn-deep-cleansing-hero" aria-labelledby="treatment-title">
+            <img src="/images/rf-microneedling-treatment.webp" width="1536" height="1024"
+                alt="Illustration of an RF microneedling handpiece held near a client’s cheek" fetchpriority="high">
+            <div class="bn-detail-container bn-deep-cleansing-hero-copy">
                 <nav class="bn-detail-breadcrumb" aria-label="Breadcrumb">
+                    <a href="/index.html">Home</a>
+                    <span aria-hidden="true">/</span>
                     <a href="/treatments.html#aesthetic">Aesthetic treatments</a>
                 </nav>
-                <div class="bn-detail-intro">
-                    <h1 id="treatment-title">RF Microneedling Skin Tightening</h1>
+                <h1 id="treatment-title">RF Microneedling <em>Skin Tightening</em></h1>
+                <p>Microneedling combined with radiofrequency energy for selected concerns about skin firmness, lines and texture.</p>
+                <p class="bn-aesthetic-consult">Your first treatment requires a consultation at least 48 hours beforehand.</p>
+                <a class="bn-detail-book" href="/contact.html">Ask about a consultation <span aria-hidden="true">&#x2197;&#xFE0E;</span></a>
+            </div>
+        </section>
+
+        <div class="bn-deep-cleansing-facts">
+            <div class="bn-detail-container">
+                <dl>
+                    <div>
+                        <dt>Duration</dt>
+                        <dd>1 hour</dd>
+                    </div>
+                    <div>
+                        <dt>Price</dt>
+                        <dd data-treatment-price="rf-microneedling">£180</dd>
+                    </div>
+                    <div>
+                        <dt>Where</dt>
+                        <dd>Fitzrovia, London</dd>
+                    </div>
+                </dl>
+            </div>
+        </div>
+
+        <script>
+            (() => {
+                const facts = document.querySelector(".bn-deep-cleansing-facts dl");
+                const motion = window.matchMedia("(prefers-reduced-motion: no-preference)");
+                if (!facts || !motion.matches || !("IntersectionObserver" in window)) return;
+
+                const observer = new IntersectionObserver(([entry]) => {
+                    if (entry.intersectionRatio < 0.25) return;
+
+                    facts.classList.replace("is-awaiting-entrance", "is-entering");
+                    observer.disconnect();
+                }, { threshold: 0.25 });
+
+                observer.observe(facts);
+                facts.classList.add("is-awaiting-entrance");
+            })();
+        </script>
+
+        <nav class="bn-deep-cleansing-jump" aria-label="On this page">
+            <ul class="bn-detail-container">
+                <li><a href="#about-the-treatment">About the treatment</a></li>
+                <li><a href="#benefits">Benefits</a></li>
+                <li><a href="#before-booking">Before booking</a></li>
+                <li><a href="#treatment-steps">What to expect</a></li>
+                <li><a href="#aftercare">Aftercare</a></li>
+                <li><a href="#price">Price</a></li>
+                <li><a href="#faqs">FAQs</a></li>
+            </ul>
+        </nav>
+
+        <section id="about-the-treatment" class="bn-deep-cleansing-section" aria-labelledby="treatment-overview">
+            <div class="bn-detail-container">
+                <div class="bn-aesthetic-about">
+                    <div>
+                        <h2 id="treatment-overview">About <em>the treatment.</em></h2>
+                        <p>Changes in firmness or lines around the face can make you curious about treatments that go beyond surface skincare. In RF microneedling, tiny needles deliver radiofrequency energy to create controlled heating.</p>
+                        <p>The potential outcome and the risks depend on the device, the treatment area and the person being treated. Use the consultation to discuss the result you want, what is realistic and which options best suit your skin.</p>
+                    </div>
+                    <section class="bn-aesthetic-suitability" aria-labelledby="treatment-suitability">
+                        <h3 id="treatment-suitability">Is this treatment for you?</h3>
+                        <ul role="list">
+                        <li>Visible loss of skin firmness</li>
+                        <li>Selected lines and wrinkles</li>
+                        <li>Uneven skin texture</li>
+                        </ul>
+                        <p>Mention any implanted electronic device or metal implant, past procedures, medicines, cold sores and how your skin heals. Suitability depends on device guidance and an individual assessment.</p>
+                    </section>
                 </div>
-                <a class="bn-detail-back" href="/treatments.html#rf-microneedling-skin-tightening">Back to treatments</a>
+                <aside class="bn-aesthetic-editor-note" lang="hu" aria-label="Szerkesztői megjegyzés">
+                    <p><strong>Szerkesztői megjegyzés · RF-készülék és kezelés</strong></p>
+                    <ul>
+                        <li>Mi az RF-készülék gyártója és pontos modellje? A Freshán említett aranybevonatú kezelőfejet használjátok ehhez a szolgáltatáshoz?</li>
+                        <li>Ki végzi a kezelést, és mely területek foglalhatók ebben az egyórás időpontban? Elküldhető a készülék gyártói kezelési és vendégtájékoztatója?</li>
+                    </ul>
+                </aside>
+            </div>
+        </section>
+
+        <section id="benefits" class="bn-deep-cleansing-section bn-aesthetic-benefits bn-aesthetic-benefits--rf" aria-labelledby="treatment-benefits">
+            <div class="bn-detail-container bn-aesthetic-benefits-inner">
+                <h2 id="treatment-benefits">What the treatment <em>can offer.</em></h2>
+                <ul class="bn-aesthetic-benefits-list" role="list">
+                    <li>
+                        <h3>Firmer-looking skin</h3>
+                        <p>Some suitable clients may notice an improvement in the appearance of mild skin laxity over time.</p>
+                    </li>
+                    <li>
+                        <h3>Softer-looking lines</h3>
+                        <p>The appearance of selected lines may improve as the skin remodels.</p>
+                    </li>
+                    <li>
+                        <h3>More even-looking texture</h3>
+                        <p>Depending on the device and treatment plan, some areas of uneven texture may look smoother.</p>
+                    </li>
+                </ul>
+                <aside class="bn-aesthetic-editor-note" lang="hu" aria-label="Szerkesztői megjegyzés">
+                    <p><strong>Szerkesztői megjegyzés · Feszesség, textúra és egyéb célok</strong></p>
+                    <ul>
+                        <li>A Fresha feszességet, ráncokat, aknés hegeket, látható pórusokat, striákat és napkárosodást említ. Ezek közül melyek tartoznak a nálatok foglalható RF-kezeléshez, és melyeket támasztja alá a használt készülék dokumentációja?</li>
+                        <li>Mikor érdemes változást várni, és milyen esetekben javasolt több alkalom?</li>
+                    </ul>
+                </aside>
+            </div>
+        </section>
+
+        <section id="before-booking" class="bn-deep-cleansing-section bn-aesthetic-before" aria-labelledby="treatment-before">
+            <div class="bn-detail-container">
+                <h2 id="treatment-before">How RF differs, and what to consider</h2>
+                <p>Conventional microneedling uses needles without radiofrequency energy. The addition of RF heat changes both what the treatment can address and its risk profile.</p>
+                <p>Serious complications have been reported with certain uses of RF microneedling, including burns, scarring, loss of fat beneath the skin and nerve damage. Ask about the device, the risks for your treatment area and how complications would be handled.</p>
+                <aside class="bn-aesthetic-editor-note" lang="hu" aria-label="Szerkesztői megjegyzés">
+                    <p><strong>Szerkesztői megjegyzés · Alkalmasság és kockázatok</strong></p>
+                    <ul>
+                        <li>Mi alapján választotok RF és hagyományos microneedling között, és milyen esetekben halasztjátok vagy nem végzitek el az RF-kezelést?</li>
+                        <li>Mely gyakori reakciókat és súlyosabb kockázatokat beszélitek át az adott készülékkel és kezelési területtel kapcsolatban? Hogyan zajlik a továbbküldés, ha komplikáció gyanúja merül fel?</li>
+                    </ul>
+                </aside>
+                <aside class="bn-aesthetic-editor-note" lang="hu" aria-label="Egyeztetendő fotó">
+                    <p><strong>Egyeztetendő fotó · Saját készülékfotó</strong></p>
+                    <ul>
+                        <li>Tudtok küldeni egy jó fényben készült fotót a saját RF-készülékről és a hozzá használt kezelőfejről, a gyártó és a modell megjelölésével?</li>
+                    </ul>
+                </aside>
+            </div>
+        </section>
+
+        <section id="treatment-steps" class="bn-deep-cleansing-section bn-deep-cleansing-process" aria-labelledby="treatment-process">
+            <div class="bn-detail-container">
+                <h2 id="treatment-process">What to <em>expect on the day.</em></h2>
+                <ol class="bn-detail-steps" role="list">
+                    <li>
+                        <h3>Check suitability first</h3>
+                        <p>Your initial consultation is required at least 48 hours before the first session.</p>
+                    </li>
+                    <li>
+                        <h3>Confirm the treatment area</h3>
+                        <p>Discuss the device, expected sensations, possible alternatives and aftercare before deciding to proceed.</p>
+                    </li>
+                    <li>
+                        <h3>Treat and review</h3>
+                        <p>After the planned areas have been treated, check what reactions to expect and who to contact if you are worried.</p>
+                    </li>
+                </ol>
+            </div>
+        </section>
+
+        <section id="aftercare" class="bn-deep-cleansing-section" aria-labelledby="treatment-aftercare">
+            <div class="bn-detail-container">
+                <div class="bn-aesthetic-about">
+                    <div>
+                        <h2 id="treatment-aftercare">Recovery <em>and aftercare.</em></h2>
+                        <p>Redness, swelling and tenderness may occur. The timing depends on the treatment area, the device and how your skin responds.</p>
+                    </div>
+                    <div class="bn-aesthetic-suitability">
+                        <h3>Looking after the treated area</h3>
+                        <ul role="list">
+                            <li>Follow the aftercare given for your appointment and ask when to restart make-up or active skincare.</li>
+                            <li>Discuss sun protection before treatment so you know how to protect the area while it heals.</li>
+                            <li>Seek prompt medical advice for severe or increasing pain, blistering, unusual skin colour changes or new numbness.</li>
+                        </ul>
+                    </div>
+                </div>
+                <aside class="bn-aesthetic-editor-note" lang="hu" aria-label="Szerkesztői megjegyzés">
+                    <p><strong>Szerkesztői megjegyzés · Felépülés és utóápolás</strong></p>
+                    <ul>
+                        <li>A Fresha másnapra csillapodó pirosságot és feszülést említ. Mi a reális időtartam a nálatok végzett RF-kezelésnél, és mi befolyásolja?</li>
+                        <li>Milyen írásos utóápolást kaptok a készülékhez, és ebből mit adtok tovább a vendégnek a sminkről, aktív bőrápolásról és fényvédelemről?</li>
+                        <li>Milyen panasszal, milyen csatornán és kit keressen a vendég a kezelés után?</li>
+                    </ul>
+                </aside>
+            </div>
+        </section>
+
+        <section id="price" class="bn-deep-cleansing-section bn-deep-cleansing-price" aria-labelledby="treatment-price">
+            <div class="bn-detail-container">
+                <div>
+                    <h2 id="treatment-price">Booking and prices.</h2>
+                    <div class="bn-detail-facts">
+                        <span class="bn-detail-duration">1 hour</span>
+                        <p class="bn-price-amount" data-treatment-price="rf-microneedling">£180</p>
+                    </div>
+                    <p>Your first treatment requires a consultation at least 48 hours beforehand.</p>
+                </div>
+                <div class="bn-deep-cleansing-price-actions">
+                    <a class="bn-deep-cleansing-inline-link" href="/contact.html">Contact us about your consultation</a>
+                    <a class="bn-detail-book" href="https://www.fresha.com/en-GB/a/be-nice-beauty-london-152-new-cavendish-street-cf2kha14/booking?offerItems=sv%3A14047103" target="_blank" rel="noopener noreferrer">Treatment booking on Fresha <span aria-hidden="true">&#x2197;&#xFE0E;</span></a>
+                    <address>152 New Cavendish Street<br>London, W1W 6YL</address>
+                    <a class="bn-deep-cleansing-directions bn-deep-cleansing-inline-link" href="https://maps.app.goo.gl/29rsQRJj4QyKzB9P6">Get directions</a>
+                </div>
+            </div>
+        </section>
+
+        <section id="faqs" class="bn-detail-faq bn-deep-cleansing-section" aria-labelledby="treatment-faq-title">
+            <div class="bn-detail-container bn-detail-overview-grid">
+                <div>
+                    <h2 id="treatment-faq-title">Questions before <em>your treatment?</em></h2>
+                    <a class="bn-deep-cleansing-review-link bn-deep-cleansing-inline-link" href="/contact.html">Ask us a question</a>
+                </div>
+                <div class="bn-home-faq-list">
+                    <details class="bn-home-faq-item" name="treatment-faq">
+                        <summary class="bn-home-faq-question">
+                            <span class="bn-home-faq-number" aria-hidden="true">01</span>
+                            <h3>Is it the same as conventional microneedling?</h3>
+                            <span class="bn-home-faq-toggle" aria-hidden="true"></span>
+                        </summary>
+                        <div class="bn-home-faq-content">
+                            <p class="bn-home-faq-answer">RF microneedling adds radiofrequency energy. Ask about the differences in suitability, likely outcome and risks before deciding.</p>
+                        </div>
+                    </details>
+                    <details class="bn-home-faq-item" name="treatment-faq">
+                        <summary class="bn-home-faq-question">
+                            <span class="bn-home-faq-number" aria-hidden="true">02</span>
+                            <h3>Can it replace a facelift?</h3>
+                            <span class="bn-home-faq-toggle" aria-hidden="true"></span>
+                        </summary>
+                        <div class="bn-home-faq-content">
+                            <p class="bn-home-faq-answer">The treatment addresses the appearance of selected skin concerns. If your goal is a substantial change in facial contours, discuss what is realistic at the consultation.</p>
+                        </div>
+                    </details>
+                    <details class="bn-home-faq-item" name="treatment-faq">
+                        <summary class="bn-home-faq-question">
+                            <span class="bn-home-faq-number" aria-hidden="true">03</span>
+                            <h3>How much downtime should I allow?</h3>
+                            <span class="bn-home-faq-toggle" aria-hidden="true"></span>
+                        </summary>
+                        <div class="bn-home-faq-content">
+                            <p class="bn-home-faq-answer">Recovery varies with the device, the area treated and your skin. Share any important dates during the consultation.</p>
+                        </div>
+                    </details>
+                    <details class="bn-home-faq-item" name="treatment-faq">
+                        <summary class="bn-home-faq-question">
+                            <span class="bn-home-faq-number" aria-hidden="true">04</span>
+                            <h3>When will I see a difference?</h3>
+                            <span class="bn-home-faq-toggle" aria-hidden="true"></span>
+                        </summary>
+                        <div class="bn-home-faq-content">
+                            <p class="bn-home-faq-answer">Any changes may develop gradually. The expected timing depends on the treatment plan and individual response.</p>
+                        </div>
+                    </details>
+                </div>
+            </div>
+        </section>
+
+        <section class="bn-detail-related" aria-labelledby="treatment-related-title">
+            <div class="bn-detail-container">
+                <h2 id="treatment-related-title">Explore <em>related options.</em></h2>
+                <ul>
+                    <li>
+                        <a class="bn-book" href="/treatments/microneedling-collagen-induction/">Microneedling Collagen Induction <span aria-hidden="true">&#x2192;&#xFE0E;</span></a>
+                        <p>Compare with conventional microneedling.</p>
+                    </li>
+                    <li>
+                        <a class="bn-book" href="/rf-microneedling-treatment.html">RF Microneedling Treatment <span aria-hidden="true">&#x2192;&#xFE0E;</span></a>
+                        <p>Read our article on how RF microneedling works.</p>
+                    </li>
+                </ul>
+                <a class="bn-detail-back" href="/treatments.html#aesthetic">View all aesthetic treatments</a>
             </div>
         </section>
     </main>
 
+    <!-- =========================================
+     FOOTER
+========================================== -->
     <footer class="site-footer">
 
         <div class="footer-container">
@@ -236,7 +520,9 @@
 
     </footer>
 
-    <script src="/script.js" defer></script>
+    <script src="/prices-data.js"></script>
+    <script src="/script.js"></script>
+
 </body>
 
 </html>
