@@ -3,11 +3,16 @@
 
 <head>
     <meta charset="UTF-8">
+    <meta property="og:site_name" content="Be Nice Beauty">
+    <meta property="og:locale" content="en_GB">
+    <meta name="twitter:card" content="summary_large_image">
     <link rel="icon" type="image/svg+xml" href="/images/favicon.svg">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="robots" content="noindex, follow">
     <link rel="canonical" href="https://benicebeauty.co.uk/treatments/scalp-health-hair-growth-treatment/">
-    <title>Scalp Health &amp; Hair Growth Treatment | Be Nice Beauty</title>
+    <title>Scalp Health &amp; Hair Growth Treatment in Fitzrovia | Be Nice Beauty</title>
+    <meta name="description"
+        content="Targeted cosmetic scalp care for build-up, dry-feeling areas and everyday scalp comfort.">
 
     <!-- Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -21,10 +26,23 @@
     <!-- Font Awesome – social icons -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
 
-    <link rel="stylesheet" href="/style.css">
+    <link rel="stylesheet" href="/style.css?v=aesthetic-photos">
+    <!-- Link sharing preview -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Scalp Health &amp; Hair Growth Treatment in Fitzrovia | Be Nice Beauty">
+    <meta property="og:description"
+        content="Targeted cosmetic scalp care for build-up, dry-feeling areas and everyday scalp comfort.">
+    <meta property="og:url" content="https://benicebeauty.co.uk/treatments/scalp-health-hair-growth-treatment/">
+    <meta property="og:image" content="https://benicebeauty.co.uk/images/scalp-health-treatment.webp">
+    <meta property="og:image:alt" content="Illustration of scalp care with gloved hands separating a client’s hair at the parting">
 </head>
 
-<body class="treatment-detail-page">
+<body class="treatment-detail-page bn-full-facial-page aesthetic-detail-page">
+
+    <!-- =========================================
+       HEADER
+  ========================================== -->
+
     <header class="site-header" id="siteHeader">
 
         <!-- TOP BAR -->
@@ -123,19 +141,280 @@
     </header>
 
     <main id="main-content">
-        <section class="bn-detail-hero" aria-labelledby="treatment-title">
-            <div class="bn-detail-container">
+        <section class="bn-deep-cleansing-hero" aria-labelledby="treatment-title">
+            <img src="/images/scalp-health-treatment.webp" width="1440" height="960"
+                alt="Illustration of scalp care with gloved hands separating a client’s hair at the parting" fetchpriority="high">
+            <div class="bn-detail-container bn-deep-cleansing-hero-copy">
                 <nav class="bn-detail-breadcrumb" aria-label="Breadcrumb">
+                    <a href="/index.html">Home</a>
+                    <span aria-hidden="true">/</span>
                     <a href="/treatments.html#aesthetic">Aesthetic treatments</a>
                 </nav>
-                <div class="bn-detail-intro">
-                    <h1 id="treatment-title">Scalp Health &amp; Hair Growth Treatment</h1>
+                <h1 id="treatment-title">Scalp Health &amp; <em>Hair Growth Treatment</em></h1>
+                <p>Targeted cosmetic scalp care for build-up, dry-feeling areas and everyday scalp comfort.</p>
+                <a class="bn-detail-book" href="#price">View booking information <span aria-hidden="true">&#x2197;&#xFE0E;</span></a>
+            </div>
+        </section>
+
+        <div class="bn-deep-cleansing-facts">
+            <div class="bn-detail-container">
+                <dl>
+                    <div>
+                        <dt>Duration</dt>
+                        <dd>1 hour</dd>
+                    </div>
+                    <div>
+                        <dt>Price</dt>
+                        <dd data-treatment-price="scalp-treatment">£139</dd>
+                    </div>
+                    <div>
+                        <dt>Where</dt>
+                        <dd>Fitzrovia, London</dd>
+                    </div>
+                </dl>
+            </div>
+        </div>
+
+        <script>
+            (() => {
+                const facts = document.querySelector(".bn-deep-cleansing-facts dl");
+                const motion = window.matchMedia("(prefers-reduced-motion: no-preference)");
+                if (!facts || !motion.matches || !("IntersectionObserver" in window)) return;
+
+                const observer = new IntersectionObserver(([entry]) => {
+                    if (entry.intersectionRatio < 0.25) return;
+
+                    facts.classList.replace("is-awaiting-entrance", "is-entering");
+                    observer.disconnect();
+                }, { threshold: 0.25 });
+
+                observer.observe(facts);
+                facts.classList.add("is-awaiting-entrance");
+            })();
+        </script>
+
+        <nav class="bn-deep-cleansing-jump" aria-label="On this page">
+            <ul class="bn-detail-container">
+                <li><a href="#about-the-treatment">About the treatment</a></li>
+                <li><a href="#benefits">Benefits</a></li>
+                <li><a href="#before-booking">Before booking</a></li>
+                <li><a href="#treatment-steps">What to expect</a></li>
+                <li><a href="#aftercare">Aftercare</a></li>
+                <li><a href="#price">Price</a></li>
+                <li><a href="#faqs">FAQs</a></li>
+            </ul>
+        </nav>
+
+        <section id="about-the-treatment" class="bn-deep-cleansing-section" aria-labelledby="treatment-overview">
+            <div class="bn-detail-container">
+                <div class="bn-aesthetic-about">
+                    <div>
+                        <h2 id="treatment-overview">About <em>the treatment.</em></h2>
+                        <p>Product residue, excess surface oil and dry patches can make the scalp feel uncomfortable even when the hair itself looks fine. This one-hour appointment focuses on scalp comfort and surface build-up, including excess oil, styling product residue and loose skin flakes.</p>
+                        <p>If thinning or shedding is your main concern, finding the cause matters. A cosmetic scalp treatment can support surface care while your GP can help you understand why the hair is changing.</p>
+                    </div>
+                    <section class="bn-aesthetic-suitability" aria-labelledby="treatment-suitability">
+                        <h3 id="treatment-suitability">Is this treatment for you?</h3>
+                        <ul role="list">
+                        <li>Product residue at the roots</li>
+                        <li>Oily surface build-up</li>
+                        <li>Dry-feeling scalp</li>
+                        <li>Visible dry flakes</li>
+                        </ul>
+                        <p>Contact us first if the scalp is sore, broken, inflamed or you have a new reaction to a product. If you are concerned about sudden, patchy or unexplained hair loss, speak to a GP before choosing a commercial treatment.</p>
+                    </section>
                 </div>
-                <a class="bn-detail-back" href="/treatments.html#scalp-health-hair-growth-treatment">Back to treatments</a>
+                <aside class="bn-aesthetic-editor-note" lang="hu" aria-label="Szerkesztői megjegyzés">
+                    <p><strong>Szerkesztői megjegyzés · Készítmény és bevitel</strong></p>
+                    <ul>
+                        <li>A Freshán peptidek, növekedési faktorok, vitaminok és ásványi anyagok szerepelnek. Mi az egyórás kezeléshez használt készítmény pontos neve, és mit tartalmaz a gyártói tájékoztató szerint?</li>
+                        <li>Hogyan kerül a készítmény a fejbőrre vagy a bőrbe? Felületi felvitel, mikrotűs eszköz, injekció vagy más módszer? Ha eszközös, mi a készülék neve?</li>
+                        <li>A kezelés tartalmaz tisztítást vagy hámlasztást is? Melyek a vendégnek elmondható fő lépések, sorrendben?</li>
+                    </ul>
+                </aside>
+            </div>
+        </section>
+
+        <section id="benefits" class="bn-deep-cleansing-section bn-aesthetic-benefits bn-aesthetic-benefits--scalp" aria-labelledby="treatment-benefits">
+            <div class="bn-detail-container bn-aesthetic-benefits-inner">
+                <h2 id="treatment-benefits">What the treatment <em>can offer.</em></h2>
+                <ul class="bn-aesthetic-benefits-list" role="list">
+                    <li>
+                        <h3>Less surface build-up</h3>
+                        <p>Appropriate cleansing can remove excess oil, styling product residue and loose dead skin cells from the surface of the scalp.</p>
+                    </li>
+                    <li>
+                        <h3>Less visible dry flaking</h3>
+                        <p>Care selected for dry areas may make light surface flakes less noticeable.</p>
+                    </li>
+                    <li>
+                        <h3>A more comfortable scalp</h3>
+                        <p>Hydrating care may help dry-feeling areas feel less tight and more comfortable.</p>
+                    </li>
+                </ul>
+                <aside class="bn-aesthetic-editor-note" lang="hu" aria-label="Szerkesztői megjegyzés">
+                    <p><strong>Szerkesztői megjegyzés · Scalp Health és hajnövekedés</strong></p>
+                    <ul>
+                        <li>A Fresha csökkenő hajhullást, serkentett növekedést és nagyobb hajsűrűséget említ. Melyik állításra van a konkrét készítményt és az alkalmazott módszert együtt vizsgáló dokumentáció?</li>
+                        <li>A nálatok végzett kezelés fő célja a fejbőr felszíni ápolása, a hajritkulással kapcsolatos kezelés, vagy mindkettő? Milyen vendégnek ajánljátok, és mikor javasolt GP-hez vagy bőrgyógyászhoz fordulni?</li>
+                    </ul>
+                </aside>
+            </div>
+        </section>
+
+        <section id="before-booking" class="bn-deep-cleansing-section bn-aesthetic-before" aria-labelledby="treatment-before">
+            <div class="bn-detail-container">
+                <div class="bn-aesthetic-photo-layout">
+                    <div>
+                    <h2 id="treatment-before">When hair loss needs a separate assessment</h2>
+                    <p>If you’ve noticed a wider parting, more hair coming out when you brush or a gradual loss of volume, a GP can help assess the cause before you choose a commercial treatment. You can also mention if your hair seems to stop at a certain length or breaks easily when discussing your hair and scalp routine.</p>
+                    </div>
+                    <figure class="bn-aesthetic-photo">
+                        <img src="/images/scalp-assessment.webp" width="1440" height="960" alt="Gloved hands parting dark hair to look at the scalp"
+                            loading="lazy" decoding="async">
+                        <figcaption>Illustration of a visual scalp assessment.</figcaption>
+                    </figure>
+                </div>
+                <aside class="bn-aesthetic-editor-note" lang="hu" aria-label="Egyeztetendő fotó">
+                    <p><strong>Egyeztetendő fotó · Kezelést bemutató saját fotó</strong></p>
+                    <ul>
+                        <li>A tényleges bevitel tisztázása után tudtok küldeni fotót a kezelést bemutató eszközről vagy a tényleges eljárásról? A vizsgálati illusztráció mellé ezt tennénk.</li>
+                    </ul>
+                </aside>
+            </div>
+        </section>
+
+        <section id="treatment-steps" class="bn-deep-cleansing-section bn-deep-cleansing-process" aria-labelledby="treatment-process">
+            <div class="bn-detail-container">
+                <h2 id="treatment-process">What to <em>expect on the day.</em></h2>
+                <ol class="bn-detail-steps" role="list">
+                    <li>
+                        <h3>Discuss your scalp and routine</h3>
+                        <p>Tell us where you notice oil, flakes, dryness or itching, and which hair or scalp products you use. Mention any recent changes in shedding or breakage.</p>
+                    </li>
+                    <li>
+                        <h3>Agree on the focus</h3>
+                        <p>Suitable areas can be targeted according to the scalp’s condition and your main concern.</p>
+                    </li>
+                    <li>
+                        <h3>Review home care</h3>
+                        <p>Ask how to care for your scalp after the appointment and when to resume your usual products.</p>
+                    </li>
+                </ol>
+            </div>
+        </section>
+
+        <section id="aftercare" class="bn-deep-cleansing-section" aria-labelledby="treatment-aftercare">
+            <div class="bn-detail-container">
+                <div class="bn-aesthetic-about">
+                    <div>
+                        <h2 id="treatment-aftercare">Recovery <em>and aftercare.</em></h2>
+                        <p>How the scalp feels afterwards depends on the products and method used and how your scalp responds.</p>
+                    </div>
+                    <div class="bn-aesthetic-suitability">
+                        <h3>Looking after the treated area</h3>
+                        <ul role="list">
+                            <li>Ask when to wash the scalp, colour your hair or resume active products.</li>
+                            <li>If you notice a worsening reaction after the appointment, contact us for advice and seek medical advice if symptoms are severe or persistent.</li>
+                        </ul>
+                    </div>
+                </div>
+                <aside class="bn-aesthetic-editor-note" lang="hu" aria-label="Szerkesztői megjegyzés">
+                    <p><strong>Szerkesztői megjegyzés · Előkészület és utóápolás</strong></p>
+                    <ul>
+                        <li>Kell előzetes konzultáció vagy patch test? Milyen fejbőrállapotnál halasztjátok el a kezelést?</li>
+                        <li>Tiszta hajjal kell érkezni? Mikor lehet újra hajat mosni, festeni vagy fejbőrre való készítményt használni?</li>
+                        <li>Milyen reakciókra számíthat a vendég, és mi a teendő, ha rosszabbodnak? Elküldhető a kezeléshez adott tájékoztató?</li>
+                    </ul>
+                </aside>
+            </div>
+        </section>
+
+        <section id="price" class="bn-deep-cleansing-section bn-deep-cleansing-price" aria-labelledby="treatment-price">
+            <div class="bn-detail-container">
+                <div>
+                    <h2 id="treatment-price">Booking and prices.</h2>
+                    <div class="bn-detail-facts">
+                        <span class="bn-detail-duration">1 hour</span>
+                        <p class="bn-price-amount" data-treatment-price="scalp-treatment">£139</p>
+                    </div>
+                </div>
+                <div class="bn-deep-cleansing-price-actions">
+                    <a class="bn-detail-book" href="https://www.fresha.com/en-GB/a/be-nice-beauty-london-152-new-cavendish-street-cf2kha14/booking?offerItems=sv%3A27450057" target="_blank" rel="noopener noreferrer">Book on Fresha <span aria-hidden="true">&#x2197;&#xFE0E;</span></a>
+                    <address>152 New Cavendish Street<br>London, W1W 6YL</address>
+                    <a class="bn-deep-cleansing-directions bn-deep-cleansing-inline-link" href="https://maps.app.goo.gl/29rsQRJj4QyKzB9P6">Get directions</a>
+                </div>
+            </div>
+        </section>
+
+        <section id="faqs" class="bn-detail-faq bn-deep-cleansing-section" aria-labelledby="treatment-faq-title">
+            <div class="bn-detail-container bn-detail-overview-grid">
+                <div>
+                    <h2 id="treatment-faq-title">Questions before <em>your treatment?</em></h2>
+                    <a class="bn-deep-cleansing-review-link bn-deep-cleansing-inline-link" href="/contact.html">Ask us a question</a>
+                </div>
+                <div class="bn-home-faq-list">
+                    <details class="bn-home-faq-item" name="treatment-faq">
+                        <summary class="bn-home-faq-question">
+                            <span class="bn-home-faq-number" aria-hidden="true">01</span>
+                            <h3>Can this treat hair loss?</h3>
+                            <span class="bn-home-faq-toggle" aria-hidden="true"></span>
+                        </summary>
+                        <div class="bn-home-faq-content">
+                            <p class="bn-home-faq-answer">The appointment focuses on cosmetic scalp care. If you’re concerned about hair loss, a GP can help you understand the cause and which options are appropriate.</p>
+                        </div>
+                    </details>
+                    <details class="bn-home-faq-item" name="treatment-faq">
+                        <summary class="bn-home-faq-question">
+                            <span class="bn-home-faq-number" aria-hidden="true">02</span>
+                            <h3>Should I wash my hair before I arrive?</h3>
+                            <span class="bn-home-faq-toggle" aria-hidden="true"></span>
+                        </summary>
+                        <div class="bn-home-faq-content">
+                            <p class="bn-home-faq-answer">Ask when booking. Preparation depends on the method used and the products you have applied.</p>
+                        </div>
+                    </details>
+                    <details class="bn-home-faq-item" name="treatment-faq">
+                        <summary class="bn-home-faq-question">
+                            <span class="bn-home-faq-number" aria-hidden="true">03</span>
+                            <h3>Can I book if my scalp is irritated?</h3>
+                            <span class="bn-home-faq-toggle" aria-hidden="true"></span>
+                        </summary>
+                        <div class="bn-home-faq-content">
+                            <p class="bn-home-faq-answer">Tell us before booking if you have soreness, a rash, broken skin or a recent reaction. The scalp needs to be suitable for treatment.</p>
+                        </div>
+                    </details>
+                    <details class="bn-home-faq-item" name="treatment-faq">
+                        <summary class="bn-home-faq-question">
+                            <span class="bn-home-faq-number" aria-hidden="true">04</span>
+                            <h3>Is this suitable for an oily scalp?</h3>
+                            <span class="bn-home-faq-toggle" aria-hidden="true"></span>
+                        </summary>
+                        <div class="bn-home-faq-content">
+                            <p class="bn-home-faq-answer">Mention how quickly your scalp becomes oily and what you use at home. The appointment can focus on suitable areas with surface build-up.</p>
+                        </div>
+                    </details>
+                </div>
+            </div>
+        </section>
+
+        <section class="bn-detail-related" aria-labelledby="treatment-related-title">
+            <div class="bn-detail-container">
+                <h2 id="treatment-related-title">Explore <em>related options.</em></h2>
+                <ul>
+                    <li>
+                        <a class="bn-book" href="/contact.html">Ask about scalp care <span aria-hidden="true">&#x2192;&#xFE0E;</span></a>
+                        <p>Tell us what you have noticed and ask whether the appointment fits your needs.</p>
+                    </li>
+                </ul>
+                <a class="bn-detail-back" href="/treatments.html#aesthetic">View all aesthetic treatments</a>
             </div>
         </section>
     </main>
 
+    <!-- =========================================
+     FOOTER
+========================================== -->
     <footer class="site-footer">
 
         <div class="footer-container">
@@ -236,7 +515,9 @@
 
     </footer>
 
-    <script src="/script.js" defer></script>
+    <script src="/prices-data.js"></script>
+    <script src="/script.js"></script>
+
 </body>
 
 </html>
