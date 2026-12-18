@@ -3,11 +3,16 @@
 
 <head>
     <meta charset="UTF-8">
+    <meta property="og:site_name" content="Be Nice Beauty">
+    <meta property="og:locale" content="en_GB">
+    <meta name="twitter:card" content="summary_large_image">
     <link rel="icon" type="image/svg+xml" href="/images/favicon.svg">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="robots" content="noindex, follow">
     <link rel="canonical" href="https://benicebeauty.co.uk/treatments/mesotherapy-injection-for-face/">
-    <title>Mesotherapy Injection for Face | Be Nice Beauty</title>
+    <title>Mesotherapy Injection for Face in Fitzrovia | Be Nice Beauty</title>
+    <meta name="description"
+        content="An injectable aesthetic treatment. The first consultation covers the product, suitability and what you may reasonably expect.">
 
     <!-- Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -21,10 +26,23 @@
     <!-- Font Awesome – social icons -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
 
-    <link rel="stylesheet" href="/style.css">
+    <link rel="stylesheet" href="/style.css?v=aesthetic-photos">
+    <!-- Link sharing preview -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Mesotherapy Injection for Face in Fitzrovia | Be Nice Beauty">
+    <meta property="og:description"
+        content="An injectable aesthetic treatment. The first consultation covers the product, suitability and what you may reasonably expect.">
+    <meta property="og:url" content="https://benicebeauty.co.uk/treatments/mesotherapy-injection-for-face/">
+    <meta property="og:image" content="https://benicebeauty.co.uk/images/mesotherapy-consultation.webp">
+    <meta property="og:image:alt" content="Illustration of a client discussing treatment during a consultation">
 </head>
 
-<body class="treatment-detail-page">
+<body class="treatment-detail-page bn-full-facial-page aesthetic-detail-page">
+
+    <!-- =========================================
+       HEADER
+  ========================================== -->
+
     <header class="site-header" id="siteHeader">
 
         <!-- TOP BAR -->
@@ -123,19 +141,293 @@
     </header>
 
     <main id="main-content">
-        <section class="bn-detail-hero" aria-labelledby="treatment-title">
-            <div class="bn-detail-container">
+        <section class="bn-deep-cleansing-hero" aria-labelledby="treatment-title">
+            <img src="/images/mesotherapy-consultation.webp" width="1440" height="960"
+                alt="Illustration of a client discussing treatment during a consultation" fetchpriority="high">
+            <div class="bn-detail-container bn-deep-cleansing-hero-copy">
                 <nav class="bn-detail-breadcrumb" aria-label="Breadcrumb">
+                    <a href="/index.html">Home</a>
+                    <span aria-hidden="true">/</span>
                     <a href="/treatments.html#aesthetic">Aesthetic treatments</a>
                 </nav>
-                <div class="bn-detail-intro">
-                    <h1 id="treatment-title">Mesotherapy Injection for Face</h1>
+                <h1 id="treatment-title">Mesotherapy <em>Injection for Face</em></h1>
+                <p>An injectable aesthetic treatment. The first consultation covers the product, suitability and what you may reasonably expect.</p>
+                <p class="bn-aesthetic-consult">Your first treatment requires a consultation at least 48 hours beforehand.</p>
+                <a class="bn-detail-book" href="/contact.html">Ask about a consultation <span aria-hidden="true">&#x2197;&#xFE0E;</span></a>
+            </div>
+        </section>
+
+        <div class="bn-deep-cleansing-facts">
+            <div class="bn-detail-container">
+                <dl>
+                    <div>
+                        <dt>Duration</dt>
+                        <dd>1 hour 15 minutes</dd>
+                    </div>
+                    <div>
+                        <dt>Price</dt>
+                        <dd data-treatment-price="mesotherapy-face">£150</dd>
+                    </div>
+                    <div>
+                        <dt>Where</dt>
+                        <dd>Fitzrovia, London</dd>
+                    </div>
+                </dl>
+            </div>
+        </div>
+
+        <script>
+            (() => {
+                const facts = document.querySelector(".bn-deep-cleansing-facts dl");
+                const motion = window.matchMedia("(prefers-reduced-motion: no-preference)");
+                if (!facts || !motion.matches || !("IntersectionObserver" in window)) return;
+
+                const observer = new IntersectionObserver(([entry]) => {
+                    if (entry.intersectionRatio < 0.25) return;
+
+                    facts.classList.replace("is-awaiting-entrance", "is-entering");
+                    observer.disconnect();
+                }, { threshold: 0.25 });
+
+                observer.observe(facts);
+                facts.classList.add("is-awaiting-entrance");
+            })();
+        </script>
+
+        <nav class="bn-deep-cleansing-jump" aria-label="On this page">
+            <ul class="bn-detail-container">
+                <li><a href="#about-the-treatment">About the treatment</a></li>
+                <li><a href="#benefits">Benefits</a></li>
+                <li><a href="#before-booking">Before booking</a></li>
+                <li><a href="#treatment-steps">What to expect</a></li>
+                <li><a href="#aftercare">Aftercare</a></li>
+                <li><a href="#price">Price</a></li>
+                <li><a href="#faqs">FAQs</a></li>
+            </ul>
+        </nav>
+
+        <section id="about-the-treatment" class="bn-deep-cleansing-section" aria-labelledby="treatment-overview">
+            <div class="bn-detail-container">
+                <div class="bn-aesthetic-about">
+                    <div>
+                        <h2 id="treatment-overview">About <em>the treatment.</em></h2>
+                        <p>Skin that looks dull or feels dry can make you consider a more targeted treatment. Facial mesotherapy involves small injections of a formulation selected for the treatment plan.</p>
+                        <p>Formulations vary. What can reasonably be expected depends on the exact product and its evidence. At the consultation, ask what would be used, why it has been selected and what other options you could consider.</p>
+                    </div>
+                    <section class="bn-aesthetic-suitability" aria-labelledby="treatment-suitability">
+                        <h3 id="treatment-suitability">Is this treatment for you?</h3>
+                        <ul role="list">
+                        <li>Dry-looking skin</li>
+                        <li>A dull-looking complexion</li>
+                        <li>Fine dryness-related texture</li>
+                        </ul>
+                        <p>Bring details of previous injections, product and medicine allergies, medicines and recent procedures. Mention any active skin infection or reaction before the consultation.</p>
+                    </section>
                 </div>
-                <a class="bn-detail-back" href="/treatments.html#mesotherapy-injection-for-face">Back to treatments</a>
+                <aside class="bn-aesthetic-editor-note" lang="hu" aria-label="Szerkesztői megjegyzés">
+                    <p><strong>Szerkesztői megjegyzés · Injekciós készítmény és kezelés</strong></p>
+                    <ul>
+                        <li>A Fresha vitaminokat, ásványi anyagokat és növényi kivonatokat említ. Pontosan melyik injekciós készítményt használjátok ehhez a kezeléshez? Elküldhető a gyártói tájékoztató az összetételről, rendeltetésről és besorolásról?</li>
+                        <li>Mely területeken használjátok ezt a készítményt az 1 óra 15 perces időpontban, és ki végzi az injekciós kezelést?</li>
+                    </ul>
+                </aside>
+            </div>
+        </section>
+
+        <section id="benefits" class="bn-deep-cleansing-section bn-aesthetic-benefits bn-aesthetic-benefits--meso" aria-labelledby="treatment-benefits">
+            <div class="bn-detail-container bn-aesthetic-benefits-inner">
+                <h2 id="treatment-benefits">What the treatment <em>can offer.</em></h2>
+                <ul class="bn-aesthetic-benefits-list" role="list">
+                    <li>
+                        <h3>Hydrated-looking skin</h3>
+                        <p>Where supported by the chosen formulation, improved hydration may be one aim of treatment.</p>
+                    </li>
+                    <li>
+                        <h3>A fresher-looking complexion</h3>
+                        <p>Using a suitable formulation may help the skin look more radiant. Expected changes depend on the product.</p>
+                    </li>
+                    <li>
+                        <h3>Softer-looking dry texture</h3>
+                        <p>With an appropriate, evidence-supported formulation, fine texture associated with dryness may look softer.</p>
+                    </li>
+                </ul>
+                <aside class="bn-aesthetic-editor-note" lang="hu" aria-label="Szerkesztői megjegyzés">
+                    <p><strong>Szerkesztői megjegyzés · Várható kozmetikai eredmény</strong></p>
+                    <ul>
+                        <li>A Fresha kollagén- és elasztintermelést, ráncokat, hegeket, valamint egyenletesebb tónust és textúrát említ. E célok közül melyeket támasztja alá a konkrét készítmény dokumentációja?</li>
+                        <li>Milyen változást és milyen időtávon szoktatok reálisan megbeszélni a vendéggel? Mikor merül fel kúra vagy kontroll?</li>
+                    </ul>
+                </aside>
+            </div>
+        </section>
+
+        <section id="before-booking" class="bn-deep-cleansing-section bn-aesthetic-before" aria-labelledby="treatment-before">
+            <div class="bn-detail-container">
+                <div class="bn-aesthetic-photo-layout">
+                    <div>
+                    <h2 id="treatment-before">What to ask before an injectable treatment</h2>
+                    <p>Ask which product is planned, what evidence applies to it and who will perform the treatment. Discuss likely reactions, alternatives and how to get help if you are worried afterwards.</p>
+                    <p>Injections can cause temporary soreness, swelling or bruising. Infection and allergic reactions are possible. The full risk and aftercare discussion should be specific to the product and the treatment area.</p>
+                    </div>
+                    <figure class="bn-aesthetic-photo">
+                        <img src="/images/salon-room-interior.webp" width="1631" height="964" alt="The Be Nice Beauty treatment room in Fitzrovia with a green-covered treatment bed"
+                            loading="lazy" decoding="async">
+                        <figcaption>The Be Nice Beauty treatment room in Fitzrovia.</figcaption>
+                    </figure>
+                </div>
+                <aside class="bn-aesthetic-editor-note" lang="hu" aria-label="Szerkesztői megjegyzés">
+                    <p><strong>Szerkesztői megjegyzés · Konzultáció és komplikációk</strong></p>
+                    <ul>
+                        <li>Milyen egészségügyi adatok, allergiák, gyógyszerek vagy friss kezelések miatt halasztotok vagy nem javasoljátok az eljárást?</li>
+                        <li>Milyen gyakori és ritka kockázatokat beszéltek át a konkrét készítmény kapcsán? Ki ad segítséget, és mi az eljárás sürgős panasz esetén?</li>
+                    </ul>
+                </aside>
+                <aside class="bn-aesthetic-editor-note" lang="hu" aria-label="Egyeztetendő fotó">
+                    <p><strong>Egyeztetendő fotó · Kezelést bemutató saját fotó</strong></p>
+                    <ul>
+                        <li>A készítmény és az injekciós technika tisztázása után tudtok küldeni a tényleges eljárást bemutató fotót? A nyitóképen most konzultációs illusztráció, a részben a kezelőszoba látszik.</li>
+                    </ul>
+                </aside>
+            </div>
+        </section>
+
+        <section id="treatment-steps" class="bn-deep-cleansing-section bn-deep-cleansing-process" aria-labelledby="treatment-process">
+            <div class="bn-detail-container">
+                <h2 id="treatment-process">What to <em>expect on the day.</em></h2>
+                <ol class="bn-detail-steps" role="list">
+                    <li>
+                        <h3>Consult at least 48 hours beforehand</h3>
+                        <p>Discuss your health history, the proposed product, alternatives and how much recovery to plan for.</p>
+                    </li>
+                    <li>
+                        <h3>Review the treatment plan</h3>
+                        <p>Before proceeding, check that you understand the product, the areas to be treated and the expected risks.</p>
+                    </li>
+                    <li>
+                        <h3>Agree on aftercare</h3>
+                        <p>Have clear instructions on what to expect and who to contact before you leave.</p>
+                    </li>
+                </ol>
+            </div>
+        </section>
+
+        <section id="aftercare" class="bn-deep-cleansing-section" aria-labelledby="treatment-aftercare">
+            <div class="bn-detail-container">
+                <div class="bn-aesthetic-about">
+                    <div>
+                        <h2 id="treatment-aftercare">Recovery <em>and aftercare.</em></h2>
+                        <p>Tenderness, swelling, bruising or small marks can occur at injection sites. The expected pattern and duration depend on the product and the individual.</p>
+                    </div>
+                    <div class="bn-aesthetic-suitability">
+                        <h3>Looking after the treated area</h3>
+                        <ul role="list">
+                            <li>Follow your written aftercare and ask when to resume make-up and skincare.</li>
+                            <li>Seek prompt medical advice if pain, redness or swelling worsens, you notice unusual skin colour changes, or you feel unwell.</li>
+                            <li>Call 999 for difficulty breathing or sudden swelling of the lips, mouth, tongue or throat.</li>
+                        </ul>
+                    </div>
+                </div>
+                <aside class="bn-aesthetic-editor-note" lang="hu" aria-label="Szerkesztői megjegyzés">
+                    <p><strong>Szerkesztői megjegyzés · Felépülés és utóápolás</strong></p>
+                    <ul>
+                        <li>Meddig tartanak jellemzően az apró szúrásnyomok, a duzzanat vagy a véraláfutás?</li>
+                        <li>Mit kértek a vendégtől smink, arctisztítás, edzés és további kezelések kapcsán? Elküldhető az aktuális írásos utóápolás és a kezelés utáni kapcsolati telefonszám?</li>
+                    </ul>
+                </aside>
+            </div>
+        </section>
+
+        <section id="price" class="bn-deep-cleansing-section bn-deep-cleansing-price" aria-labelledby="treatment-price">
+            <div class="bn-detail-container">
+                <div>
+                    <h2 id="treatment-price">Booking and prices.</h2>
+                    <div class="bn-detail-facts">
+                        <span class="bn-detail-duration">1 hour 15 minutes</span>
+                        <p class="bn-price-amount" data-treatment-price="mesotherapy-face">£150</p>
+                    </div>
+                    <p>Your first treatment requires a consultation at least 48 hours beforehand.</p>
+                </div>
+                <div class="bn-deep-cleansing-price-actions">
+                    <a class="bn-deep-cleansing-inline-link" href="/contact.html">Contact us about your consultation</a>
+                    <a class="bn-detail-book" href="https://www.fresha.com/en-GB/a/be-nice-beauty-london-152-new-cavendish-street-cf2kha14/booking?offerItems=sv%3A13162484" target="_blank" rel="noopener noreferrer">Treatment booking on Fresha <span aria-hidden="true">&#x2197;&#xFE0E;</span></a>
+                    <address>152 New Cavendish Street<br>London, W1W 6YL</address>
+                    <a class="bn-deep-cleansing-directions bn-deep-cleansing-inline-link" href="https://maps.app.goo.gl/29rsQRJj4QyKzB9P6">Get directions</a>
+                </div>
+            </div>
+        </section>
+
+        <section id="faqs" class="bn-detail-faq bn-deep-cleansing-section" aria-labelledby="treatment-faq-title">
+            <div class="bn-detail-container bn-detail-overview-grid">
+                <div>
+                    <h2 id="treatment-faq-title">Questions before <em>your treatment?</em></h2>
+                    <a class="bn-deep-cleansing-review-link bn-deep-cleansing-inline-link" href="/contact.html">Ask us a question</a>
+                </div>
+                <div class="bn-home-faq-list">
+                    <details class="bn-home-faq-item" name="treatment-faq">
+                        <summary class="bn-home-faq-question">
+                            <span class="bn-home-faq-number" aria-hidden="true">01</span>
+                            <h3>What product will be used?</h3>
+                            <span class="bn-home-faq-toggle" aria-hidden="true"></span>
+                        </summary>
+                        <div class="bn-home-faq-content">
+                            <p class="bn-home-faq-answer">Ask at the consultation for the name of the proposed product, its purpose and information about its ingredients and risks.</p>
+                        </div>
+                    </details>
+                    <details class="bn-home-faq-item" name="treatment-faq">
+                        <summary class="bn-home-faq-question">
+                            <span class="bn-home-faq-number" aria-hidden="true">02</span>
+                            <h3>What if my main concern is facial volume?</h3>
+                            <span class="bn-home-faq-toggle" aria-hidden="true"></span>
+                        </summary>
+                        <div class="bn-home-faq-content">
+                            <p class="bn-home-faq-answer">Discuss that goal in your consultation. Mesotherapy formulations are selected by their intended use, and other options may be more appropriate.</p>
+                        </div>
+                    </details>
+                    <details class="bn-home-faq-item" name="treatment-faq">
+                        <summary class="bn-home-faq-question">
+                            <span class="bn-home-faq-number" aria-hidden="true">03</span>
+                            <h3>Will I have visible marks afterwards?</h3>
+                            <span class="bn-home-faq-toggle" aria-hidden="true"></span>
+                        </summary>
+                        <div class="bn-home-faq-content">
+                            <p class="bn-home-faq-answer">Small marks, swelling or bruising can occur. Ask what to allow for based on the proposed product and your skin.</p>
+                        </div>
+                    </details>
+                    <details class="bn-home-faq-item" name="treatment-faq">
+                        <summary class="bn-home-faq-question">
+                            <span class="bn-home-faq-number" aria-hidden="true">04</span>
+                            <h3>Do I need a course of treatments?</h3>
+                            <span class="bn-home-faq-toggle" aria-hidden="true"></span>
+                        </summary>
+                        <div class="bn-home-faq-content">
+                            <p class="bn-home-faq-answer">That depends on the chosen product and your goals. Ask for a realistic plan before deciding whether to book.</p>
+                        </div>
+                    </details>
+                </div>
+            </div>
+        </section>
+
+        <section class="bn-detail-related" aria-labelledby="treatment-related-title">
+            <div class="bn-detail-container">
+                <h2 id="treatment-related-title">Explore <em>related options.</em></h2>
+                <ul>
+                    <li>
+                        <a class="bn-book" href="/treatments/hydro-intense-treatment/">Hydro Intense Treatment <span aria-hidden="true">&#x2192;&#xFE0E;</span></a>
+                        <p>Explore a facial focused on hydration and comfort.</p>
+                    </li>
+                    <li>
+                        <a class="bn-book" href="/contact.html">Ask about the consultation <span aria-hidden="true">&#x2192;&#xFE0E;</span></a>
+                        <p>Discuss your goals and the proposed product before booking.</p>
+                    </li>
+                </ul>
+                <a class="bn-detail-back" href="/treatments.html#aesthetic">View all aesthetic treatments</a>
             </div>
         </section>
     </main>
 
+    <!-- =========================================
+     FOOTER
+========================================== -->
     <footer class="site-footer">
 
         <div class="footer-container">
@@ -236,7 +528,9 @@
 
     </footer>
 
-    <script src="/script.js" defer></script>
+    <script src="/prices-data.js"></script>
+    <script src="/script.js"></script>
+
 </body>
 
 </html>
