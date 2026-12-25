@@ -13734,3 +13734,278 @@ a.bn-blog-read:focus-visible>span {
         grid-template-columns: minmax(0, 1fr);
     }
 }
+
+/* Chemical Peel collection */
+.bn-peel-choice p,
+.bn-peel-panel p {
+    margin-top: 16px;
+    line-height: 1.7;
+    max-width: 72ch;
+}
+
+.bn-peel-cards {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: clamp(16px, 2vw, 28px);
+    list-style: none;
+    margin-top: 32px;
+}
+
+.bn-peel-cards .bn-facial-card-copy {
+    justify-content: flex-start;
+}
+
+.bn-peel-concern {
+    font-size: 1rem;
+    line-height: 1.5;
+}
+
+.bn-peel-cards .bn-facial-card-footer {
+    margin-top: auto;
+    font-size: .95rem;
+    padding-top: 14px;
+}
+
+.bn-peel-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0 26px;
+    margin-top: 26px;
+}
+
+.bn-peel-links a {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    min-height: 44px;
+    font-weight: 600;
+    text-decoration: underline;
+    text-underline-offset: .28em;
+    color: inherit;
+}
+
+.bn-peel-links a:focus-visible {
+    outline: 2px solid currentColor;
+    outline-offset: 3px;
+}
+
+.bn-peel-panel#glow {
+    background: var(--cream);
+}
+
+.bn-peel-panel#pigmentation {
+    background: var(--blush);
+}
+
+.bn-peel-panel#acne {
+    background: var(--deep-green);
+    color: var(--ivory);
+}
+
+.bn-peel-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 28px clamp(32px, 6vw, 80px);
+}
+
+.bn-peel-panel .bn-peel-label {
+    margin: 0 0 12px;
+    font-size: .8rem;
+    font-weight: 600;
+    letter-spacing: .12em;
+    text-transform: uppercase;
+}
+
+.bn-peel-panel h3 {
+    font: 400 clamp(1.45rem, 2.2vw, 1.8rem)/1.25 var(--font-serif);
+}
+
+.bn-peel-benefits {
+    margin-block: clamp(28px, 4vw, 48px);
+    padding: clamp(22px, 3vw, 36px);
+    border-radius: 8px;
+    background: rgb(255 255 255 / .33);
+}
+
+.bn-peel-panel#acne .bn-peel-benefits {
+    background: rgb(255 255 255 / .07);
+}
+
+.bn-peel-benefits ul {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    column-gap: clamp(28px, 5vw, 60px);
+    margin-top: 20px;
+    list-style: none;
+}
+
+.bn-peel-benefits li {
+    display: flex;
+    align-items: baseline;
+    gap: 12px;
+    padding-block: 13px;
+    border-top: 1px solid rgb(74 56 48 / .22);
+    line-height: 1.5;
+}
+
+.bn-peel-panel#acne .bn-peel-benefits li {
+    border-color: rgb(245 241 233 / .3);
+}
+
+.bn-peel-benefits li::before {
+    content: "";
+    flex: 0 0 8px;
+    height: 8px;
+    border: 1px solid currentColor;
+    transform: rotate(45deg);
+}
+
+.bn-peel-panel .bn-peel-links + .bn-peel-grid,
+.bn-peel-panel .bn-peel-grid + .bn-peel-grid,
+.bn-peel-panel > .bn-detail-container > .bn-peel-consultation {
+    margin-top: clamp(30px, 4vw, 48px);
+}
+
+.bn-peel-panel .bn-peel-grid + .bn-peel-grid,
+.bn-peel-panel > .bn-detail-container > .bn-peel-consultation {
+    padding-top: clamp(26px, 3vw, 40px);
+    border-top: 1px solid currentColor;
+}
+
+.bn-peel-panel [id] {
+    scroll-margin-top: calc(var(--topbar-height) + var(--nav-height) + 22px);
+}
+
+.bn-peel-grid :is(ul, ol) {
+    margin-top: 14px;
+    padding-inline-start: 1.35em;
+    line-height: 1.65;
+}
+
+.bn-peel-grid li + li {
+    margin-top: 9px;
+}
+
+.bn-peel-grid ol li + li {
+    margin-top: 16px;
+}
+
+.bn-peel-consultation p:last-child {
+    padding-inline-start: 18px;
+    border-inline-start: 2px solid currentColor;
+}
+
+.bn-peel-application {
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+    align-self: center;
+}
+
+@media (max-width: 760px) {
+    .bn-peel-cards,
+    .bn-peel-grid,
+    .bn-peel-benefits ul {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .bn-peel-cards .bn-facial-card {
+        display: grid;
+        grid-template-columns: 38% minmax(0, 1fr);
+    }
+
+    .bn-peel-cards .bn-facial-card-image {
+        height: 100%;
+        min-height: 0;
+        contain: size;
+        aspect-ratio: auto;
+        object-position: 55% center;
+    }
+
+    .bn-peel-cards .bn-facial-card-copy {
+        gap: 8px;
+        padding: 14px;
+    }
+
+    .bn-peel-concern,
+    .bn-peel-cards .bn-facial-card-footer {
+        font-size: .9rem;
+    }
+
+    .bn-peel-links {
+        gap: 0 18px;
+    }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+    @supports (animation-timeline: view()) {
+        .bn-peel-cards > li {
+            animation: bn-peel-entrance linear both;
+            animation-timeline: view();
+            animation-range: entry 0% entry 55%;
+        }
+
+        .bn-peel-cards > li:focus-within {
+            animation: none;
+        }
+
+        @keyframes bn-peel-entrance {
+            from {
+                opacity: .45;
+                transform: translateY(18px);
+            }
+        }
+    }
+}
+
+/* Back to top */
+.bn-back-to-top {
+    position: fixed;
+    z-index: 950;
+    right: max(18px, env(safe-area-inset-right));
+    bottom: max(18px, env(safe-area-inset-bottom));
+    width: 48px;
+    height: 48px;
+    border: 1px solid var(--ivory);
+    border-radius: 50%;
+    background: var(--deep-green);
+    color: var(--ivory);
+    box-shadow: 0 4px 15px rgb(41 42 39 / .2);
+    cursor: pointer;
+}
+
+.bn-back-to-top:not([hidden]) {
+    display: grid;
+    place-items: center;
+}
+
+.bn-back-to-top::before,
+.bn-back-to-top::after {
+    content: "";
+    grid-area: 1 / 1;
+}
+
+.bn-back-to-top::before {
+    width: 2px;
+    height: 18px;
+    background: currentColor;
+}
+
+.bn-back-to-top::after {
+    width: 11px;
+    height: 11px;
+    border-top: 2px solid;
+    border-left: 2px solid;
+    transform: translateY(-3px) rotate(45deg);
+}
+
+.bn-back-to-top:focus-visible {
+    outline: 2px solid var(--ivory);
+    box-shadow: 0 0 0 7px var(--deep-green);
+}
+
+@media (hover: hover) {
+    .bn-back-to-top:hover {
+        background: var(--chocolate);
+    }
+}

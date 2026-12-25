@@ -204,6 +204,31 @@
       });
     }
 
+    /* Back to top */
+    const backToTop = document.createElement("button");
+    backToTop.type = "button";
+    backToTop.className = "bn-back-to-top";
+    backToTop.setAttribute("aria-label", "Back to top");
+    backToTop.hidden = true;
+    document.body.append(backToTop);
+
+    const footerLinks = document.querySelector(".footer-bottom");
+
+    function updateBackToTop() {
+      const nearFooterLinks = footerLinks &&
+        footerLinks.getBoundingClientRect().top < window.innerHeight + 12;
+      backToTop.hidden = window.scrollY < window.innerHeight || nearFooterLinks;
+    }
+
+    backToTop.addEventListener("click", () => {
+      header?.querySelector(".brand-logo")?.focus({ preventScroll: true });
+      window.scrollTo({ top: 0, behavior: "instant" });
+    });
+
+    window.addEventListener("scroll", updateBackToTop, { passive: true });
+    window.addEventListener("resize", updateBackToTop);
+    updateBackToTop();
+
     /* ==========================================
        MOBILE MENU
     ========================================== */
