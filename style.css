@@ -14031,3 +14031,71 @@ a.bn-blog-read:focus-visible>span {
         background: var(--chocolate);
     }
 }
+
+/* Microneedling treatment plan and care */
+.bn-needling-course {
+    border-top: 1px solid rgb(74 56 48 / .2);
+}
+
+.bn-needling-course > div {
+    display: grid;
+    grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr);
+    gap: 12px;
+    padding-block: 18px;
+    border-bottom: 1px solid rgb(74 56 48 / .2);
+    line-height: 1.55;
+}
+
+.bn-needling-course dd {
+    color: var(--deep-green);
+    font-weight: 600;
+    text-align: right;
+}
+
+.bn-needling-care {
+    margin-top: 32px;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.bn-needling-care h3 {
+    color: var(--deep-green);
+    font: 400 clamp(1.45rem, 2.2vw, 1.8rem)/1.25 var(--font-serif);
+}
+
+.bn-needling-care ul {
+    margin-top: 16px;
+    padding-inline-start: 1.25em;
+    line-height: 1.65;
+}
+
+.bn-needling-care li + li {
+    margin-top: 12px;
+}
+
+.bn-needling-care + p {
+    padding: 20px 24px;
+    background: var(--ivory);
+    border-inline-start: 3px solid var(--deep-green);
+}
+
+.bn-needling-care + p strong {
+    display: block;
+    margin-bottom: 6px;
+}
+
+@media (max-width: 720px) {
+    .bn-needling-care {
+        grid-template-columns: minmax(0, 1fr);
+    }
+}
+
+@media (max-width: 420px) {
+    .bn-needling-course > div {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 4px;
+    }
+
+    .bn-needling-course dd {
+        text-align: left;
+    }
+}
