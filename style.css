@@ -12208,6 +12208,25 @@ a.bn-blog-read:focus-visible>span {
     content: "";
 }
 
+/* Preserve the full treatment photo on wide screens. */
+@media (min-width: 1025px) {
+    .bn-deep-cleansing-hero {
+        min-height: clamp(550px, 43vw, 670px);
+    }
+
+    .bn-deep-cleansing-hero img,
+    .bn-deep-cleansing-hero::after {
+        inset: 0 0 0 auto;
+        width: auto;
+        height: 100%;
+        aspect-ratio: 3 / 2;
+    }
+
+    .bn-deep-cleansing-hero::after {
+        background: linear-gradient(90deg, #30231E, rgb(48 35 30 / 78%) 19%, transparent 49%);
+    }
+}
+
 .bn-deep-cleansing-hero-copy {
     padding-block: clamp(38px, 6vw, 86px);
 }
@@ -12277,6 +12296,10 @@ a.bn-blog-read:focus-visible>span {
 .bn-deep-cleansing-hero .bn-detail-book:hover,
 .bn-deep-cleansing-price .bn-detail-book:hover {
     background: var(--blush);
+}
+
+.bn-full-facial-page:not(.aesthetic-detail-page) :is(.bn-deep-cleansing-hero, .bn-deep-cleansing-price) .bn-detail-book:hover {
+    background: var(--cream);
 }
 
 .bn-deep-cleansing-hero a:focus-visible,
@@ -12388,28 +12411,17 @@ a.bn-blog-read:focus-visible>span {
 
 .bn-deep-cleansing-about {
     display: grid;
-    grid-template-columns: minmax(0, 5fr) minmax(0, 6fr);
-    grid-template-rows: auto 1fr;
-    grid-template-areas:
-        "title photo"
-        "copy photo";
-    gap: 18px clamp(26px, 4vw, 56px);
+    grid-template-columns: minmax(0, 1fr) minmax(0, 2fr);
+    gap: 20px clamp(32px, 5vw, 72px);
     align-items: start;
 }
 
-.bn-deep-cleansing-about h2 {
-    grid-area: title;
+.bn-deep-cleansing-about h2 em {
+    display: block;
 }
 
 .bn-deep-cleansing-about-copy {
-    grid-area: copy;
-}
-
-.bn-deep-cleansing-about figure {
-    grid-area: photo;
-    align-self: center;
-    min-width: 0;
-    isolation: isolate;
+    max-width: 70ch;
 }
 
 .bn-deep-cleansing-photo {
@@ -12425,34 +12437,22 @@ a.bn-blog-read:focus-visible>span {
     inset: var(--photo-offset) calc(-1 * var(--photo-offset))
         calc(-1 * var(--photo-offset)) var(--photo-offset);
     border-radius: 8px;
-    background: var(--blush);
+    background: var(--cream);
+    border: 1px solid rgb(74 56 48 / .2);
     content: "";
 }
 
-.bn-deep-cleansing-about img {
-    width: 100%;
-    height: auto;
-    aspect-ratio: 3 / 2;
-    object-fit: cover;
-    border-radius: 8px;
-}
-
-.bn-deep-cleansing-about figure figcaption {
-    font-size: .8rem;
-    color: var(--chocolate-soft);
-}
-
-.bn-deep-cleansing-about p,
+.bn-deep-cleansing-about-copy p,
 .bn-deep-cleansing-section-intro,
 .bn-deep-cleansing-care p {
-    max-width: 55ch;
     margin-top: 16px;
     font-size: 16px;
     line-height: 1.7;
 }
 
-.bn-deep-cleansing-about-copy p {
-    max-width: none;
+.bn-deep-cleansing-section-intro,
+.bn-deep-cleansing-care p {
+    max-width: 55ch;
 }
 
 .bn-deep-cleansing-about-copy p:first-child {
@@ -12773,11 +12773,10 @@ a.bn-blog-read:focus-visible>span {
 
     .bn-deep-cleansing-about {
         grid-template-columns: minmax(0, 1fr);
-        grid-template-rows: auto;
-        grid-template-areas:
-            "title"
-            "photo"
-            "copy";
+    }
+
+    .bn-deep-cleansing-about h2 em {
+        display: inline;
     }
 }
 
@@ -13109,7 +13108,7 @@ a.bn-blog-read:focus-visible>span {
 
 /* Instant Glow */
 .bn-new-facial-benefits--glow {
-    background: var(--blush);
+    background: var(--cream);
     color: var(--chocolate);
 }
 
@@ -13125,7 +13124,7 @@ a.bn-blog-read:focus-visible>span {
     align-content: center;
     padding: clamp(22px, 3vw, 44px);
     border: 1px solid rgb(74 56 48 / .28);
-    background: var(--cream);
+    background: var(--ivory);
 }
 
 .bn-new-facial-benefits-lead h3,
@@ -13360,13 +13359,8 @@ a.bn-blog-read:focus-visible>span {
 }
 
 /* Intense Eye Firming: a photo beside focused benefits */
-.bn-deep-cleansing-about.bn-eye-about {
-    grid-template-columns: minmax(0, 1fr);
-    grid-template-areas: "title" "copy";
-}
-
 .bn-new-facial-benefits--eye {
-    background: var(--blush);
+    background: var(--cream);
     color: var(--chocolate);
 }
 
