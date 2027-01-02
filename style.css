@@ -13316,7 +13316,7 @@ a.bn-blog-read:focus-visible>span {
     margin: 0;
 }
 
-/* Express Facial: a concise row on chocolate */
+/* Express Facial: four benefits above three wider panels */
 .bn-new-facial-benefits--express {
     background: var(--chocolate);
     color: var(--cream);
@@ -13339,12 +13339,13 @@ a.bn-blog-read:focus-visible>span {
 
 .bn-express-benefits-list {
     display: grid;
-    grid-template-columns: repeat(4, minmax(0, 1fr));
+    grid-template-columns: repeat(12, minmax(0, 1fr));
     margin-top: 28px;
     border-block: 1px solid rgb(239 233 222 / .35);
 }
 
 .bn-express-benefits-list > li {
+    grid-column: span 3;
     padding: 20px clamp(12px, 2.2vw, 28px);
 }
 
@@ -13356,6 +13357,17 @@ a.bn-blog-read:focus-visible>span {
 .bn-eye-benefits-list h3 {
     color: inherit;
     font: 400 clamp(21px, 2.1vw, 28px)/1.2 var(--font-serif);
+}
+
+@media (min-width: 921px) {
+    .bn-express-benefits-list > li:nth-child(n + 5) {
+        grid-column: span 4;
+        border-top: 1px solid rgb(239 233 222 / .35);
+    }
+
+    .bn-express-benefits-list > li:nth-child(5) {
+        border-left: 0;
+    }
 }
 
 /* Intense Eye Firming: a photo beside focused benefits */
@@ -13402,6 +13414,12 @@ a.bn-blog-read:focus-visible>span {
     color: var(--deep-green);
 }
 
+@media (max-width: 920px) {
+    .bn-express-benefits-list > li {
+        grid-column: auto;
+    }
+}
+
 @media (min-width: 681px) and (max-width: 920px) {
     .bn-express-benefits-list {
         grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -13430,6 +13448,33 @@ a.bn-blog-read:focus-visible>span {
     .bn-express-benefits-list > li + li {
         border-left: 0;
         border-top: 1px solid rgb(239 233 222 / .35);
+    }
+}
+
+/* Suitability lists and the three-step Skin Correction protocol */
+@media (min-width: 961px) {
+    .bn-deep-cleansing-concerns:has(> li:nth-child(6):last-child) {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+
+    .bn-deep-cleansing-concerns:has(> li:nth-child(5):last-child) {
+        grid-template-columns: repeat(5, minmax(0, 1fr));
+    }
+
+    .bespoke-skin-correction-facial-page .bn-detail-steps {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+}
+
+@media (min-width: 681px) and (max-width: 920px) {
+    .bn-express-benefits-list > li:last-child {
+        grid-column: 1 / -1;
+    }
+}
+
+@media (max-width: 960px) {
+    .bn-deep-cleansing-concerns > li:nth-child(5):last-child {
+        grid-column: 1 / -1;
     }
 }
 
